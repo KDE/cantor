@@ -18,6 +18,8 @@
 
 #include <KLocalizedString>
 
+#include <csignal>
+
 #ifdef Q_OS_WIN
 #include <process.h>
 #else
@@ -619,6 +621,11 @@ void RServer::initR()
     // Initialize R
     Rf_initEmbeddedR(R_argc, (char**) R_argv);
     R_ReplDLLinit();
+
+    // R installs its own SIGINT handler that corrupts stack on shutdown.
+    // Reinstall our handler to exit cleanly on CTRL+C.
+    std::signal(SIGINT, [](int) { _exit(0); });
+    std::signal(SIGTERM, [](int) { _exit(0); });
 
     // Set C locale for numeric output - R's PDF device uses the locale for number formatting
     // and PDF parsers expect period as decimal separator
