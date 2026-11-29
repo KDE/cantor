@@ -195,6 +195,9 @@ void PythonSession::runFirstExpression()
     if (expressionQueue().isEmpty())
         return;
 
+    if (!m_process)
+        return;
+
     auto* expr = expressionQueue().first();
     const QString& command = expr->internalCommand();
     qDebug() << "run first expression" << command;

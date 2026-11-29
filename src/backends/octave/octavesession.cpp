@@ -248,6 +248,9 @@ Cantor::Expression* OctaveSession::evaluateExpression(const QString& cmd, Cantor
 void OctaveSession::runFirstExpression()
 {
     qDebug()<< "OctaveSession::runFirstExpression()";
+    if (!m_process)
+        return;
+
     auto* expression = expressionQueue().first();
     connect(expression, &Cantor::Expression::statusChanged, this, &Session::currentExpressionStatusChanged);
 
