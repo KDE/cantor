@@ -20,7 +20,7 @@ class TextResultItem : public WorksheetTextItem, public ResultItem
     explicit TextResultItem(WorksheetEntry*, Cantor::Result*);
     ~TextResultItem() override = default;
 
-    using WorksheetTextItem::setGeometry;
+    using WorksheetTextItem::setItemGeometry;
     double setGeometry(double x, double y, double w) override;
     void populateMenu(QMenu*, QPointF) override;
 

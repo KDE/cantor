@@ -21,7 +21,7 @@ class ImageResultItem : public WorksheetImageItem, public ResultItem
     explicit ImageResultItem(QGraphicsObject* parent, Cantor::Result* result);
     ~ImageResultItem() override = default;
 
-    using WorksheetImageItem::setGeometry;
+    using WorksheetImageItem::setItemGeometry;
     double setGeometry(double x, double y, double w) override;
     void populateMenu(QMenu* menu, QPointF pos) override;
 

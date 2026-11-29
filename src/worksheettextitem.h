@@ -63,7 +63,7 @@ class WorksheetTextItem : public QGraphicsTextItem
     bool richTextEnabled();
     double width() const;
     double height() const;
-    virtual qreal setGeometry(qreal x, qreal y, qreal w, bool centered=false);
+    virtual qreal setItemGeometry(qreal x, qreal y, qreal w, bool centered=false);
 
     Worksheet* worksheet();
     WorksheetView* worksheetView();

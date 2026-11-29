@@ -483,7 +483,7 @@ QSizeF WorksheetTextEditorItem::estimateContentSize(qreal maxWidth) const
     return QSizeF(qMax(maxLineWidth, 1.0), qMax(totalHeight, fm.lineSpacing() + TopPadding + BottomPadding));
 }
 
-qreal WorksheetTextEditorItem::setGeometry(qreal x, qreal y, qreal w, bool centered)
+qreal WorksheetTextEditorItem::setItemGeometry(qreal x, qreal y, qreal w, bool centered)
 {
     prepareGeometryChange();
 

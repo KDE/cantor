@@ -127,7 +127,7 @@ void PageBreakEntry::layOutForWidth(qreal entry_zone_x, qreal w, bool force)
     const qreal margin = worksheet()->isPrinting() ? 0 : RightMargin;
 
     if (m_msgItem->isVisible()) {
-        m_msgItem->setGeometry(entry_zone_x, 0, w - margin - entry_zone_x, false);
+        m_msgItem->setItemGeometry(entry_zone_x, 0, w - margin - entry_zone_x, false);
 
         setSize(QSizeF(m_msgItem->width() + margin + entry_zone_x, m_msgItem->height() + VerticalMargin));
     } else {

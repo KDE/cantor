@@ -96,7 +96,7 @@ public:
     double width() const;
     double height() const;
     QSizeF estimateContentSize(qreal maxWidth) const;
-    qreal setGeometry(qreal x, qreal y, qreal w, bool centered = false);
+    qreal setItemGeometry(qreal x, qreal y, qreal w, bool centered = false);
 
     Worksheet* worksheet();
     WorksheetView* worksheetView();

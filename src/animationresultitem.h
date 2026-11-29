@@ -23,7 +23,7 @@ class AnimationResultItem : public WorksheetImageItem, public ResultItem
     explicit AnimationResultItem(QGraphicsObject*, Cantor::Result*);
     ~AnimationResultItem() override = default;
 
-    using WorksheetImageItem::setGeometry;
+    using WorksheetImageItem::setItemGeometry;
     double setGeometry(double x, double y, double w) override;
     void populateMenu(QMenu*, QPointF) override;
 

@@ -52,7 +52,7 @@ ImageResultItem::ImageResultItem(QGraphicsObject* parent, Cantor::Result* result
 
 double ImageResultItem::setGeometry(double x, double y, double w)
 {
-    return WorksheetImageItem::setGeometry(x, y, w);
+    return WorksheetImageItem::setItemGeometry(x, y, w);
 }
 
 void ImageResultItem::populateMenu(QMenu* menu, QPointF)

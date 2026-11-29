@@ -185,7 +185,7 @@ bool WorksheetImageItem::imageIsValid()
     return !m_pixmap.isNull();
 }
 
-qreal WorksheetImageItem::setGeometry(qreal x, qreal y, qreal w, bool centered)
+qreal WorksheetImageItem::setItemGeometry(qreal x, qreal y, qreal w, bool centered)
 {
     if (width() <= w && centered)
         setPos(x + w/2 - width()/2, y);

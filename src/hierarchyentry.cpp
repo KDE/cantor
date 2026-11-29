@@ -391,7 +391,7 @@ void HierarchyEntry::layOutForWidth(qreal entry_zone_x, qreal w, bool force)
 
     m_hierarchyLevelItem->setPos(entry_zone_x - m_hierarchyLevelItem->width() - HorizontalSpacing, 0);
 
-    m_textItem->setGeometry(entry_zone_x, 0, w - margin - entry_zone_x);
+    m_textItem->setItemGeometry(entry_zone_x, 0, w - margin - entry_zone_x);
     setSize(QSizeF(m_textItem->width() + margin + entry_zone_x, std::max(m_textItem->height(), m_hierarchyLevelItem->height()) + VerticalMargin));
 }
 

@@ -50,7 +50,7 @@ TextResultItem::TextResultItem(WorksheetEntry* parent, Cantor::Result* result)
 
 double TextResultItem::setGeometry(double x, double y, double w)
 {
-    WorksheetTextItem::setGeometry(x, y, w);
+    WorksheetTextItem::setItemGeometry(x, y, w);
     collapseExtraLines();
     return height();
 }

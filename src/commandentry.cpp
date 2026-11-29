@@ -1489,7 +1489,7 @@ void CommandEntry::layOutForWidth(qreal entry_zone_x, qreal w, bool force)
 
     const qreal margin = worksheet()->isPrinting() ? 0 : RightMargin;
 
-    m_commandItem->setGeometry(x, 0, w - x - margin);
+    m_commandItem->setItemGeometry(x, 0, w - x - margin);
     width = qMax(width, m_commandItem->width() + margin);
 
     const QFont font = m_commandItem->view()->font();
@@ -1512,14 +1512,14 @@ void CommandEntry::layOutForWidth(qreal entry_zone_x, qreal w, bool force)
     for (auto* item : m_informationItems)
     {
         y += VerticalSpacing;
-        y += item->setGeometry(x, y, w - x - margin);
+        y += item->setItemGeometry(x, y, w - x - margin);
         width = qMax(width, item->width() + margin);
     }
 
     if (m_errorItem)
     {
         y += VerticalSpacing;
-        y += m_errorItem->setGeometry(x,y,w - x - margin);
+        y += m_errorItem->setItemGeometry(x,y,w - x - margin);
         width = qMax(width, m_errorItem->width() + margin);
     }
 

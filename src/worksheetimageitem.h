@@ -29,7 +29,7 @@ class WorksheetImageItem : public QGraphicsObject
 
     bool imageIsValid();
 
-    virtual qreal setGeometry(qreal x, qreal y, qreal w, bool centered=false);
+    virtual qreal setItemGeometry(qreal x, qreal y, qreal w, bool centered=false);
 
     qreal height() const;
     qreal width() const;

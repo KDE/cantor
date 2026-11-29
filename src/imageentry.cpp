@@ -467,10 +467,10 @@ void ImageEntry::layOutForWidth(qreal entry_zone_x, qreal w, bool force)
 
     double width;
     if (m_imageItem && m_imageItem->isVisible()) {
-        m_imageItem->setGeometry(entry_zone_x, 0, w - margin - entry_zone_x, true);
+        m_imageItem->setItemGeometry(entry_zone_x, 0, w - margin - entry_zone_x, true);
         width = m_imageItem->width();
     } else {
-        m_textItem->setGeometry(entry_zone_x, 0, w - margin - entry_zone_x, false);
+        m_textItem->setItemGeometry(entry_zone_x, 0, w - margin - entry_zone_x, false);
         width = m_textItem->width();
     }
 

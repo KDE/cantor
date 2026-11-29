@@ -99,7 +99,7 @@ void WorksheetTextItem::testSize()
     }
 }
 
-qreal WorksheetTextItem::setGeometry(qreal x, qreal y, qreal w, bool centered)
+qreal WorksheetTextItem::setItemGeometry(qreal x, qreal y, qreal w, bool centered)
 {
     if (m_size.width() < w && centered)
         setPos(x + w/2 - m_size.width()/2, y);
