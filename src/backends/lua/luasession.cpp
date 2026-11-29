@@ -275,6 +275,9 @@ Cantor::Expression* LuaSession::evaluateExpression(const QString& cmd, Cantor::E
 
 void LuaSession::runFirstExpression()
 {
+    if (!m_process)
+        return;
+
     // in the error case LuaJIT sends the prompt with the empty output to stdout _and_ the error message to stderr after this.
     // here we need to remember the expression since the queue is already empty when readError() is called.
     m_lastExpression = static_cast<LuaExpression*>(expressionQueue().first());

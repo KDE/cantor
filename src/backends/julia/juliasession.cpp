@@ -259,6 +259,9 @@ void JuliaSession::reportServerProcessError(QProcess::ProcessError serverError)
 
 void JuliaSession::runFirstExpression()
 {
+    if (!m_interface)
+        return;
+
     auto* expr = expressionQueue().first();
     expr->setStatus(Cantor::Expression::Computing);
 
