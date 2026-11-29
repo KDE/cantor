@@ -12,6 +12,9 @@
           [this] {
                 #ifdef Q_OS_WIN
                 return QUrl::fromLocalFile(QStandardPaths::findExecutable( QLatin1String("octave.exe") ));
+                #elif defined(Q_OS_MAC)
+                QString cli = QStandardPaths::findExecutable( QLatin1String("octave-cli") );
+                return QUrl::fromLocalFile(!cli.isEmpty() ? cli : QStandardPaths::findExecutable( QLatin1String("octave") ));
                 #else
                 return QUrl::fromLocalFile(QStandardPaths::findExecutable( QLatin1String("octave") ));
                 #endif
