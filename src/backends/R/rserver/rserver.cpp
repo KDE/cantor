@@ -425,10 +425,10 @@ QString RServer::requestInput(const QString& prompt)
 {
     if (!m_client)
     {
-        // Client disconnected, exit R
+        // Client disconnected - use _exit() instead of QCoreApplication::quit()
+        // to avoid R's callback loop continuing after client disconnect
         qDebug() << "RServer::requestInput: no client, exiting";
-        QCoreApplication::quit();
-        return QString();
+        _exit(0);
     }
 
     m_requestCache.clear();
@@ -442,16 +442,14 @@ QString RServer::requestInput(const QString& prompt)
         {
             // Client disconnected while waiting
             qDebug() << "RServer::requestInput: client disconnected, exiting";
-            QCoreApplication::quit();
-            return QString();
+            _exit(0);
         }
 
         // Check socket state before waiting - socket may be disconnecting
         if (m_client->state() != QLocalSocket::ConnectedState)
         {
             qDebug() << "RServer::requestInput: socket not connected, exiting";
-            QCoreApplication::quit();
-            return QString();
+            _exit(0);
         }
 
         if (m_client->waitForReadyRead(100))
