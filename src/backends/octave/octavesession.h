@@ -49,13 +49,11 @@ class OctaveSession : public Cantor::Session
         QString m_output;
         QString m_plotFilePrefixPath;
         bool m_isIntegratedPlotsEnabled{false}; // Better move it in worksheet, like isCompletion, etc.
-        bool m_writableTempFolder{false};
 
     private:
         void readFromOctave(QByteArray);
         bool isDoNothingCommand(const QString&);
         bool isSpecialOctaveCommand(const QString&);
-        void checkWritableTempFolder();
 
     private Q_SLOTS:
         void readOutput();

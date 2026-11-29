@@ -63,6 +63,7 @@ void OctaveSession::login()
     args << QLatin1String("--silent");
     args << QLatin1String("--interactive");
     args << QLatin1String("--persist");
+    args << QLatin1String("--no-gui");
 
     // Setting prompt and subprompt
     args << QLatin1String("--eval");
@@ -83,9 +84,6 @@ void OctaveSession::login()
     // Do not show extra text in help commands
     args << QLatin1String("--eval");
     args << QLatin1String("suppress_verbose_help_message(1);");
-
-    // check whether we can write to the temp folder for integrated plot files
-    checkWritableTempFolder();
 
     m_process->start(OctaveSettings::path().toLocalFile(), args);
     qDebug() << "starting " << m_process->program();
@@ -365,48 +363,12 @@ bool OctaveSession::isSpecialOctaveCommand(const QString& command)
 
 bool OctaveSession::isIntegratedPlotsEnabled() const
 {
-    return OctaveSettings::integratePlots() && m_writableTempFolder;
+    return OctaveSettings::integratePlots();
 }
 
 QString OctaveSession::plotFilePrefixPath() const
 {
     return m_plotFilePrefixPath;
-}
-
-/*!
- * check whether we can write to the temp folder for integrated plot files.
- */
-void OctaveSession::checkWritableTempFolder() {
-    QString filename = QDir::tempPath() + QLatin1String("/cantor_octave_plot_integration_test.txt");
-    QFile::remove(filename); // Remove previous file, if present
-    int test_number = rand() % 1000;
-
-    QStringList args;
-    args << QLatin1String("--no-init-file");
-    args << QLatin1String("--no-gui");
-    args << QLatin1String("--eval");
-    args << QString::fromLatin1("file_id = fopen('%1', 'w'); fdisp(file_id, %2); fclose(file_id);").arg(filename).arg(test_number);
-
-    QString errorMsg;
-    m_writableTempFolder = Cantor::Backend::testProgramWritable(
-        OctaveSettings::path().toLocalFile(),
-        args,
-        filename,
-        QString::number(test_number),
-        &errorMsg
-    );
-
-    if (!m_writableTempFolder)
-    {
-        KMessageBox::error(nullptr,
-            i18n("Plot integration test failed.")+
-            QLatin1String("\n\n")+
-            errorMsg+
-            QLatin1String("\n\n")+
-            i18n("The integration of plots will be disabled."),
-            i18n("Cantor")
-        );
-    }
 }
 
 void OctaveSession::sendInputToProcess(const QString& input)
