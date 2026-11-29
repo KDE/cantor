@@ -315,6 +315,7 @@ void WorksheetImageItem::contextMenuEvent(QGraphicsSceneContextMenuEvent *event)
 
 void WorksheetImageItem::focusInEvent(QFocusEvent* event)
 {
+    m_keepHandlesVisible = false;
     for (auto* handle : m_resizeHandles)
         handle->setVisible(m_resizable);
     update();
@@ -323,7 +324,40 @@ void WorksheetImageItem::focusInEvent(QFocusEvent* event)
 
 void WorksheetImageItem::focusOutEvent(QFocusEvent* event)
 {
-    if (!m_resizePosition) {
+    if (m_resizePosition) {
+        // Don't hide during active resize
+        update();
+        QGraphicsObject::focusOutEvent(event);
+        return;
+    }
+
+    // After resize, tolerate focus loss from internal layout recalc but not user action
+    // Also keep visible for popup menus and window focus changes
+    if (m_keepHandlesVisible && (event->reason() == Qt::ActiveWindowFocusReason || event->reason() == Qt::PopupFocusReason)) {
+        m_keepHandlesVisible = false;
+        update();
+        QGraphicsObject::focusOutEvent(event);
+        return;
+    }
+
+    // For popup menu on selected item, keep handles
+    if (event->reason() == Qt::PopupFocusReason) {
+        update();
+        QGraphicsObject::focusOutEvent(event);
+        return;
+    }
+
+    // User clicked elsewhere or genuine focus change - hide handles
+    m_keepHandlesVisible = false;
+
+    bool hoverOnHandle = false;
+    for (auto* handle : m_resizeHandles) {
+        if (handle->isUnderMouse()) {
+            hoverOnHandle = true;
+            break;
+        }
+    }
+    if (!hoverOnHandle) {
         for (auto* handle : m_resizeHandles)
             handle->hide();
     }
@@ -337,6 +371,7 @@ void WorksheetImageItem::beginResize(int position, const QPointF& scenePos)
     m_resizeStartScenePos = scenePos;
     m_resizeStartItemPos = pos();
     m_resizeStartSize = m_size;
+    m_keepHandlesVisible = true;
     Q_EMIT resizeStarted(position == TopLeft || position == TopRight);
 }
 
@@ -365,11 +400,7 @@ void WorksheetImageItem::endResize()
 
     m_resizePosition = 0;
     Q_EMIT resizeFinished(m_size);
-
-    if (!hasFocus()) {
-        for (auto* handle : m_resizeHandles)
-            handle->hide();
-    }
+    QMetaObject::invokeMethod(this, [this]() { setFocus(Qt::MouseFocusReason); }, Qt::QueuedConnection);
 }
 
 void WorksheetImageItem::updateResizeHandlePositions()

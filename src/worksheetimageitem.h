@@ -80,6 +80,7 @@ class WorksheetImageItem : public QGraphicsObject
     QSizeF m_resizeStartSize;
     int m_resizePosition{0};
     bool m_resizable{false};
+    bool m_keepHandlesVisible{false};
 };
 
 #endif //WORKSHEETIMAGEITEM_H
