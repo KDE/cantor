@@ -171,7 +171,11 @@ QString MaximaExpression::internalCommand()
         if (!m_isDraw)
         {
             QString params;
-            const auto& fileName = m_tempFile->fileName();
+            QString fileName = m_tempFile->fileName();
+#ifdef Q_OS_WIN
+            // gnuplot interprets backslashes as escape chars
+            fileName.replace(QLatin1Char('\\'), QLatin1Char('/'));
+#endif
             int w, h;
             if (MaximaSettings::inlinePlotFormat() == 0) // pdf
             {
@@ -203,6 +207,10 @@ QString MaximaExpression::internalCommand()
         {
             //strip off the extension ".png", etc. - the terminal parameter for draw() is adding the extension additionally
             QString fileName = m_tempFile->fileName();
+#ifdef Q_OS_WIN
+            // gnuplot interprets backslashes as escape chars
+            fileName.replace(QLatin1Char('\\'), QLatin1Char('/'));
+#endif
             QString extension = fileName.right(3);
             fileName = fileName.left(fileName.length() - 4);
             const QString params = QLatin1String("terminal=%1, file_name = \"%2\"").arg(extension, fileName);
