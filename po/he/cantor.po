@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 00:59+0000\n"
+"POT-Creation-Date: 2026-11-30 00:54+0000\n"
 "PO-Revision-Date: 2026-11-19 09:42+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -475,7 +475,7 @@ msgstr "הפעלת תהליך julia נכשל."
 msgid "Communication with Julia process failed for unknown reasons."
 msgstr "התקשורת עם תהליך julia נכשל מסיבות לא ברורות."
 
-#: backends/julia/juliasession.cpp:323
+#: backends/julia/juliasession.cpp:326
 #, kde-format
 msgid ""
 "For Julia only GR (https://gr-framework.org/), a framework for visualization "
@@ -963,33 +963,15 @@ msgstr "נוצר קובץ תמונה שגוי."
 msgid "Octave script file (*.m)"
 msgstr "קובץ סקריפט Octave ‏(‎*.m)"
 
-#: backends/octave/octavesession.cpp:96
+#: backends/octave/octavesession.cpp:94
 #, kde-format
 msgid "Failed to start Octave, please check Octave installation."
 msgstr "הפעלת Octave נכשלה, נא לבדוק אם ההתקנה של Octave תקינה."
 
-#: backends/octave/octavesession.cpp:280 backends/sage/sageexpression.cpp:50
+#: backends/octave/octavesession.cpp:281 backends/sage/sageexpression.cpp:50
 #, kde-format
 msgid "Syntax Error"
 msgstr "שגיאת תחביר"
-
-#: backends/octave/octavesession.cpp:402
-#, kde-format
-msgid "Plot integration test failed."
-msgstr "בדיקת שילוב שרטוט נכשלה."
-
-#: backends/octave/octavesession.cpp:406
-#, kde-format
-msgid "The integration of plots will be disabled."
-msgstr "שילוב שרטוטים מושבת."
-
-#: backends/octave/octavesession.cpp:407 backends/sage/sagesession.cpp:358
-#: backends/sage/sagesession.cpp:369 cantor.cpp:247 cantor.cpp:249
-#: cantor.cpp:464 cantor.cpp:471 lib/session.cpp:334 main.cpp:64 main.cpp:121
-#: markdownentry.cpp:1168 textentry.cpp:861 worksheet.cpp:1646
-#, kde-format
-msgid "Cantor"
-msgstr "Cantor"
 
 #: backends/python/pythonbackend.cpp:67
 #, kde-format
@@ -1028,22 +1010,22 @@ msgstr "קובץ סקריפט Python‏ (‎*.py)"
 msgid "Failed to start Python, please check Python installation."
 msgstr "הפעלת Python נכשלה, נא לבדוק שההתקנה של Python תקינה."
 
-#: backends/python/pythonsession.cpp:269
+#: backends/python/pythonsession.cpp:272
 #, kde-format
 msgid "Cantor Python server stopped working."
 msgstr "שרת ה־Python של Cantor הפסיק לתפקד."
 
-#: backends/python/pythonsession.cpp:273
+#: backends/python/pythonsession.cpp:276
 #, kde-format
 msgid "Failed to start Cantor python server."
 msgstr "הפעלת שרת ה־Python של Cantor נכשלה."
 
-#: backends/python/pythonsession.cpp:277
+#: backends/python/pythonsession.cpp:280
 #, kde-format
 msgid "Communication with Cantor python server failed for unknown reasons."
 msgstr "התקשורת עם שרת ה־Python של Cantor נכשלה מסיבות לא ידועות."
 
-#: backends/python/pythonsession.cpp:303
+#: backends/python/pythonsession.cpp:306
 #, kde-format
 msgid ""
 "For using integrated graphics with Matplotlib package, you need to install "
@@ -1052,7 +1034,7 @@ msgstr ""
 "כדי להשתמש בגרפיקה משולבת עם חבילת Matplotlib, יש להתקין תחילה חבילת Python "
 "בשם „matplotlib”."
 
-#: backends/python/pythonsession.cpp:309
+#: backends/python/pythonsession.cpp:312
 #, kde-format
 msgid ""
 "For using integrated graphic with Plot.ly, you need to install \"plotly\" "
@@ -2340,7 +2322,7 @@ msgstr "שגיאה בפתיחת הקובץ %1"
 msgid "R script file (*.R)"
 msgstr "קובץ סקריפט R‏ (‎*.R)"
 
-#: backends/R/rserver/rserver.cpp:335
+#: backends/R/rserver/rserver.cpp:337
 #, kde-format
 msgid "Error Parsing Command"
 msgstr "שגיאה בפיענוח פקודה"
@@ -2474,6 +2456,14 @@ msgstr ""
 #, kde-format
 msgid "The Sage process crashed while evaluating this expression"
 msgstr "תהליך Sage קרס תוך כדי פיענוח הביטוי"
+
+#: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
+#: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: textentry.cpp:861 worksheet.cpp:1646
+#, kde-format
+msgid "Cantor"
+msgstr "Cantor"
 
 #: backends/sage/sagesession.cpp:358
 #, kde-format
@@ -5275,6 +5265,12 @@ msgstr ""
 #, kde-format
 msgid "Select Color"
 msgstr "בחירת צבע"
+
+#~ msgid "Plot integration test failed."
+#~ msgstr "בדיקת שילוב שרטוט נכשלה."
+
+#~ msgid "The integration of plots will be disabled."
+#~ msgstr "שילוב שרטוטים מושבת."
 
 #~ msgid ""
 #~ "<h1>R' Help System: <i>help()</i> and <i>?</i>:</h1><br>The <i>help()</i> "

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 00:59+0000\n"
+"POT-Creation-Date: 2026-11-30 00:54+0000\n"
 "PO-Revision-Date: 2024-04-22 16:04\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -474,7 +474,7 @@ msgstr "启动 Julia 进程失败。"
 msgid "Communication with Julia process failed for unknown reasons."
 msgstr "与 Julia 进程的通信由于未知原因而失败。"
 
-#: backends/julia/juliasession.cpp:323
+#: backends/julia/juliasession.cpp:326
 #, kde-format
 msgid ""
 "For Julia only GR (https://gr-framework.org/), a framework for visualization "
@@ -952,33 +952,15 @@ msgstr "生成无效的图像文件。"
 msgid "Octave script file (*.m)"
 msgstr "Octave 脚本文件 (*.m)"
 
-#: backends/octave/octavesession.cpp:96
+#: backends/octave/octavesession.cpp:94
 #, kde-format
 msgid "Failed to start Octave, please check Octave installation."
 msgstr "启动 Octave失败，请检查 Octave 安装。"
 
-#: backends/octave/octavesession.cpp:280 backends/sage/sageexpression.cpp:50
+#: backends/octave/octavesession.cpp:281 backends/sage/sageexpression.cpp:50
 #, kde-format
 msgid "Syntax Error"
 msgstr "语法错误"
-
-#: backends/octave/octavesession.cpp:402
-#, kde-format
-msgid "Plot integration test failed."
-msgstr "绘图集成测试失败。"
-
-#: backends/octave/octavesession.cpp:406
-#, kde-format
-msgid "The integration of plots will be disabled."
-msgstr "绘图集成将被禁用。"
-
-#: backends/octave/octavesession.cpp:407 backends/sage/sagesession.cpp:358
-#: backends/sage/sagesession.cpp:369 cantor.cpp:247 cantor.cpp:249
-#: cantor.cpp:464 cantor.cpp:471 lib/session.cpp:334 main.cpp:64 main.cpp:121
-#: markdownentry.cpp:1168 textentry.cpp:861 worksheet.cpp:1646
-#, kde-format
-msgid "Cantor"
-msgstr "Cantor"
 
 #: backends/python/pythonbackend.cpp:67
 #, kde-format
@@ -1017,22 +999,22 @@ msgstr "Python 脚本文件 (*.py)"
 msgid "Failed to start Python, please check Python installation."
 msgstr "启动 Python 失败，请检查 Python 安装。"
 
-#: backends/python/pythonsession.cpp:269
+#: backends/python/pythonsession.cpp:272
 #, kde-format
 msgid "Cantor Python server stopped working."
 msgstr "Cantor Python 服务器停止了工作。"
 
-#: backends/python/pythonsession.cpp:273
+#: backends/python/pythonsession.cpp:276
 #, kde-format
 msgid "Failed to start Cantor python server."
 msgstr "无法启动 Cantor python 服务器。"
 
-#: backends/python/pythonsession.cpp:277
+#: backends/python/pythonsession.cpp:280
 #, kde-format
 msgid "Communication with Cantor python server failed for unknown reasons."
 msgstr "与 Cantor python 服务器的通信由于未知原因而失败。"
 
-#: backends/python/pythonsession.cpp:303
+#: backends/python/pythonsession.cpp:306
 #, kde-format
 msgid ""
 "For using integrated graphics with Matplotlib package, you need to install "
@@ -1040,7 +1022,7 @@ msgid ""
 msgstr ""
 "要使用 Matplotlib 包的集成图形，您需要先安装 \"matplotlib\" python 包。"
 
-#: backends/python/pythonsession.cpp:309
+#: backends/python/pythonsession.cpp:312
 #, kde-format
 msgid ""
 "For using integrated graphic with Plot.ly, you need to install \"plotly\" "
@@ -2301,7 +2283,7 @@ msgstr "打开文件 %1 出错"
 msgid "R script file (*.R)"
 msgstr "R 脚本文件 (*.R)"
 
-#: backends/R/rserver/rserver.cpp:335
+#: backends/R/rserver/rserver.cpp:337
 #, kde-format
 msgid "Error Parsing Command"
 msgstr "解析命令出错"
@@ -2435,6 +2417,14 @@ msgstr "无法决定 Sage 版本。请检查您的安装和 sage -v 的输出。
 #, kde-format
 msgid "The Sage process crashed while evaluating this expression"
 msgstr "计算此算式时 Sage 进程崩溃"
+
+#: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
+#: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: textentry.cpp:861 worksheet.cpp:1646
+#, kde-format
+msgid "Cantor"
+msgstr "Cantor"
 
 #: backends/sage/sagesession.cpp:358
 #, kde-format
@@ -5208,3 +5198,9 @@ msgstr ""
 #, kde-format
 msgid "Select Color"
 msgstr "选择颜色"
+
+#~ msgid "Plot integration test failed."
+#~ msgstr "绘图集成测试失败。"
+
+#~ msgid "The integration of plots will be disabled."
+#~ msgstr "绘图集成将被禁用。"
