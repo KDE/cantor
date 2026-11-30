@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 03:58+0000\n"
-"PO-Revision-Date: 2026-10-09 16:10+0200\n"
+"PO-Revision-Date: 2026-11-22 08:19+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2331,6 +2331,23 @@ msgid ""
 "padding: 8px; border-radius: 4px;\">help(rlm, package=\"MASS\")\n"
 "help(package=\"MASS\")       # package index</pre></div>"
 msgstr ""
+"<div style=\"line-height: 1.4;\"><h3 style=\"color: #2277dd; margin: 12px 0 "
+"6px 0;\"><b>Sistema di aiuto su R</b></h3><p style=\"margin: 4px 0;\">La "
+"funzione <code>help()</code> e l'operatore di aiuto <code>?</code> in R "
+"forniscono l'accesso alle pagine della documentazione oer le funzioni, gli "
+"insiemi di dati e gli altri oggetti di R.</p><h4 style=\"color: #2277dd; "
+"margin: 12px 0 6px 0;\"><b>Esempi</b></h4><pre style=\"background-color: "
+"#d0d0d0; color: #000000; padding: 8px; border-radius: 4px;\">help(lm)      # "
+"Aiuto sulla funzione del modello lineare\n"
+"?lm           # come sopra\n"
+"?\"?\"          # aiuto sull'operatore ?\n"
+"example(lm)   # esegue gli esempi per lm</pre><h4 style=\"color: #2277dd; "
+"margin: 12px 0 6px 0;\"><b>Guida al pacchetto</b></h4><p style=\"margin: 4px "
+"0;\">Per visualizzare l'aiuto su una funzione contenuta in un pacchetto al "
+"momento non caricato, specifica il nome del pacchetto:</p><pre style="
+"\"background-color: #d0d0d0; color: #000000; padding: 8px; border-radius: "
+"4px;\">help(rlm, package=\"MASS\")\n"
+"help(package=\"MASS\")       # indice dei pacchetti</pre></div>"
 
 #: backends/R/rbackend.cpp:120
 #, kde-format
@@ -2357,6 +2374,8 @@ msgid ""
 "help.start() is not supported in embedded R mode. Use help(topic) or ?topic "
 "instead."
 msgstr ""
+"help.start() non è supportato nella modalità R incorporata. Utilizzare "
+"invece help(argomento) o ?argomento."
 
 #: backends/R/rexpression.cpp:199 backends/R/rexpression.cpp:200
 #, kde-format
@@ -2380,10 +2399,9 @@ msgid "Url to the local R documentation"
 msgstr "URL della documentazione locale di R"
 
 #: backends/R/rsession.cpp:87
-#, fuzzy, kde-format
-#| msgid "Path to Cantor python server executable"
+#, kde-format
 msgid "Failed to find cantor_rserver executable."
-msgstr "Percorso del server Python di Cantor"
+msgstr "Impossibile trovare l'eseguibile cantor_rserver."
 
 #: backends/R/rsession.cpp:99
 #, kde-format
@@ -2396,22 +2414,23 @@ msgid ""
 "R initialization failed. Please check that R is installed and R_HOME is set "
 "correctly."
 msgstr ""
+"Inizializzazione di R non riuscita. Verifica che R sia installato, e che "
+"R_HOME sia stato impostato correttamente."
 
 #: backends/R/rsession.cpp:137
 #, kde-format
 msgid "R server did not respond."
-msgstr ""
+msgstr "Il server R non ha risposto."
 
 #: backends/R/rsession.cpp:157
-#, fuzzy, kde-format
-#| msgid "Failed to start Cantor python server."
+#, kde-format
 msgid "Failed to connect to R server: %1"
-msgstr "Impossibile avviare il server Python di Cantor."
+msgstr "Impossibile connettersi al server R: %1"
 
 #: backends/R/rsession.cpp:423
 #, kde-format
 msgid "Lost connection to R server"
-msgstr ""
+msgstr "Connessione col server R persa"
 
 #: backends/R/rsettingswidget.cpp:30
 #, kde-format
