@@ -82,8 +82,8 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     layout->addWidget(findPage);
     layout->addWidget(resetZoom);
 
-    QWidget* toolBarContainer = new QWidget(this);
-    toolBarContainer->setLayout(layout);
+    m_toolBarContainer = new QWidget(this);
+    m_toolBarContainer->setLayout(layout);
 
     // Add zoom in, zoom out behaviour on SHIFT++ and SHIFT--
     auto zoomIn = new QShortcut(QKeySequence(Qt::SHIFT | Qt::Key_Plus), this);
@@ -112,6 +112,34 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     //stack widget containing the web view and the content widget (will be added later in updateBacked())
     m_stackedWidget = new QStackedWidget(this);
     m_stackedWidget->addWidget(m_webEngineView);
+
+    //placeholder widget with "Download Documentation" button shown when no docs are available
+    auto* placeholderWidget = new QWidget(this);
+    auto* placeholderLayout = new QVBoxLayout(placeholderWidget);
+    placeholderLayout->addStretch();
+
+    //large icon
+    auto* iconLabel = new QLabel(placeholderWidget);
+    iconLabel->setPixmap(QIcon::fromTheme(QLatin1String("help-contents")).pixmap(64, 64));
+    iconLabel->setAlignment(Qt::AlignCenter);
+    placeholderLayout->addWidget(iconLabel);
+
+    //info text
+    auto* infoLabel = new QLabel(i18n("No documentation available for this backend."), placeholderWidget);
+    infoLabel->setAlignment(Qt::AlignCenter);
+    placeholderLayout->addWidget(infoLabel);
+
+    placeholderLayout->addSpacing(10);
+
+    //configure button
+    auto* bConfigureDoc = new QPushButton(i18n("Configure Documentation..."), placeholderWidget);
+    bConfigureDoc->setIcon(QIcon::fromTheme(QLatin1String("configure")));
+    bConfigureDoc->setSizePolicy(QSizePolicy::Fixed, QSizePolicy::Fixed);
+    placeholderLayout->addWidget(bConfigureDoc, 0, Qt::AlignCenter);
+
+    placeholderLayout->addStretch();
+    m_stackedWidget->addWidget(placeholderWidget);
+    connect(bConfigureDoc, &QPushButton::clicked, this, [this]{ Q_EMIT requestOpenSettings(m_backend); });
 
     /////////////////////////////////
     // Find in Page widget layout //
@@ -156,13 +184,13 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
 
     // Add topmost toolbar, display area and find in page widget in a Vertical layout
     QVBoxLayout* vlayout = new QVBoxLayout(this);
-    vlayout->addWidget(toolBarContainer);
+    vlayout->addWidget(m_toolBarContainer);
     vlayout->addWidget(m_stackedWidget);
     vlayout->addWidget(findPageWidgetContainer);
 
     connect(m_documentationSelector, QOverload<int>::of(&QComboBox::currentIndexChanged), [=] {
         updateDocumentation();
-        m_stackedWidget->setCurrentIndex(1);
+        m_stackedWidget->setCurrentIndex(2);
     });
 
     connect(m_stackedWidget, &QStackedWidget::currentChanged, [=]{
@@ -173,7 +201,7 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     });
 
     connect(home, &QPushButton::clicked, [=]{
-        m_stackedWidget->setCurrentIndex(1); //navigate to the content widget
+        m_stackedWidget->setCurrentIndex(2); //navigate to the content widget
         findPageWidgetContainer->hide();
     });
 
@@ -262,10 +290,14 @@ void DocumentationPanelWidget::updateBackend(const QString& newBackend)
     if (!m_docNames.isEmpty())
     {
         m_webEngineView->show();
-        m_stackedWidget->setCurrentIndex(1);
+        m_toolBarContainer->show();
+        m_stackedWidget->setCurrentIndex(2); //show the content widget
     }
     else
-        m_webEngineView->hide();
+    {
+        m_toolBarContainer->hide();
+        m_stackedWidget->setCurrentIndex(1); //show the placeholder with "Download Documentation" button
+    }
 }
 
 /*!

@@ -25,7 +25,10 @@ QWidget* DocumentationPanelPlugin::widget()
     {
         m_widget = new DocumentationPanelWidget(parentWidget());
         if (m_cantorShell)
+        {
             connect(m_cantorShell, SIGNAL(requestDocumentation(QString)), m_widget, SLOT(contextSensitiveHelp(QString)));
+            connect(m_widget, SIGNAL(requestOpenSettings(QString)), m_cantorShell, SLOT(showSettings(QString)));
+        }
     }
 
     return m_widget;
@@ -43,7 +46,10 @@ void DocumentationPanelPlugin::connectToShell(QObject* cantorShell)
 
     // when using cantor in labplot, connectToShell() is called after widget() so we need to connect here, too
     if (m_widget)
+    {
         connect(m_cantorShell, SIGNAL(requestDocumentation(QString)), m_widget, SLOT(contextSensitiveHelp(QString)));
+        connect(m_widget, SIGNAL(requestOpenSettings(QString)), m_cantorShell, SLOT(showSettings(QString)));
+    }
 }
 
 Cantor::PanelPlugin::State DocumentationPanelPlugin::saveState()

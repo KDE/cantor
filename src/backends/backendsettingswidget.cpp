@@ -75,3 +75,10 @@ void BackendSettingsWidget::fileNameChanged(const QString& fileName) {
     else
         m_urlRequester->setStyleSheet(QString());
 }
+
+#ifdef HAVE_EMBEDDED_DOCUMENTATION
+void BackendSettingsWidget::showDocumentationTab() {
+    if (m_tabWidget && m_tabDocumentation)
+        m_tabWidget->setCurrentWidget(m_tabDocumentation);
+}
+#endif

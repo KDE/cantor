@@ -121,6 +121,7 @@ private Q_SLOTS:
     void closeTab(int index = -1);
 
     void showSettings();
+    void showSettings(const QString& backend);
 
     void openExample();
 

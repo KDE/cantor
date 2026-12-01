@@ -768,6 +768,11 @@ void CantorShell::closeEvent(QCloseEvent* event) {
 
 void CantorShell::showSettings()
 {
+    showSettings(QString());
+}
+
+void CantorShell::showSettings(const QString& backend)
+{
     migrateHierarchyFontSettings();
 
     KConfigDialog *dialog = new KConfigDialog(this,  QLatin1String("settings"), Settings::self());
@@ -808,10 +813,27 @@ void CantorShell::showSettings()
 
     dialog->addPage(generalSettings, i18n("General"), QLatin1String("preferences-other"));
     dialog->addPage(tocSettings, i18n("Table of Contents"), QLatin1String("view-list-tree"));
-    for (auto* backend : Cantor::Backend::availableBackends())
+    KPageWidgetItem* targetPage = nullptr;
+    QWidget* targetWidget = nullptr;
+    for (auto* b : Cantor::Backend::availableBackends())
     {
-        if (backend->config()) //It has something to configure, so add it to the dialog
-            dialog->addPage(backend->settingsWidget(dialog), backend->config(), backend->name(),  backend->icon());
+        if (b->config()) //It has something to configure, so add it to the dialog
+        {
+            auto* settingsWidget = b->settingsWidget(dialog);
+            auto* page = dialog->addPage(settingsWidget, b->config(), b->name(), b->icon());
+            if (b->name() == backend)
+            {
+                targetPage = page;
+                targetWidget = settingsWidget;
+            }
+        }
+    }
+
+    if (targetPage)
+    {
+        dialog->setCurrentPage(targetPage);
+        if (targetWidget)
+            QMetaObject::invokeMethod(targetWidget, "showDocumentationTab");
     }
 
     connect(dialog, &KConfigDialog::settingsChanged, this, &CantorShell::settingsChanges);

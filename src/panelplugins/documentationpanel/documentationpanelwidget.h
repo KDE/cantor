@@ -39,6 +39,7 @@ class DocumentationPanelWidget : public QWidget
 
   Q_SIGNALS:
     void zoomFactorChanged();
+    void requestOpenSettings(const QString& backend);
 
   private Q_SLOTS:
     void contextSensitiveHelp(const QString&);
@@ -70,6 +71,7 @@ class DocumentationPanelWidget : public QWidget
 
     QComboBox* m_documentationSelector = nullptr;
     QString m_currentQchFileName;
+    QWidget* m_toolBarContainer = nullptr;
 };
 
 // class for handling of custom url scheme ie. qthelp:// inside QWebEngineView

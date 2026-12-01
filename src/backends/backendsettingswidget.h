@@ -52,6 +52,9 @@ protected:
 public Q_SLOTS:
     void tabChanged(int);
     void fileNameChanged(const QString&);
+#ifdef HAVE_EMBEDDED_DOCUMENTATION
+    void showDocumentationTab();
+#endif
 };
 
 #endif /* BACKENDSETTINGSWIDGET_H */
