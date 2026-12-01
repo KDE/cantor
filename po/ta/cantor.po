@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:54+0000\n"
+"POT-Creation-Date: 2026-12-01 00:55+0000\n"
 "PO-Revision-Date: 2026-08-17 15:18+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -842,7 +842,7 @@ msgstr "சிக்கல்: அதிகப்படியான /*"
 msgid "Error: expected \" before ;"
 msgstr ""
 
-#: backends/maxima/maximaexpression.cpp:468
+#: backends/maxima/maximaexpression.cpp:476
 #, kde-format
 msgid "Waiting for the plot result"
 msgstr "வரைபடத்திற்கு காத்திருக்கிறது"

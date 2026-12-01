@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:54+0000\n"
+"POT-Creation-Date: 2026-12-01 00:55+0000\n"
 "PO-Revision-Date: 2026-11-26 18:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -905,7 +905,7 @@ msgstr "Hata: Çok fazla /*"
 msgid "Error: expected \" before ;"
 msgstr "Hata: ; öncesinde \" bekleniyordu"
 
-#: backends/maxima/maximaexpression.cpp:468
+#: backends/maxima/maximaexpression.cpp:476
 #, kde-format
 msgid "Waiting for the plot result"
 msgstr "Çizim sonucu bekleniyor"
