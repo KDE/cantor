@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 03:58+0000\n"
+"POT-Creation-Date: 2026-12-01 03:08+0000\n"
 "PO-Revision-Date: 2026-11-17 19:38+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -496,7 +496,7 @@ msgstr ""
 "La communication avec la tâche associée à Julia a échoué pour des raisons "
 "inconnues."
 
-#: backends/julia/juliasession.cpp:323
+#: backends/julia/juliasession.cpp:326
 #, kde-format
 msgid ""
 "For Julia only GR (https://gr-framework.org/), a framework for visualization "
@@ -927,7 +927,7 @@ msgstr "Erreur : trop de « /* »"
 msgid "Error: expected \" before ;"
 msgstr "Erreur: « \" » était attendu avant ;"
 
-#: backends/maxima/maximaexpression.cpp:468
+#: backends/maxima/maximaexpression.cpp:476
 #, kde-format
 msgid "Waiting for the plot result"
 msgstr "En attente du résultat du tracé"
@@ -1010,34 +1010,16 @@ msgstr "Fichier d'image généré non valable."
 msgid "Octave script file (*.m)"
 msgstr "Fichier de script Octave (*.m)"
 
-#: backends/octave/octavesession.cpp:96
+#: backends/octave/octavesession.cpp:94
 #, kde-format
 msgid "Failed to start Octave, please check Octave installation."
 msgstr ""
 "Impossible de lancer Maxima. Veuillez vérifier votre installation de Octave."
 
-#: backends/octave/octavesession.cpp:280 backends/sage/sageexpression.cpp:50
+#: backends/octave/octavesession.cpp:281 backends/sage/sageexpression.cpp:50
 #, kde-format
 msgid "Syntax Error"
 msgstr "Erreur de syntaxe"
-
-#: backends/octave/octavesession.cpp:402
-#, kde-format
-msgid "Plot integration test failed."
-msgstr "Échec des tests d'intégration de Plot"
-
-#: backends/octave/octavesession.cpp:406
-#, kde-format
-msgid "The integration of plots will be disabled."
-msgstr "L'intégration des tracés est désactivée."
-
-#: backends/octave/octavesession.cpp:407 backends/sage/sagesession.cpp:358
-#: backends/sage/sagesession.cpp:369 cantor.cpp:247 cantor.cpp:249
-#: cantor.cpp:464 cantor.cpp:471 lib/session.cpp:334 main.cpp:64 main.cpp:121
-#: markdownentry.cpp:1168 textentry.cpp:861 worksheet.cpp:1646
-#, kde-format
-msgid "Cantor"
-msgstr "Cantor"
 
 #: backends/python/pythonbackend.cpp:67
 #, kde-format
@@ -1078,24 +1060,24 @@ msgid "Failed to start Python, please check Python installation."
 msgstr ""
 "Impossible de lancer Python. Veuillez vérifier votre installation de Python."
 
-#: backends/python/pythonsession.cpp:269
+#: backends/python/pythonsession.cpp:272
 #, kde-format
 msgid "Cantor Python server stopped working."
 msgstr "Le serveur Python de Cantor s'est arrêté de fonctionner."
 
-#: backends/python/pythonsession.cpp:273
+#: backends/python/pythonsession.cpp:276
 #, kde-format
 msgid "Failed to start Cantor python server."
 msgstr "Impossible de démarrer le serveur Python de Cantor."
 
-#: backends/python/pythonsession.cpp:277
+#: backends/python/pythonsession.cpp:280
 #, kde-format
 msgid "Communication with Cantor python server failed for unknown reasons."
 msgstr ""
 "La communication avec le serveur Python de Cantor s'est arrêtée pour des "
 "raisons inconnues."
 
-#: backends/python/pythonsession.cpp:303
+#: backends/python/pythonsession.cpp:306
 #, kde-format
 msgid ""
 "For using integrated graphics with Matplotlib package, you need to install "
@@ -1104,7 +1086,7 @@ msgstr ""
 "Pour utiliser le graphisme intégré avec le paquet « matplotlib », vous devez "
 "installer le paquet Python « matplotlib » tout d'abord."
 
-#: backends/python/pythonsession.cpp:309
+#: backends/python/pythonsession.cpp:312
 #, kde-format
 msgid ""
 "For using integrated graphic with Plot.ly, you need to install \"plotly\" "
@@ -2568,6 +2550,14 @@ msgid "The Sage process crashed while evaluating this expression"
 msgstr ""
 "Le processus Sage s'est arrêté de façon anormale lors de l'évaluation de "
 "l'expression"
+
+#: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
+#: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: textentry.cpp:861 worksheet.cpp:1646
+#, kde-format
+msgid "Cantor"
+msgstr "Cantor"
 
 #: backends/sage/sagesession.cpp:358
 #, kde-format
@@ -5440,6 +5430,12 @@ msgstr ""
 #, kde-format
 msgid "Select Color"
 msgstr "Sélectionnez une couleur"
+
+#~ msgid "Plot integration test failed."
+#~ msgstr "Échec des tests d'intégration de Plot"
+
+#~ msgid "The integration of plots will be disabled."
+#~ msgstr "L'intégration des tracés est désactivée."
 
 #~ msgid ""
 #~ "<h1>R' Help System: <i>help()</i> and <i>?</i>:</h1><br>The <i>help()</i> "

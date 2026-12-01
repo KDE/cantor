@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 03:58+0000\n"
+"POT-Creation-Date: 2026-12-01 03:08+0000\n"
 "PO-Revision-Date: 2026-08-17 15:18+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -472,7 +472,7 @@ msgstr ""
 msgid "Communication with Julia process failed for unknown reasons."
 msgstr ""
 
-#: backends/julia/juliasession.cpp:323
+#: backends/julia/juliasession.cpp:326
 #, kde-format
 msgid ""
 "For Julia only GR (https://gr-framework.org/), a framework for visualization "
@@ -842,7 +842,7 @@ msgstr "சிக்கல்: அதிகப்படியான /*"
 msgid "Error: expected \" before ;"
 msgstr ""
 
-#: backends/maxima/maximaexpression.cpp:468
+#: backends/maxima/maximaexpression.cpp:476
 #, kde-format
 msgid "Waiting for the plot result"
 msgstr "வரைபடத்திற்கு காத்திருக்கிறது"
@@ -915,33 +915,15 @@ msgstr "செல்லுபடியாகாத படக்கோப்ப�
 msgid "Octave script file (*.m)"
 msgstr "Octave சிறுநிரல் கோப்பு (*.m)"
 
-#: backends/octave/octavesession.cpp:96
+#: backends/octave/octavesession.cpp:94
 #, kde-format
 msgid "Failed to start Octave, please check Octave installation."
 msgstr ""
 
-#: backends/octave/octavesession.cpp:280 backends/sage/sageexpression.cpp:50
+#: backends/octave/octavesession.cpp:281 backends/sage/sageexpression.cpp:50
 #, kde-format
 msgid "Syntax Error"
 msgstr "இலக்கணப் பிழை"
-
-#: backends/octave/octavesession.cpp:402
-#, kde-format
-msgid "Plot integration test failed."
-msgstr "வரைபட சோதனை தோல்வியடைந்தது."
-
-#: backends/octave/octavesession.cpp:406
-#, kde-format
-msgid "The integration of plots will be disabled."
-msgstr "வரைபட ஒருங்கிணைப்பு முடக்கப்படும்."
-
-#: backends/octave/octavesession.cpp:407 backends/sage/sagesession.cpp:358
-#: backends/sage/sagesession.cpp:369 cantor.cpp:247 cantor.cpp:249
-#: cantor.cpp:464 cantor.cpp:471 lib/session.cpp:334 main.cpp:64 main.cpp:121
-#: markdownentry.cpp:1168 textentry.cpp:861 worksheet.cpp:1646
-#, kde-format
-msgid "Cantor"
-msgstr "கேண்ட்டொர்"
 
 #: backends/python/pythonbackend.cpp:67
 #, kde-format
@@ -979,29 +961,29 @@ msgstr "பைத்தன் சிறுநிரல் கோப்பு (*.
 msgid "Failed to start Python, please check Python installation."
 msgstr ""
 
-#: backends/python/pythonsession.cpp:269
+#: backends/python/pythonsession.cpp:272
 #, kde-format
 msgid "Cantor Python server stopped working."
 msgstr "கேண்ட்டொர் பைத்தன் சேவையகம் முறிவடைந்த‍து."
 
-#: backends/python/pythonsession.cpp:273
+#: backends/python/pythonsession.cpp:276
 #, kde-format
 msgid "Failed to start Cantor python server."
 msgstr "கேண்ட்டொர் பைத்தன் சேவையகத்தைத் துவக்க முடியவில்லை."
 
-#: backends/python/pythonsession.cpp:277
+#: backends/python/pythonsession.cpp:280
 #, kde-format
 msgid "Communication with Cantor python server failed for unknown reasons."
 msgstr ""
 
-#: backends/python/pythonsession.cpp:303
+#: backends/python/pythonsession.cpp:306
 #, kde-format
 msgid ""
 "For using integrated graphics with Matplotlib package, you need to install "
 "\"matplotlib\" python package first."
 msgstr ""
 
-#: backends/python/pythonsession.cpp:309
+#: backends/python/pythonsession.cpp:312
 #, kde-format
 msgid ""
 "For using integrated graphic with Plot.ly, you need to install \"plotly\" "
@@ -2372,6 +2354,14 @@ msgstr ""
 #, kde-format
 msgid "The Sage process crashed while evaluating this expression"
 msgstr ""
+
+#: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
+#: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: textentry.cpp:861 worksheet.cpp:1646
+#, kde-format
+msgid "Cantor"
+msgstr "கேண்ட்டொர்"
 
 #: backends/sage/sagesession.cpp:358
 #, kde-format
@@ -5202,6 +5192,12 @@ msgstr ""
 #| msgid "Text Color"
 msgid "Select Color"
 msgstr "உரையின் நிறம்"
+
+#~ msgid "Plot integration test failed."
+#~ msgstr "வரைபட சோதனை தோல்வியடைந்தது."
+
+#~ msgid "The integration of plots will be disabled."
+#~ msgstr "வரைபட ஒருங்கிணைப்பு முடக்கப்படும்."
 
 #~ msgid "Formatting"
 #~ msgstr "வடிவமைப்பு"
