@@ -5198,9 +5198,3 @@ msgstr ""
 #, kde-format
 msgid "Select Color"
 msgstr "选择颜色"
-
-#~ msgid "Plot integration test failed."
-#~ msgstr "绘图集成测试失败。"
-
-#~ msgid "The integration of plots will be disabled."
-#~ msgstr "绘图集成将被禁用。"

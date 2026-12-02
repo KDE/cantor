@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 03:08+0000\n"
-"PO-Revision-Date: 2026-10-29 07:27+0100\n"
+"PO-Revision-Date: 2026-12-01 12:56+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -2382,11 +2382,13 @@ msgid ""
 "R initialization failed. Please check that R is installed and R_HOME is set "
 "correctly."
 msgstr ""
+"Inicializacija okolja R ni uspela. Preverite, ali je R nameščen in ali je "
+"spremenljivka R_HOME pravilno nastavljena."
 
 #: backends/R/rsession.cpp:137
 #, kde-format
 msgid "R server did not respond."
-msgstr "Strežnik R se ne odziva"
+msgstr "Strežnik R se ne odziva."
 
 #: backends/R/rsession.cpp:157
 #, kde-format
