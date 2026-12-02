@@ -25,6 +25,9 @@ class DocumentationPanelPlugin : public Cantor::PanelPlugin
     Cantor::PanelPlugin::State saveState() override;
     void restoreState(const Cantor::PanelPlugin::State&) override;
 
+  private Q_SLOTS:
+    void settingsChanged();
+
   private:
     DocumentationPanelWidget* m_widget = nullptr;
     QObject* m_cantorShell = nullptr;

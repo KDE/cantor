@@ -28,6 +28,7 @@ QWidget* DocumentationPanelPlugin::widget()
         {
             connect(m_cantorShell, SIGNAL(requestDocumentation(QString)), m_widget, SLOT(contextSensitiveHelp(QString)));
             connect(m_widget, SIGNAL(requestOpenSettings(QString)), m_cantorShell, SLOT(showSettings(QString)));
+            connect(m_cantorShell, SIGNAL(settingsChanges()), this, SLOT(settingsChanged()));
         }
     }
 
@@ -49,6 +50,7 @@ void DocumentationPanelPlugin::connectToShell(QObject* cantorShell)
     {
         connect(m_cantorShell, SIGNAL(requestDocumentation(QString)), m_widget, SLOT(contextSensitiveHelp(QString)));
         connect(m_widget, SIGNAL(requestOpenSettings(QString)), m_cantorShell, SLOT(showSettings(QString)));
+        connect(m_cantorShell, SIGNAL(settingsChanges()), this, SLOT(settingsChanged()));
     }
 }
 
@@ -74,6 +76,12 @@ void DocumentationPanelPlugin::restoreState(const Cantor::PanelPlugin::State& st
         if (state.inners.size() == 1)
             m_widget->showUrl(state.inners.first().toUrl());
     }
+}
+
+void DocumentationPanelPlugin::settingsChanged()
+{
+    if (m_widget && session())
+        m_widget->updateBackend(session()->backend()->name());
 }
 
 K_PLUGIN_FACTORY_WITH_JSON(documentationpanelplugin, "documentationpanelplugin.json", registerPlugin<DocumentationPanelPlugin>();)
