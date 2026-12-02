@@ -36,6 +36,9 @@ Q_OBJECT
 public:
     explicit BackendSettingsWidget(QWidget* parent = nullptr, const QString& id = QString());
 
+Q_SIGNALS:
+    void settingsChanged();
+
 private:
 #ifdef HAVE_EMBEDDED_DOCUMENTATION
     QtHelpConfig* m_docWidget = nullptr;

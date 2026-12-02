@@ -821,6 +821,12 @@ void CantorShell::showSettings(const QString& backend)
         {
             auto* settingsWidget = b->settingsWidget(dialog);
             auto* page = dialog->addPage(settingsWidget, b->config(), b->name(), b->icon());
+
+            // Forward settingsChanged signal from backend settings widget to shell
+            QMetaObject::invokeMethod(settingsWidget, "metaObject", Qt::DirectConnection);
+            if (settingsWidget->metaObject()->indexOfSignal("settingsChanged()") != -1)
+                connect(settingsWidget, SIGNAL(settingsChanged()), this, SIGNAL(settingsChanges()));
+
             if (b->name() == backend)
             {
                 targetPage = page;

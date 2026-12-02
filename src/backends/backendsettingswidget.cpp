@@ -49,6 +49,7 @@ void BackendSettingsWidget::tabChanged(int index) {
         if (!m_docWidget)
         {
             m_docWidget = new QtHelpConfig(m_id);
+            connect(m_docWidget, &QtHelpConfig::settingsChanged, this, &BackendSettingsWidget::settingsChanged);
             auto hboxLayout = new QHBoxLayout(m_tabDocumentation);
             hboxLayout->setContentsMargins({});
             hboxLayout->addWidget(m_docWidget);
