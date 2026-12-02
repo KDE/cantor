@@ -260,14 +260,10 @@ void DocumentationPanelWidget::updateBackend(const QString& newBackend)
         return;
 
     m_backend = newBackend;
-    refreshDocumentation();
-}
 
-void DocumentationPanelWidget::refreshDocumentation()
-{
     m_initializing = true;
 
-    // show all available documentation files for the current backend
+    // show all available documentation files for the new backend
     m_documentationSelector->clear();
     const KConfigGroup& group = KSharedConfig::openConfig(QStringLiteral("cantorrc"))->group(m_backend.toLower());
     m_docNames = group.readEntry(QLatin1String("Names"), QStringList());
@@ -326,19 +322,14 @@ void DocumentationPanelWidget::updateDocumentation()
     if(!m_currentQchFileName.isEmpty())
     {
         const QString& fileNamespace = QHelpEngineCore::namespaceName(m_currentQchFileName);
-        if(m_engine && m_engine->registeredDocumentations().contains(fileNamespace))
+        if(m_engine->registeredDocumentations().contains(fileNamespace))
             m_engine->unregisterDocumentation(m_currentQchFileName);
     }
-
-    //delete the old engine
-    delete m_engine;
-    m_engine = nullptr;
 
     if (m_docNames.isEmpty())
     {
         m_contentWidget = nullptr;
         m_indexWidget = nullptr;
-        m_currentQchFileName.clear();
         return;
     }
 
