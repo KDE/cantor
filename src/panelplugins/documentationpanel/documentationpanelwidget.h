@@ -32,6 +32,7 @@ class DocumentationPanelWidget : public QWidget
     ~DocumentationPanelWidget();
 
     void updateBackend(const QString&);
+    void refreshDocumentation();
     QUrl url() const;
 
   public Q_SLOTS:

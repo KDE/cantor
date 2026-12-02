@@ -81,7 +81,7 @@ void DocumentationPanelPlugin::restoreState(const Cantor::PanelPlugin::State& st
 void DocumentationPanelPlugin::settingsChanged()
 {
     if (m_widget && session())
-        m_widget->updateBackend(session()->backend()->name());
+        m_widget->refreshDocumentation();
 }
 
 K_PLUGIN_FACTORY_WITH_JSON(documentationpanelplugin, "documentationpanelplugin.json", registerPlugin<DocumentationPanelPlugin>();)
