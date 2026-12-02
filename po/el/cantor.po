@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:55+0000\n"
+"POT-Creation-Date: 2026-12-02 01:00+0000\n"
 "PO-Revision-Date: 2023-07-25 19:54+0300\n"
 "Last-Translator: Theofilos Intzoglou <int.teo@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -510,7 +510,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:809
+#: backends/scilab/settings.ui:21 cantor.cpp:814
 #, kde-format
 msgid "General"
 msgstr "Γενικά"
@@ -2726,13 +2726,13 @@ msgstr "Το τρέχον έργο έχει τροποποιηθεί. Θέλετ
 msgid "Save Project"
 msgstr "Αποθήκευση έργου"
 
-#: cantor.cpp:781 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "Προκαθορισμένο"
 
-#: cantor.cpp:810
+#: cantor.cpp:815
 #, kde-format
 msgid "Table of Contents"
 msgstr ""
@@ -3413,7 +3413,7 @@ msgstr "..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: extendedsearchbar.ui:47
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:126
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:154
 #, kde-format
 msgid "Find:"
 msgstr "Εύρεση:"
@@ -4034,36 +4034,47 @@ msgctxt "@info:tooltip"
 msgid "Reset zoom level to 100%"
 msgstr "Επαναφορά του επιπέδου ζουμ στο 100%"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:123
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
+#, kde-format
+msgid "No documentation available for this backend."
+msgstr ""
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
+#, fuzzy, kde-format
+#| msgid "Documentation"
+msgid "Configure Documentation..."
+msgstr "Τεκμηρίωση"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close"
 msgstr "Κλείσιμο"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:133
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:161
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to next match"
 msgstr "Μετάβαση στο επόμενο αποτέλεσμα"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:137
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to previous match"
 msgstr "Μετάβαση στο προηγούμενο αποτέλεσμα"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:141
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:169
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "Να γίνεται διάκριση πεζών/κεφαλαίων"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "Έχει γίνει επιτυχημένη λήψη του αρχείου στο Downloads."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "Download Successful"
 msgstr "Λήψη επιτυχής"

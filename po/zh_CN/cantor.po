@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:55+0000\n"
+"POT-Creation-Date: 2026-12-02 01:00+0000\n"
 "PO-Revision-Date: 2024-04-22 16:04\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -495,7 +495,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:809
+#: backends/scilab/settings.ui:21 cantor.cpp:814
 #, kde-format
 msgid "General"
 msgstr "常规"
@@ -2623,13 +2623,13 @@ msgstr "当前项目已被修改。您想要保存它吗？"
 msgid "Save Project"
 msgstr "保存项目"
 
-#: cantor.cpp:781 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "默认"
 
-#: cantor.cpp:810
+#: cantor.cpp:815
 #, kde-format
 msgid "Table of Contents"
 msgstr ""
@@ -3294,7 +3294,7 @@ msgstr "..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: extendedsearchbar.ui:47
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:126
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:154
 #, kde-format
 msgid "Find:"
 msgstr "查找："
@@ -3892,36 +3892,47 @@ msgctxt "@info:tooltip"
 msgid "Reset zoom level to 100%"
 msgstr "重新设置缩放比例为 100%"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:123
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
+#, kde-format
+msgid "No documentation available for this backend."
+msgstr ""
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
+#, fuzzy, kde-format
+#| msgid "Documentation"
+msgid "Configure Documentation..."
+msgstr "文档"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close"
 msgstr "关闭"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:133
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:161
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to next match"
 msgstr "跳至下一个匹配项"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:137
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to previous match"
 msgstr "跳至上一个匹配项"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:141
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:169
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "匹配时区分大小写"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "文件已成功下载到 Downloads"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "Download Successful"
 msgstr "下载成功"
@@ -5198,9 +5209,3 @@ msgstr ""
 #, kde-format
 msgid "Select Color"
 msgstr "选择颜色"
-
-#~ msgid "Plot integration test failed."
-#~ msgstr "绘图集成测试失败。"
-
-#~ msgid "The integration of plots will be disabled."
-#~ msgstr "绘图集成将被禁用。"

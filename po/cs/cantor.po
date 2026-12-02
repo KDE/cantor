@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:55+0000\n"
+"POT-Creation-Date: 2026-12-02 01:00+0000\n"
 "PO-Revision-Date: 2026-11-16 12:21+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -510,7 +510,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:809
+#: backends/scilab/settings.ui:21 cantor.cpp:814
 #, kde-format
 msgid "General"
 msgstr "Obecné"
@@ -2728,13 +2728,13 @@ msgstr "Současný projekt byl změněn. Chcete jej uložit?"
 msgid "Save Project"
 msgstr "Uložit projekt"
 
-#: cantor.cpp:781 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "Výchozí"
 
-#: cantor.cpp:810
+#: cantor.cpp:815
 #, kde-format
 msgid "Table of Contents"
 msgstr "Obsah"
@@ -3405,7 +3405,7 @@ msgstr "..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: extendedsearchbar.ui:47
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:126
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:154
 #, kde-format
 msgid "Find:"
 msgstr "Najít:"
@@ -4008,36 +4008,47 @@ msgctxt "@info:tooltip"
 msgid "Reset zoom level to 100%"
 msgstr "Obnovit úroveň přiblížení na 100 %"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:123
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
+#, kde-format
+msgid "No documentation available for this backend."
+msgstr ""
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
+#, fuzzy, kde-format
+#| msgid "Documentation"
+msgid "Configure Documentation..."
+msgstr "Dokumentace"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close"
 msgstr "Zavřít"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:133
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:161
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to next match"
 msgstr "Přejít na následující výskyt"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:137
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to previous match"
 msgstr "Přejít na předchozí výskyt"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:141
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:169
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "Rozlišovat velká a malá písmena"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "Soubor byl úspěšně stažen do složky Stažené."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "Download Successful"
 msgstr "Úspěšně staženo"

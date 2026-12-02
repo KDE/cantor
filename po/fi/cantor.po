@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:55+0000\n"
+"POT-Creation-Date: 2026-12-02 01:00+0000\n"
 "PO-Revision-Date: 2026-10-02 20:44+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -504,7 +504,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:809
+#: backends/scilab/settings.ui:21 cantor.cpp:814
 #, kde-format
 msgid "General"
 msgstr "Perusasetukset"
@@ -2692,13 +2692,13 @@ msgstr "Nykyistä projektia on muutettu. Haluatko tallentaa sen?"
 msgid "Save Project"
 msgstr "Tallenna projekti"
 
-#: cantor.cpp:781 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "Oletus"
 
-#: cantor.cpp:810
+#: cantor.cpp:815
 #, kde-format
 msgid "Table of Contents"
 msgstr "Sisällysluettelo"
@@ -3372,7 +3372,7 @@ msgstr "…"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: extendedsearchbar.ui:47
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:126
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:154
 #, kde-format
 msgid "Find:"
 msgstr "Etsi:"
@@ -3978,36 +3978,47 @@ msgctxt "@info:tooltip"
 msgid "Reset zoom level to 100%"
 msgstr "Palauta lähennystasoksi 100 %"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:123
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
+#, kde-format
+msgid "No documentation available for this backend."
+msgstr ""
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
+#, fuzzy, kde-format
+#| msgid "Documentation"
+msgid "Configure Documentation..."
+msgstr "Ohjeistus"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close"
 msgstr "Sulje"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:133
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:161
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to next match"
 msgstr "Siirry seuraavaan osumaan"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:137
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to previous match"
 msgstr "Siirry edelliseen osumaan"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:141
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:169
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "Erota etsittäessä pien- ja suuraakkoset"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "Tiedoston lataus Lataukset-kansioon onnistui."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "Download Successful"
 msgstr "Lataus onnistui"

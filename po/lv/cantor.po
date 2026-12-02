@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:55+0000\n"
+"POT-Creation-Date: 2026-12-02 01:00+0000\n"
 "PO-Revision-Date: 2026-11-22 12:39+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -505,7 +505,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:809
+#: backends/scilab/settings.ui:21 cantor.cpp:814
 #, kde-format
 msgid "General"
 msgstr "Pamata"
@@ -2718,13 +2718,13 @@ msgstr "Pašreizējais projekts ir mainīts. Vai vēlaties to saglabāt?"
 msgid "Save Project"
 msgstr "Saglabāt projektu"
 
-#: cantor.cpp:781 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "Noklusējums"
 
-#: cantor.cpp:810
+#: cantor.cpp:815
 #, kde-format
 msgid "Table of Contents"
 msgstr "Satura rādītājs"
@@ -3395,7 +3395,7 @@ msgstr "..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: extendedsearchbar.ui:47
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:126
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:154
 #, kde-format
 msgid "Find:"
 msgstr "Meklēt:"
@@ -3999,36 +3999,47 @@ msgctxt "@info:tooltip"
 msgid "Reset zoom level to 100%"
 msgstr "Atiestatīt tuvinājumu līdz 100 %"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:123
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
+#, kde-format
+msgid "No documentation available for this backend."
+msgstr ""
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
+#, fuzzy, kde-format
+#| msgid "Documentation"
+msgid "Configure Documentation..."
+msgstr "Dokumentācija"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close"
 msgstr "Aizvērt"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:133
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:161
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to next match"
 msgstr "Iet uz nākamo atbilstību"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:137
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to previous match"
 msgstr "Iet uz iepriekšējo atbilstību"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:141
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:169
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "Reģistrjutīgs"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "Datne ir lejupielādēta sistēmas lejupielāžu mapē."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
 #, kde-format
 msgid "Download Successful"
 msgstr "Lejupielāde pabeigta"
