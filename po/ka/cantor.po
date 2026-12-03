@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:00+0000\n"
-"PO-Revision-Date: 2026-11-29 08:57+0100\n"
+"PO-Revision-Date: 2026-12-02 08:16+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -3999,13 +3999,12 @@ msgstr "გადიდების დონის ჩაოყრა 100%-ხ�
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "ამ უკანაბოლოსთვის დოკუმენტაცია ხელმისაწვდომი არაა."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "დოკუმენტაცია"
+msgstr "დოკუმენტაციის მორგება..."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format

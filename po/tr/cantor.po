@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:00+0000\n"
-"PO-Revision-Date: 2026-11-26 18:58+0300\n"
+"PO-Revision-Date: 2026-12-02 19:07+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -4002,13 +4002,12 @@ msgstr "Yakınlaştırma düzeyini %​100 yap"
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "Bu arka uç için kullanılabilir belgelendirme yok."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "Belgelendirme"
+msgstr "Belgelendirmeyi Yapılandır…"
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format

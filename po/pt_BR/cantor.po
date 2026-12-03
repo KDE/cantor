@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:00+0000\n"
-"PO-Revision-Date: 2026-11-16 07:56-0300\n"
+"PO-Revision-Date: 2026-12-02 06:04-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -4030,13 +4030,12 @@ msgstr "Redefinir nível de zoom para 100%"
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "Sem documentação disponível para este backend."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "Documentação"
+msgstr "Configurar documentação..."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format

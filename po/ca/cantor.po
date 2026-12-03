@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:00+0000\n"
-"PO-Revision-Date: 2026-11-16 09:55+0100\n"
+"PO-Revision-Date: 2026-12-02 15:08+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -4040,13 +4040,12 @@ msgstr "Restableix el nivell de zoom al 100%"
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "No hi ha documentació disponible per a aquest dorsal."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "Documentació"
+msgstr "Configura la documentació..."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format

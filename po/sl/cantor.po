@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:00+0000\n"
-"PO-Revision-Date: 2026-11-30 07:28+0100\n"
+"PO-Revision-Date: 2026-12-02 09:58+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -4004,13 +4004,12 @@ msgstr "Ponastavi oddaljenost na 100%"
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "Za ta zaledni sistem ni na voljo dokumentacije."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "Dokumentacija"
+msgstr "Konfiguriraj dokumentacijo"
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
