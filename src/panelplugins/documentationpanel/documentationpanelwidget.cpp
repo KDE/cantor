@@ -190,7 +190,6 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
 
     connect(m_documentationSelector, QOverload<int>::of(&QComboBox::currentIndexChanged), [=] {
         updateDocumentation();
-        m_stackedWidget->setCurrentIndex(2);
     });
 
     connect(m_stackedWidget, &QStackedWidget::currentChanged, [=]{
@@ -252,23 +251,25 @@ DocumentationPanelWidget::~DocumentationPanelWidget()
     delete m_documentationSelector;
 }
 
-void DocumentationPanelWidget::updateBackend(const QString& newBackend)
+/*!
+ * called when we switch between the different worksheets with different backends and the panel
+ * needs to be updated or when the documentation settings are changed for the current backend.
+ */
+void DocumentationPanelWidget::updateBackend(const QString& backend)
 {
-    qDebug()<<"update backend " << newBackend;
-    //nothing to do if the same backend was provided
-    if(m_backend == newBackend)
-        return;
-
-    m_backend = newBackend;
+    qDebug()<<"update backend " << backend;
 
     m_initializing = true;
 
     // show all available documentation files for the new backend
+    const int prevIndex = m_documentationSelector->currentIndex();
     m_documentationSelector->clear();
-    const KConfigGroup& group = KSharedConfig::openConfig(QStringLiteral("cantorrc"))->group(m_backend.toLower());
+    const auto& group = KSharedConfig::openConfig(QStringLiteral("cantorrc"))->group(backend.toLower());
     m_docNames = group.readEntry(QLatin1String("Names"), QStringList());
     m_docPaths = group.readEntry(QLatin1String("Paths"), QStringList());
-    const QStringList& iconNames = group.readEntry(QLatin1String("Icons"), QStringList());
+    // qDebug()<<"doc names " << m_docNames;
+    // qDebug()<<"doc paths " << m_docPaths;
+    const auto& iconNames = group.readEntry(QLatin1String("Icons"), QStringList());
     for (int i = 0; i < m_docNames.size(); ++i) {
         const QString& name = m_docNames.at(i);
         QString iconName;
@@ -280,24 +281,49 @@ void DocumentationPanelWidget::updateBackend(const QString& newBackend)
 
     m_initializing = false;
 
-    //select the first available documentation file which will trigger the re-initialization of QHelpEngine
-    //TODO: restore from the saved state the previously selected documentation in m_documentationSelector for the current backend
-    if (!m_docNames.isEmpty())
-        m_documentationSelector->setCurrentIndex(0);
-
-    updateDocumentation();
+    bool changed = false;
+    if(m_backend == backend)
+    {
+        // backend didn't change, select the same index in the combobox that was previously used,
+        // and trigger the update of the shown documentation if the name of the documentation file has changed.
+        if (prevIndex < m_documentationSelector->count())
+        {
+            if (m_currentQchFileName != m_docPaths.at(prevIndex))
+                changed = true;
+        }
+        else
+        {
+            if (!m_docNames.isEmpty())
+            {
+                m_documentationSelector->setCurrentIndex(0);
+                changed = true;
+            }
+        }
+    }
+    else
+    {
+        // backend was changed, select the first available documentation which will trigger the re-initialization of QHelpEngine
+        m_backend = backend;
+        if (!m_docNames.isEmpty())
+        {
+            m_documentationSelector->setCurrentIndex(0);
+            changed = true;
+        }
+    }
 
     if (!m_docNames.isEmpty())
     {
         m_webEngineView->show();
         m_toolBarContainer->show();
-        m_stackedWidget->setCurrentIndex(2); //show the content widget
+        if (changed)
+            updateDocumentation();
     }
     else
     {
         m_toolBarContainer->hide();
         m_stackedWidget->setCurrentIndex(1); //show the placeholder with "Download Documentation" button
     }
+
 }
 
 /*!
@@ -310,6 +336,7 @@ void DocumentationPanelWidget::updateDocumentation()
     if (m_initializing)
         return;
 
+    qDebug()<<"updateDocumentation";
     //remove the currently shown content widget, will be replaced with the new one after
     //the help engine was initialized with the new documentation file
     if(m_contentWidget)
@@ -319,7 +346,7 @@ void DocumentationPanelWidget::updateDocumentation()
     }
 
     //unregister the previous help engine qch files
-    if(!m_currentQchFileName.isEmpty())
+    if(!m_engine && !m_currentQchFileName.isEmpty())
     {
         const QString& fileNamespace = QHelpEngineCore::namespaceName(m_currentQchFileName);
         if(m_engine->registeredDocumentations().contains(fileNamespace))
@@ -341,12 +368,15 @@ void DocumentationPanelWidget::updateDocumentation()
 
     QString qhcFileName = m_currentQchFileName;
     qhcFileName.replace(QLatin1String("qch"), QLatin1String("qhc"));
-    m_engine = new QHelpEngine(qhcFileName, this);
-    /*if(!m_engine->setupData())
-         qWarning() << "Couldn't setup QtHelp Engine: " << m_engine->error();*/
 
-//     if(m_backend != QLatin1String("octave"))
-      m_engine->setProperty("_q_readonly", QVariant::fromValue<bool>(true));
+    delete m_engine;
+
+    m_engine = new QHelpEngine(qhcFileName, this);
+    if(!m_engine->setupData())
+         qWarning() << "Couldn't setup QtHelp Engine: " << m_engine->error();
+
+    // if(m_backend != QLatin1String("octave"))
+    //   m_engine->setProperty("_q_readonly", QVariant::fromValue<bool>(true));
 
     //index widget
     m_indexWidget = m_engine->indexWidget();
@@ -380,6 +410,8 @@ void DocumentationPanelWidget::updateDocumentation()
         else
             qWarning() << m_engine->error();
     }
+
+    m_stackedWidget->setCurrentIndex(2); // show the content widget initially
 }
 
 void DocumentationPanelWidget::showUrl(const QUrl& url)
