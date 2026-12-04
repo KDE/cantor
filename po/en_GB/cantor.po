@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:00+0000\n"
+"POT-Creation-Date: 2026-12-04 00:56+0000\n"
 "PO-Revision-Date: 2024-10-18 17:19+0100\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -4011,12 +4011,12 @@ msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "Match case sensitively"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "The file has been downloaded successfully at Downloads."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "Download Successful"
 msgstr "Download Successful"

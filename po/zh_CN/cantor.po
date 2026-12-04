@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:00+0000\n"
+"POT-Creation-Date: 2026-12-04 00:56+0000\n"
 "PO-Revision-Date: 2024-04-22 16:04\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -3927,12 +3927,12 @@ msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "匹配时区分大小写"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "文件已成功下载到 Downloads"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "Download Successful"
 msgstr "下载成功"

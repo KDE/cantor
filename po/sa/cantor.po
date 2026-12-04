@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:00+0000\n"
+"POT-Creation-Date: 2026-12-04 00:56+0000\n"
 "PO-Revision-Date: 2024-12-25 19:37+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -3987,12 +3987,12 @@ msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "केस-संवेदनशीलतया मेलनं कुर्वन्तु"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "Downloads इत्यत्र सञ्चिका सफलतया डाउनलोड् कृता अस्ति ।"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "Download Successful"
 msgstr "डाउनलोड सफल"

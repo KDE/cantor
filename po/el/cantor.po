@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:00+0000\n"
+"POT-Creation-Date: 2026-12-04 00:56+0000\n"
 "PO-Revision-Date: 2023-07-25 19:54+0300\n"
 "Last-Translator: Theofilos Intzoglou <int.teo@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -4069,12 +4069,12 @@ msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "Να γίνεται διάκριση πεζών/κεφαλαίων"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "Έχει γίνει επιτυχημένη λήψη του αρχείου στο Downloads."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "Download Successful"
 msgstr "Λήψη επιτυχής"

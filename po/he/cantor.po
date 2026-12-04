@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:00+0000\n"
+"POT-Creation-Date: 2026-12-04 00:56+0000\n"
 "PO-Revision-Date: 2026-11-19 09:42+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -3986,12 +3986,12 @@ msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "התאמת רישיות"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "הקובץ ירד בהצלחה להורדות."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "Download Successful"
 msgstr "ההורדה הצליחה"

@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:00+0000\n"
-"PO-Revision-Date: 2026-12-02 19:07+0300\n"
+"POT-Creation-Date: 2026-12-04 00:56+0000\n"
+"PO-Revision-Date: 2026-12-03 20:45+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -836,7 +836,7 @@ msgstr ""
 "Maxima adları içeren bir liste döndürür.<br><br><i>apropos</i>, bir ad "
 "bulunamamışsa boş [] listesini döndürür.<br><br><h2><i>describe</i> İşlevi</"
 "h2><i>describe(string)</i>, describe(string, exact) ile eşdeğerdir."
-"<br><br><i>describe(string, exact)</i>, eğer varsa diziye eşdeğer başlığa "
+"<br><br><i>describe(string, exact)</i>, eğer varsa dizgeye eşdeğer başlığa "
 "eşit (BÜYÜK/küçük harf duyarsız) bir öge bulur.<br><br><i>describe(string, "
 "inexact)</i>, başlıklarında dizgeyi içeren tüm belgelendirilmiş ögeleri "
 "bulur. Böyle birden çok öge varsa Maxima kullanıcıya bir öge seçmesini sorar."
@@ -4033,12 +4033,12 @@ msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "BÜYÜK/küçük harf eşleştir"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "Dosya, İndirilenler klasörüne başarıyla indirildi."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "Download Successful"
 msgstr "İndirme Başarılı"

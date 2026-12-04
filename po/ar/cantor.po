@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:00+0000\n"
-"PO-Revision-Date: 2026-11-18 12:54+0400\n"
+"POT-Creation-Date: 2026-12-04 00:56+0000\n"
+"PO-Revision-Date: 2026-12-03 09:33+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -3968,13 +3968,12 @@ msgstr "أعد ضبط مستوى التكبير إلى 100%"
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "لا يوجد توثيق متوفّر لهذه لخلفية ."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "التّوثيق"
+msgstr "اضبط التّوثيق…"
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
@@ -4000,12 +3999,12 @@ msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "طابق حالة الأحرف بدقّة"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "حُمِّل الملف بنجاح في التنزيلات."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:442
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
 #, kde-format
 msgid "Download Successful"
 msgstr "اكتمل التنزيل بنجاح"
