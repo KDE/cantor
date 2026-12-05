@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 03:08+0000\n"
-"PO-Revision-Date: 2026-10-30 12:21+0100\n"
+"PO-Revision-Date: 2026-12-04 12:20+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -2404,6 +2404,8 @@ msgid ""
 "R initialization failed. Please check that R is installed and R_HOME is set "
 "correctly."
 msgstr ""
+"Initialisation de R falleva. Pro favor verifica que R e installate e que le "
+"R Home es fixate correctemente."
 
 #: backends/R/rsession.cpp:137
 #, kde-format
