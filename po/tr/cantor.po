@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 03:08+0000\n"
-"PO-Revision-Date: 2026-11-16 19:01+0300\n"
+"PO-Revision-Date: 2026-12-05 20:47+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -348,7 +348,7 @@ msgid ""
 "mathematical function library."
 msgstr ""
 "<b>Julia</b>, teknik hesaplamalar için diğer teknik hesaplama ortamlarının "
-"kullanıcıları tarafından bilinen sözdizimi ile birlikte yüksek düzeyli, "
+"kullanıcıları tarafından bilinen söz dizimi ile birlikte yüksek düzeyli, "
 "yüksek başarımlı bir dinamik programlama dilidir. Gelişmiş bir derleyici, "
 "dağıtık paralel yürütme, sayısal doğruluk ve kapsamlı bir matematiksel işlev "
 "kitaplığı sağlamaktadır."
@@ -753,7 +753,7 @@ msgid ""
 "procedural syntax. There are several libraries in Lua aimed at math and "
 "science."
 msgstr ""
-"<b>Lua</b>, yalın ve işlevsel bir sözdizime iye, hızlı ve hafif bir betik "
+"<b>Lua</b>, yalın ve işlevsel bir söz dizimine iye, hızlı ve hafif bir betik "
 "yazım dilidir. Lua’da matematik ve bilime yönelik birkaç kitaplık "
 "bulunmaktadır."
 
@@ -992,7 +992,7 @@ msgstr "Octave başlatılamadı, lütfen Octave kurulumunu denetleyin."
 #: backends/octave/octavesession.cpp:281 backends/sage/sageexpression.cpp:50
 #, kde-format
 msgid "Syntax Error"
-msgstr "Sözdizim Hatası"
+msgstr "Söz Dizimi Hatası"
 
 #: backends/python/pythonbackend.cpp:67
 #, kde-format
@@ -3025,7 +3025,7 @@ msgstr "LaTeX Kullanan Dizgi"
 #: cantor_part.cpp:263
 #, kde-format
 msgid "Syntax Highlighting"
-msgstr "Sözdizim Vurgulama"
+msgstr "Söz Dizimi Vurgulama"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_CompletionDefault)
 #: cantor_part.cpp:268 settings.ui:46
@@ -4469,7 +4469,7 @@ msgstr "Değerlendirme:"
 #: settings.ui:43
 #, kde-format
 msgid "Enable syntax completion"
-msgstr "Sözdizim tamamlamayı etkinleştir"
+msgstr "Söz dizimi tamamlamayı etkinleştir"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: settings.ui:59
@@ -4645,13 +4645,13 @@ msgstr "Satır numaraları"
 #: settings.ui:313
 #, kde-format
 msgid "Enable syntax highlighting"
-msgstr "Sözdizim vurgulamasını etkinleştir"
+msgstr "Söz dizimi vurgulamayı etkinleştir"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_HighlightDefault)
 #: settings.ui:316
 #, kde-format
 msgid "Syntax highlighting"
-msgstr "Sözdizim vurgulama"
+msgstr "Söz dizimi vurgulama"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_WarnAboutEntryDelete)
 #: settings.ui:323
