@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 00:56+0000\n"
-"PO-Revision-Date: 2026-10-02 20:44+0300\n"
+"PO-Revision-Date: 2026-11-23 21:41+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -2327,6 +2327,8 @@ msgid ""
 "help.start() is not supported in embedded R mode. Use help(topic) or ?topic "
 "instead."
 msgstr ""
+"Upotteinen R-tila ei tue help.start()-komentoa. Käytä joko help(aihe) tai ?"
+"aihe."
 
 #: backends/R/rexpression.cpp:199 backends/R/rexpression.cpp:200
 #, kde-format
@@ -2350,10 +2352,9 @@ msgid "Url to the local R documentation"
 msgstr "Paikallisen R-ohjeistuksen osoite"
 
 #: backends/R/rsession.cpp:87
-#, fuzzy, kde-format
-#| msgid "Path to the Octave executable"
+#, kde-format
 msgid "Failed to find cantor_rserver executable."
-msgstr "Octave-ohjelmatiedoston sijainti"
+msgstr "cantor_rserver-ohjelmatiedostoa ei löydy."
 
 #: backends/R/rsession.cpp:99
 #, kde-format
@@ -2370,18 +2371,17 @@ msgstr ""
 #: backends/R/rsession.cpp:137
 #, kde-format
 msgid "R server did not respond."
-msgstr ""
+msgstr "R-palvelin ei vastaa."
 
 #: backends/R/rsession.cpp:157
-#, fuzzy, kde-format
-#| msgid "Failed to start Cantor python server."
+#, kde-format
 msgid "Failed to connect to R server: %1"
-msgstr "Cantorin Python-palvelimen käynnistys epäonnistui."
+msgstr "R-palvelimeen yhdistäminen epäonnistui: %1"
 
 #: backends/R/rsession.cpp:423
 #, kde-format
 msgid "Lost connection to R server"
-msgstr ""
+msgstr "Yhteys R-palvelimeen katkesi"
 
 #: backends/R/rsettingswidget.cpp:30
 #, kde-format
@@ -2741,24 +2741,21 @@ msgstr "Numeroi lausekkeet oletusarvoisesti"
 
 #. i18n: ectx: label, entry (ShowTocChaptersDefault), group (Cantor)
 #: cantor.kcfg:34
-#, fuzzy, kde-format
-#| msgid "Animate changes in the Worksheet by default"
+#, kde-format
 msgid "Show chapters in the Worksheet Structure Navigator by default"
-msgstr "Animoi työvihko muutokset oletusarvoisesti"
+msgstr "Näytä työvihkon rakenneselaimessa oletusarvoisesti luvut"
 
 #. i18n: ectx: label, entry (ShowTocSectionsDefault), group (Cantor)
 #: cantor.kcfg:38
-#, fuzzy, kde-format
-#| msgid "Animate changes in the Worksheet by default"
+#, kde-format
 msgid "Show sections in the Worksheet Structure Navigator by default"
-msgstr "Animoi työvihko muutokset oletusarvoisesti"
+msgstr "Näytä työvihkon rakenneselaimessa oletusarvoisesti osiot"
 
 #. i18n: ectx: label, entry (ShowTocCommandEntriesDefault), group (Cantor)
 #: cantor.kcfg:42
-#, fuzzy, kde-format
-#| msgid "Animate changes in the Worksheet by default"
+#, kde-format
 msgid "Show command entries in the Worksheet Structure Navigator by default"
-msgstr "Animoi työvihko muutokset oletusarvoisesti"
+msgstr "Näytä työvihkon rakenneselaimessa oletusarvoisesti komentotietueet"
 
 #. i18n: ectx: label, entry (ShowTocPlotsDefault), group (Cantor)
 #: cantor.kcfg:46
@@ -3090,12 +3087,12 @@ msgstr "Poista nykyinen tietue"
 #: cantor_part.cpp:357 worksheet.cpp:2215 worksheet.cpp:2216 worksheet.cpp:2515
 #, kde-format
 msgid "Merge Cells"
-msgstr ""
+msgstr "Yhdistä solut"
 
 #: cantor_part.cpp:363 worksheet.cpp:2386
 #, kde-format
 msgid "Split Cell"
-msgstr ""
+msgstr "Jaa solu"
 
 #. i18n("Publish Worksheet"), collection);
 #. publishWorksheet->setIcon(QIcon::fromTheme(QLatin1String("get-hot-new-stuff")));
@@ -4044,53 +4041,46 @@ msgid "All files"
 msgstr "Kaikki tiedostot"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:142
-#, fuzzy, kde-format
-#| msgid "Plots"
+#, kde-format
 msgid "Plots panel"
-msgstr "Kaaviot"
+msgstr "Kaaviopaneeli"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:153
-#, fuzzy, kde-format
-#| msgid "&Previous"
+#, kde-format
 msgid "Previous Plot"
-msgstr "&Edellinen"
+msgstr "Edellinen kaavio"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:154
-#, fuzzy, kde-format
-#| msgid "Delete Plot"
+#, kde-format
 msgid "Next Plot"
-msgstr "Poista kaavio"
+msgstr "Seuraava kaavio"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:156
 #, kde-format
 msgid "Group Plots by Source Cell"
-msgstr ""
+msgstr "Ryhmitä kaaviot lähdesoluittain"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:159
-#, fuzzy, kde-format
-#| msgid "Animate Worksheet"
+#, kde-format
 msgid "Animate Previews"
-msgstr "Animoi työvihko"
+msgstr "Animoi esikatselut"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:163
-#, fuzzy, kde-format
-#| msgid "Copy result"
+#, kde-format
 msgid "Copy Plot"
-msgstr "Kopioi tulos"
+msgstr "Kopioi kaavio"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:164
 #: worksheethierarchymanager.cpp:1129
-#, fuzzy, kde-format
-#| msgid "Save Project"
+#, kde-format
 msgid "Save Plot"
-msgstr "Tallenna projekti"
+msgstr "Tallenna kaavio"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:165
 #: worksheethierarchymanager.cpp:1175
-#, fuzzy, kde-format
-#| msgid "Save Project"
+#, kde-format
 msgid "Save All Plots"
-msgstr "Tallenna projekti"
+msgstr "Tallenna kaikki kaaviot"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:166
 #: panelplugins/plotpanel/plotpanelplugin.cpp:565
@@ -4110,43 +4100,40 @@ msgstr "Poista kaavio"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:171
 #: panelplugins/plotpanel/plotpanelplugin.cpp:172
-#, fuzzy, kde-format
-#| msgid "Hierarchy Fonts"
+#, kde-format
 msgid "Search plots"
-msgstr "Hierarkiafontit"
+msgstr "Etsi kaavioita"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:178
-#, fuzzy, kde-format
-#| msgid "Integrate Plots into the Worksheet"
+#, kde-format
 msgid "Plots in the current worksheet"
-msgstr "Yhdistä kaaviot työvihkoon"
+msgstr "Kaaviot nykyisessä työvihkossa"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:191
 #, kde-format
 msgid "No plots match the search"
-msgstr ""
+msgstr "Ei hakua vastaavia kaavioita"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:312
-#, fuzzy, kde-format
-#| msgid "Error: %1"
+#, kde-format
 msgid "Source: %1"
-msgstr "Virhe: %1"
+msgstr "Lähde: %1"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:314
-#, fuzzy, kde-format
-#| msgid "Error: %1"
+#, kde-format
 msgid "Format: %1"
-msgstr "Virhe: %1"
+msgstr "Muoto: %1"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:316
 #, kde-format
 msgid "Preview unavailable; open the plot in the worksheet for details."
 msgstr ""
+"Esikatselu ei ole käytettävissä; lisätietoja saa avaamalla kaavio työvihkoon."
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:566
 #, kde-format
 msgid "Plot name (leave empty to use the default name):"
-msgstr ""
+msgstr "Kaavion nimi (käytä oletusta jättämällä tyhjäksi):"
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:578
 #: panelplugins/tocpanel/tocpanelplugin.cpp:368
@@ -4158,10 +4145,9 @@ msgid "Do you really want to delete \"%1\"? This action cannot be undone."
 msgstr "Haluatko varmasti poistaa kohteen ”%1”? Toimintoa ei voi kumota."
 
 #: panelplugins/plotpanel/plotpanelplugin.cpp:626
-#, fuzzy, kde-format
-#| msgid "Animate Worksheet"
+#, kde-format
 msgid "Open in Worksheet"
-msgstr "Animoi työvihko"
+msgstr "Avaa työvihkoon"
 
 #: panelplugins/tocpanel/tocpanelplugin.cpp:207
 #, kde-format
@@ -4770,7 +4756,7 @@ msgstr "latex.xsl-tyylisivun lataaminen epäonnistui"
 #: worksheet.cpp:1684
 #, kde-format
 msgid "Cannot create temporary archive."
-msgstr ""
+msgstr "Tilapäisarkistoa ei voi luoda."
 
 #: worksheet.cpp:1726
 #, kde-format
@@ -4802,10 +4788,9 @@ msgid "The selected file is not a valid Cantor project file."
 msgstr "Valittu tiedosto ei ole kelvollinen Cantor-projektitiedosto."
 
 #: worksheet.cpp:1801
-#, fuzzy, kde-format
-#| msgid "The selected file is not a valid Cantor project file."
+#, kde-format
 msgid "The selected file is a corrupt Cantor project file."
-msgstr "Valittu tiedosto ei ole kelvollinen Cantor-projektitiedosto."
+msgstr "Valittu tiedosto on vioittunut Cantor-projektitiedosto."
 
 #: worksheet.cpp:1817
 #, kde-format
@@ -4892,7 +4877,7 @@ msgstr "Virheellinen Jupyter-työvihkomalli: %1"
 #, kde-format
 msgid ""
 "The results of the selected cells will be deleted. Do you want to continue?"
-msgstr ""
+msgstr "Valittujen solujen tulokset poistetaan. Haluatko jatkaa?"
 
 #: worksheet.cpp:2393
 #, kde-format
@@ -5249,10 +5234,9 @@ msgid "Selected Entry and All Above"
 msgstr "Laske valittu tietue ja kaikki alta"
 
 #: worksheetentry.cpp:520
-#, fuzzy, kde-format
-#| msgid "Delete Entry"
+#, kde-format
 msgid "Selected Entry"
-msgstr "Poista tietue"
+msgstr "Valittu tietue"
 
 #: worksheetentry.cpp:525
 #, kde-format
@@ -5270,22 +5254,19 @@ msgid "Move Down"
 msgstr "Siirrä alemmas"
 
 #: worksheetentry.cpp:558
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Modify Entry"
+#, kde-format
 msgid "Copy Entry"
-msgstr "Muokkaa tietuetta"
+msgstr "Kopioi tietue"
 
 #: worksheetentry.cpp:562
 #, kde-format
 msgid "Paste Entry Below"
-msgstr ""
+msgstr "Liitä tietue alle"
 
 #: worksheetentry.cpp:567
-#, fuzzy, kde-format
-#| msgid "Delete Entry"
+#, kde-format
 msgid "Duplicate Entry Below"
-msgstr "Poista tietue"
+msgstr "Toistuva tietue alla"
 
 #: worksheetentry.cpp:573
 #, kde-format
