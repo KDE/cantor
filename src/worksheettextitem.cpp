@@ -155,12 +155,8 @@ QKeyEvent* WorksheetTextItem::eventForStandardAction(KStandardAction::StandardAc
     auto* action = KStandardAction::create(actionID, this, &WorksheetTextItem::copy, this);
     QKeySequence keySeq = action->shortcut();
     // we do not support key sequences with multiple keys here
-    int code = keySeq[0];
-    const int ModMask = Qt::ShiftModifier | Qt::ControlModifier |
-        Qt::AltModifier | Qt::MetaModifier;
-    const int KeyMask = ~ModMask;
-    QKeyEvent* event = new QKeyEvent(QEvent::KeyPress, code & KeyMask,
-                                     QFlags<Qt::KeyboardModifier>(code & ModMask));
+    QKeyCombination keyComb = keySeq[0];
+    QKeyEvent* event = new QKeyEvent(QEvent::KeyPress, keyComb.key(), keyComb.keyboardModifiers());
     delete action;
     return event;
 }

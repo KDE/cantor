@@ -9,7 +9,7 @@
     <entry name="Path" type="Url">
       <label>Path to the Maxima executable</label>
       <default code="true">
-          [this] {
+          [] {
                 #ifdef Q_OS_WIN
                 return QUrl::fromLocalFile(QStandardPaths::findExecutable( QLatin1String("maxima.bat") ));
                 #else

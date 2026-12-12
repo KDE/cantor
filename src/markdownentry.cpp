@@ -83,11 +83,6 @@ namespace
         return text;
     }
 
-    QString cleanMathCode(QString code)
-    {
-        return cleanXmlText(code);
-    }
-
     QString uuidFromPdfPath(const QString& pdfPath)
     {
         QString uuid = QFileInfo(pdfPath).completeBaseName();

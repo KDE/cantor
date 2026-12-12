@@ -9,10 +9,10 @@
     <entry name="Path" type="Url">
       <label>Path to the Octave executable</label>
       <default code="true">
-          [this] {
+          [] {
                 #ifdef Q_OS_WIN
                 return QUrl::fromLocalFile(QStandardPaths::findExecutable( QLatin1String("octave.exe") ));
-                #elif defined(Q_OS_MAC)
+                #elif defined(Q_OS_MACOS)
                 QString cli = QStandardPaths::findExecutable( QLatin1String("octave-cli") );
                 return QUrl::fromLocalFile(!cli.isEmpty() ? cli : QStandardPaths::findExecutable( QLatin1String("octave") ));
                 #else

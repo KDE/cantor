@@ -448,7 +448,6 @@ void TestOctave::testVariableCreatingFromCodeWithPlot()
     QCOMPARE(e->status(), Cantor::Expression::Done);
     QVERIFY(e->result() != nullptr);
 
-    bool eps = (OctaveExpression::plotExtensions[OctaveSettings::inlinePlotFormat()] == QLatin1String("eps"));
     QVERIFY(e->result()->type() == Cantor::PdfResult::Type);
 
     QCOMPARE(1, model->rowCount());

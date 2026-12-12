@@ -8,7 +8,7 @@
     <entry name="Path" type="Url">
       <label>Path to the Qalculate! executable</label>
       <default code="true">
-          [this] {
+          [] {
                 #ifdef Q_OS_WIN
                 return QUrl::fromLocalFile(QStandardPaths::findExecutable( QLatin1String("qalc.exe") ));
                 #else
