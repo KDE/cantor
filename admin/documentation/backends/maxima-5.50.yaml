@@ -1,0 +1,103 @@
+# Maxima 5.50 documentation config
+name: Maxima
+version: "5.50"
+namespace: org.kde.maxima.5.50
+
+# Download HTML documentation from SourceForge releases
+# https://sourceforge.net/projects/maxima/files/Maxima-documentation/
+source_url: https://sourceforge.net/projects/maxima/files/Maxima-documentation/5.50.0-manual/maxima-5.50.0-doc.tar.gz/download
+extract_subdir: maxima-5.50.0/doc/html
+
+filter_name: Maxima
+filter_attributes:
+  - Maxima Documentation
+  - Maxima 5.50
+
+# Keywords scraped from the function/variable index
+keywords:
+  files:
+    - maxima_toc.html   # adjust if index filename differs
+  selector: "a code"
+  name_from: text
+
+# File patterns to include
+files:
+  - "*.html"
+  - "figures/*.gif"
+  - "figures/*.png"
+  - "main.css"
+
+# Table of contents - adjust refs if structure changed in 5.50
+toc:
+  - title: "Maxima Documentation 5.50"
+    ref: "maxima.html"
+    children:
+      - title: "Maxima Infrastructure"
+        ref: "maxima.html#SEC1"
+        children:
+          - title: "Introduction to Maxima"
+            ref: "maxima.html#Introduction-to-Maxima"
+          - title: "Bug Detection and Reporting"
+            ref: "maxima_1.html#Bug-Detection-and-Reporting"
+          - title: "Help"
+            ref: "maxima_3.html#Help"
+          - title: "Command Line"
+            ref: "maxima_6.html#Command-Line"
+          - title: "Data Types and Structures"
+            ref: "maxima_10.html#Data-Types-and-Structures"
+          - title: "Expressions"
+            ref: "maxima_28.html#Expressions"
+          - title: "Operators"
+            ref: "maxima_34.html#Operators"
+          - title: "Evaluation"
+            ref: "maxima_42.html#Evaluation"
+          - title: "Simplification"
+            ref: "maxima_44.html#Simplification"
+          - title: "Mathematical Functions"
+            ref: "maxima_47.html#Mathematical-Functions"
+          - title: "Maxima's Database"
+            ref: "maxima_56.html#Maxima_0027s-Database"
+          - title: "Plotting"
+            ref: "maxima_61.html#Plotting"
+          - title: "File Input and Output"
+            ref: "maxima_68.html#File-Input-and-Output"
+
+      - title: "Mathematics"
+        ref: "maxima.html"
+        children:
+          - title: "Polynomials"
+            ref: "maxima_74.html#Polynomials"
+          - title: "Special Functions"
+            ref: "maxima_77.html#Special-Functions"
+          - title: "Elliptic Functions"
+            ref: "maxima_88.html#Elliptic-Functions"
+          - title: "Limits"
+            ref: "maxima_92.html#Limits"
+          - title: "Differentiation"
+            ref: "maxima_94.html#Differentiation"
+          - title: "Integration"
+            ref: "maxima_96.html#Integration"
+          - title: "Equations"
+            ref: "maxima_101.html#Equations"
+          - title: "Differential Equations"
+            ref: "maxima_103.html#Differential-Equations"
+          - title: "Numerical"
+            ref: "maxima_106.html#Numerical"
+          - title: "Matrices and Linear Algebra"
+            ref: "maxima_112.html#Matrices-and-Linear-Algebra"
+
+      - title: "Programming"
+        ref: "maxima.html"
+        children:
+          - title: "Runtime Environment"
+            ref: "maxima_145.html#Runtime-Environment"
+          - title: "Rules and Patterns"
+            ref: "maxima_153.html#Rules-and-Patterns"
+          - title: "Sets"
+            ref: "maxima_156.html#Sets"
+          - title: "Function Definition"
+            ref: "maxima_159.html#Function-Definition"
+          - title: "Program Flow"
+            ref: "maxima_164.html#Program-Flow"
+          - title: "Debugging"
+            ref: "maxima_169.html#Debugging"

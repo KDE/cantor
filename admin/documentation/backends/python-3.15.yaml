@@ -1,0 +1,62 @@
+# Python 3.15 documentation config
+name: Python
+version: "3.15"
+namespace: org.kde.python.3.15
+
+source_url: https://www.python.org/ftp/python/doc/3.15.3/python-3.15.3-docs-html.tar.bz2
+extract_subdir: python-3.15.3-docs-html
+
+filter_name: Python
+filter_attributes:
+  - Python Documentation
+  - "3.15"
+
+# Keywords from the general index
+keywords:
+  files:
+    - genindex-all.html
+    - genindex-_.html
+  selector: "a"
+  name_from: text
+
+files:
+  - "*.html"
+  - "_images/*"
+  - "_static/*"
+  - "c-api/*"
+  - "distributing/*"
+  - "extending/*"
+  - "faq/*"
+  - "howto/*"
+  - "installing/*"
+  - "library/*"
+  - "reference/*"
+  - "tutorial/*"
+  - "using/*"
+  - "whatsnew/*"
+  - "main.css"
+
+toc:
+  - title: "Python 3.15 Documentation"
+    ref: "index.html"
+    children:
+      - title: "What's new in Python 3.15"
+        ref: "whatsnew/3.15.html"
+      - title: "Tutorial"
+        ref: "tutorial/index.html"
+      - title: "Library Reference"
+        ref: "library/index.html"
+      - title: "Language Reference"
+        ref: "reference/index.html"
+      - title: "Python Setup and Usage"
+        ref: "using/index.html"
+      - title: "Python HOWTOs"
+        ref: "howto/index.html"
+      - title: "Installing Python Modules"
+        ref: "installing/index.html"
+      - title: "Python/C API"
+        ref: "c-api/index.html"
+      - title: "FAQs"
+        ref: "faq/index.html"
+      - title: "Glossary"
+        ref: "glossary.html"

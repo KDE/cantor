@@ -1,0 +1,57 @@
+# R 4.6 documentation config (An Introduction to R)
+name: R
+version: "4.6"
+namespace: org.kde.r.4.6
+
+# R-intro is a single HTML file + images folder
+# Download manually from https://cran.r-project.org/doc/manuals/
+# Copy R-intro.html and images/ folder to work directory
+source_url: https://cran.r-project.org/doc/manuals/R-intro.html
+
+filter_name: R
+filter_attributes:
+  - R Documentation
+  - "4.6"
+
+# R-intro.html has no separate index - keywords are sparse
+# Could parse the TOC or leave empty for simple manual
+keywords:
+  files: []
+  selector: "a"
+  name_from: text
+
+files:
+  - "*.html"
+  - "images/*"
+  - "main.css"
+
+toc:
+  - title: "An Introduction to R"
+    ref: "R-intro.html"
+    children:
+      - title: "Introduction and preliminaries"
+        ref: "R-intro.html#Introduction-and-preliminaries"
+      - title: "Simple manipulations; numbers and vectors"
+        ref: "R-intro.html#Simple-manipulations-numbers-and-vectors"
+      - title: "Objects, their modes and attributes"
+        ref: "R-intro.html#Objects"
+      - title: "Ordered and unordered factors"
+        ref: "R-intro.html#Factors"
+      - title: "Arrays and matrices"
+        ref: "R-intro.html#Arrays-and-matrices"
+      - title: "Lists and data frames"
+        ref: "R-intro.html#Lists-and-data-frames"
+      - title: "Reading data from files"
+        ref: "R-intro.html#Reading-data-from-files"
+      - title: "Probability distributions"
+        ref: "R-intro.html#Probability-distributions"
+      - title: "Grouping, loops and conditional execution"
+        ref: "R-intro.html#Loops-and-conditional-execution"
+      - title: "Writing your own functions"
+        ref: "R-intro.html#Writing-your-own-functions"
+      - title: "Statistical models in R"
+        ref: "R-intro.html#Statistical-models-in-R"
+      - title: "Graphical procedures"
+        ref: "R-intro.html#Graphics"
+      - title: "Packages"
+        ref: "R-intro.html#Packages"

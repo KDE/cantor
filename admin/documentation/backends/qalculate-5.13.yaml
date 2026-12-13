@@ -1,0 +1,60 @@
+# Qalculate 5.13 documentation config
+name: Qalculate
+version: "5.13"
+namespace: org.kde.qalculate.5.13
+
+# Manual available at https://qalculate.github.io/manual/
+# Download HTML files manually or clone from repo
+source_url: null  # manual download - multiple HTML files from website
+
+filter_name: Qalculate
+filter_attributes:
+  - Qalculate Documentation
+  - "5.13"
+
+# No consolidated index file
+keywords:
+  files: []
+  selector: "a"
+  name_from: text
+
+files:
+  - "*.html"
+  - "figures/*.svg"
+  - "figures/*.png"
+  - "main.css"
+
+toc:
+  - title: "Qalculate! Manual v5.13"
+    ref: "index.html"
+    children:
+      - title: "QALC man page"
+        ref: "qalc.html"
+      - title: "Introduction"
+        ref: "qalculate-introduction.html"
+      - title: "Differences in the Qt user interface"
+        ref: "qalculate-qt.html"
+      - title: "User Interface"
+        ref: "qalculate-user-interface.html"
+      - title: "Expressions"
+        ref: "qalculate-expressions.html"
+      - title: "Calculator Modes"
+        ref: "qalculate-mode.html"
+      - title: "Interval Arithmetic"
+        ref: "qalculate-interval-arithmetic.html"
+      - title: "Variables"
+        ref: "qalculate-variables.html"
+      - title: "Functions"
+        ref: "qalculate-functions.html"
+      - title: "Units"
+        ref: "qalculate-units.html"
+      - title: "Plotting"
+        ref: "qalculate-plotting.html"
+      - title: "Function List"
+        ref: "qalculate-definitions-functions.html"
+      - title: "Variable List"
+        ref: "qalculate-definitions-variables.html"
+      - title: "Unit List"
+        ref: "qalculate-definitions-units.html"
+      - title: "Example expressions"
+        ref: "qalculate-examples.html"

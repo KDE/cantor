@@ -1,0 +1,24 @@
+# Octave 11.3 documentation config
+#
+# Octave ships ready-to-use QtHelp files - no generation needed.
+# Just download and upload to KDE Store.
+#
+name: Octave
+version: "11.3"
+namespace: org.kde.octave.11.3
+
+# Where to get the files:
+# 1. Download Octave source from https://octave.org/download
+# 2. Find pre-built files in: octave-11.3.0/doc/interpreter/
+#    - octave.qch
+#    - octave.qhc
+# 3. Upload directly to KDE Store (no processing needed)
+#
+# Alternatively, run their generator:
+#    cd octave-11.3.0/doc/interpreter/
+#    perl mk-qthelp.pl octave.html octave
+#
+source_url: null  # pre-built, download from Octave releases
+
+# This config exists for documentation only - generate.py will skip it
+skip_generation: true

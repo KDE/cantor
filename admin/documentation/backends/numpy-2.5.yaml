@@ -1,0 +1,43 @@
+# NumPy 2.5 documentation config
+name: NumPy
+version: "2.5"
+namespace: org.kde.numpy.2.5
+
+# Download from https://numpy.org/doc/2.5/numpy-html.zip
+source_url: https://numpy.org/doc/2.5/numpy-html.zip
+extract_subdir: ""
+
+filter_name: NumPy
+filter_attributes:
+  - NumPy Documentation
+  - "2.5"
+
+keywords:
+  files:
+    - genindex.html
+  selector: "a"
+  name_from: text
+
+files:
+  - "*.html"
+  - "_images/*"
+  - "_static/*"
+  - "reference/*"
+  - "user/*"
+  - "dev/*"
+  - "main.css"
+
+toc:
+  - title: "NumPy 2.5 Documentation"
+    ref: "index.html"
+    children:
+      - title: "Getting Started"
+        ref: "user/absolute_beginners.html"
+      - title: "User Guide"
+        ref: "user/index.html"
+      - title: "API Reference"
+        ref: "reference/index.html"
+      - title: "Development"
+        ref: "dev/index.html"
+      - title: "Release Notes"
+        ref: "release.html"
