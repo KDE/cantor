@@ -84,18 +84,10 @@ class QtHelpSchemeHandler : public QWebEngineUrlSchemeHandler
     {
     }
 
-    virtual void requestStarted(QWebEngineUrlRequestJob* job) override
-    {
-        auto url = job->requestUrl();
-        auto data = new QByteArray;
-        *data = m_HelpEngine->fileData(url);
-        auto buffer = new QBuffer(data);
-        if (url.scheme() == QLatin1String("qthelp")) {
-            job->reply("text/html", buffer);
-        }
-    }
+    virtual void requestStarted(QWebEngineUrlRequestJob* job) override;
 
   private:
+    void injectStylesheet(QByteArray& html) const;
     QHelpEngine* m_HelpEngine;
 };
 

@@ -475,3 +475,108 @@ void DocumentationPanelWidget::downloadResource(QWebEngineDownloadRequest* resou
 
     disconnect(m_webEngineView->page()->profile(), &QWebEngineProfile::downloadRequested, this, &DocumentationPanelWidget::downloadResource);
 }
+
+void QtHelpSchemeHandler::requestStarted(QWebEngineUrlRequestJob* job)
+{
+    const auto url = job->requestUrl();
+    if (url.scheme() != QLatin1String("qthelp"))
+        return;
+
+    auto* data = new QByteArray(m_HelpEngine->fileData(url));
+    const QString path = url.path().toLower();
+
+    // Inject unified CSS into HTML files
+    if (path.endsWith(QLatin1String(".html")) || path.endsWith(QLatin1String(".htm"))) {
+        injectStylesheet(*data);
+        auto* buffer = new QBuffer(data);
+        job->reply("text/html", buffer);
+        return;
+    }
+
+    // Determine MIME type for non-HTML resources
+    QByteArray mimeType = "application/octet-stream";
+    if (path.endsWith(QLatin1String(".css")))
+        mimeType = "text/css";
+    else if (path.endsWith(QLatin1String(".js")))
+        mimeType = "application/javascript";
+    else if (path.endsWith(QLatin1String(".png")))
+        mimeType = "image/png";
+    else if (path.endsWith(QLatin1String(".gif")))
+        mimeType = "image/gif";
+    else if (path.endsWith(QLatin1String(".jpg")) || path.endsWith(QLatin1String(".jpeg")))
+        mimeType = "image/jpeg";
+    else if (path.endsWith(QLatin1String(".svg")))
+        mimeType = "image/svg+xml";
+
+    auto* buffer = new QBuffer(data);
+    job->reply(mimeType, buffer);
+}
+
+void QtHelpSchemeHandler::injectStylesheet(QByteArray& html) const
+{
+    // Unified CSS for consistent styling across all documentation.
+    // Injected just before </head> to override backend-specific styles.
+    static const QByteArray cantorStyle = QByteArrayLiteral(
+        "<style id=\"cantor-unified-style\">\n"
+        "body {\n"
+        "    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;\n"
+        "    line-height: 1.6;\n"
+        "    color: #333;\n"
+        "    background-color: #fff;\n"
+        "    margin: 1em;\n"
+        "    padding: 0;\n"
+        "}\n"
+        "a { color: #2980b9; text-decoration: none; }\n"
+        "a:hover { text-decoration: underline; }\n"
+        "pre, code {\n"
+        "    font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;\n"
+        "    background-color: #f5f5f5;\n"
+        "    border-radius: 3px;\n"
+        "}\n"
+        "pre {\n"
+        "    padding: 1em;\n"
+        "    overflow-x: auto;\n"
+        "    border: 1px solid #e0e0e0;\n"
+        "}\n"
+        "code { padding: 0.2em 0.4em; }\n"
+        "h1, h2, h3, h4 { color: #2c3e50; margin-top: 1.5em; }\n"
+        "h1 { border-bottom: 2px solid #3498db; padding-bottom: 0.3em; }\n"
+        "table { border-collapse: collapse; margin: 1em 0; }\n"
+        "th, td { border: 1px solid #ddd; padding: 0.5em; text-align: left; }\n"
+        "th { background-color: #f8f8f8; }\n"
+        "blockquote {\n"
+        "    border-left: 4px solid #3498db;\n"
+        "    margin: 1em 0;\n"
+        "    padding-left: 1em;\n"
+        "    color: #555;\n"
+        "}\n"
+        "img { max-width: 100%; height: auto; }\n"
+        "</style>\n"
+    );
+
+    // Find </head> and inject before it
+    int headEnd = html.indexOf("</head>");
+    if (headEnd == -1)
+        headEnd = html.indexOf("</HEAD>");
+
+    if (headEnd != -1) {
+        html.insert(headEnd, cantorStyle);
+        return;
+    }
+
+    // No </head> tag - inject after <body> opening tag
+    int bodyStart = html.indexOf("<body");
+    if (bodyStart == -1)
+        bodyStart = html.indexOf("<BODY");
+
+    if (bodyStart != -1) {
+        int bodyTagEnd = html.indexOf('>', bodyStart);
+        if (bodyTagEnd != -1) {
+            html.insert(bodyTagEnd + 1, cantorStyle);
+            return;
+        }
+    }
+
+    // Last resort - prepend to content
+    html.prepend(cantorStyle);
+}
