@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:56+0000\n"
+"POT-Creation-Date: 2026-12-13 01:05+0000\n"
 "PO-Revision-Date: 2024-04-22 16:04\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -2420,7 +2420,7 @@ msgstr "计算此算式时 Sage 进程崩溃"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
 #: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
-#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
 msgid "Cantor"
@@ -2988,7 +2988,7 @@ msgstr "插入 Latex 条目"
 msgid "Insert Page Break"
 msgstr "插入分页"
 
-#: cantor_part.cpp:331 markdownentry.cpp:126
+#: cantor_part.cpp:331 markdownentry.cpp:121
 #, kde-format
 msgid "Insert Image"
 msgstr "插入图像"
@@ -3598,12 +3598,12 @@ msgstr "像素"
 msgid "%"
 msgstr "%"
 
-#: imagesettingsdialog.cpp:151 markdownentry.cpp:1144
+#: imagesettingsdialog.cpp:151 markdownentry.cpp:1139
 #, kde-format
 msgid "Open image file"
 msgstr "打开图像文件"
 
-#: imagesettingsdialog.cpp:153 markdownentry.cpp:1146
+#: imagesettingsdialog.cpp:153 markdownentry.cpp:1141
 #, kde-format
 msgid "Images (%1)"
 msgstr "图像 (%1)"
@@ -3843,22 +3843,22 @@ msgstr "要打开的文档。"
 msgid "Couldn't open the file %1"
 msgstr "无法打开文件 %1"
 
-#: markdownentry.cpp:133
+#: markdownentry.cpp:128
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "进入编辑模式"
 
-#: markdownentry.cpp:141
+#: markdownentry.cpp:136
 #, kde-format
 msgid "Clear Attachments"
 msgstr "清除附件"
 
-#: markdownentry.cpp:886
+#: markdownentry.cpp:881
 #, kde-format
 msgid "Cantor Math Error"
 msgstr "Cantor 数学错误"
 
-#: markdownentry.cpp:1167
+#: markdownentry.cpp:1162
 #, kde-format
 msgid "Failed to read the image \"%1\". Error \"%2\""
 msgstr "无法读取图像“%1”。错误“%2”"
@@ -3898,10 +3898,9 @@ msgid "No documentation available for this backend."
 msgstr ""
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "文档"
+msgstr ""
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
@@ -5205,7 +5204,7 @@ msgid ""
 "section will remain in the worksheet. This action cannot be undone."
 msgstr ""
 
-#: worksheettextitem.cpp:912 worksheettextitem.cpp:929
+#: worksheettextitem.cpp:908 worksheettextitem.cpp:925
 #, kde-format
 msgid "Select Color"
 msgstr "选择颜色"

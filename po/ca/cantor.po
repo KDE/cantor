@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:56+0000\n"
+"POT-Creation-Date: 2026-12-13 01:05+0000\n"
 "PO-Revision-Date: 2026-12-02 15:08+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -2528,7 +2528,7 @@ msgstr "El procés Sage ha fallat mentre s'avaluava aquesta expressió"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
 #: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
-#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
 msgid "Cantor"
@@ -3119,7 +3119,7 @@ msgstr "Insereix una entrada del LaTeX"
 msgid "Insert Page Break"
 msgstr "Insereix un salt de pàgina"
 
-#: cantor_part.cpp:331 markdownentry.cpp:126
+#: cantor_part.cpp:331 markdownentry.cpp:121
 #, kde-format
 msgid "Insert Image"
 msgstr "Insereix una imatge"
@@ -3732,12 +3732,12 @@ msgstr " px"
 msgid "%"
 msgstr "%"
 
-#: imagesettingsdialog.cpp:151 markdownentry.cpp:1144
+#: imagesettingsdialog.cpp:151 markdownentry.cpp:1139
 #, kde-format
 msgid "Open image file"
 msgstr "Obre un fitxer d'imatge"
 
-#: imagesettingsdialog.cpp:153 markdownentry.cpp:1146
+#: imagesettingsdialog.cpp:153 markdownentry.cpp:1141
 #, kde-format
 msgid "Images (%1)"
 msgstr "Imatges (%1)"
@@ -3988,22 +3988,22 @@ msgstr "Documents a obrir."
 msgid "Couldn't open the file %1"
 msgstr "No s'ha pogut obrir el fitxer %1"
 
-#: markdownentry.cpp:133
+#: markdownentry.cpp:128
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Entra en el mode d'edició"
 
-#: markdownentry.cpp:141
+#: markdownentry.cpp:136
 #, kde-format
 msgid "Clear Attachments"
 msgstr "Neteja els adjunts"
 
-#: markdownentry.cpp:886
+#: markdownentry.cpp:881
 #, kde-format
 msgid "Cantor Math Error"
 msgstr "Error matemàtic del Cantor"
 
-#: markdownentry.cpp:1167
+#: markdownentry.cpp:1162
 #, kde-format
 msgid "Failed to read the image \"%1\". Error \"%2\""
 msgstr "Ha fallat en llegir la imatge «%1». Error «%2»"
@@ -5389,7 +5389,7 @@ msgstr ""
 "Voleu suprimir només l'encapçalament «%1»? El contingut de la secció "
 "romandrà al full de càlcul. Aquesta acció no es podrà desfer."
 
-#: worksheettextitem.cpp:912 worksheettextitem.cpp:929
+#: worksheettextitem.cpp:908 worksheettextitem.cpp:925
 #, kde-format
 msgid "Select Color"
 msgstr "Selecció de color"

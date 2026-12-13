@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mathematik\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:56+0000\n"
+"POT-Creation-Date: 2026-12-13 01:05+0000\n"
 "PO-Revision-Date: 2026-11-01 10:08+0100\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -2494,7 +2494,7 @@ msgstr "Processen Sage kraschade medan det här uttrycket utvärderades"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
 #: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
-#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
 msgid "Cantor"
@@ -3074,7 +3074,7 @@ msgstr "Infoga Latex-post"
 msgid "Insert Page Break"
 msgstr "Infoga sidbrytning"
 
-#: cantor_part.cpp:331 markdownentry.cpp:126
+#: cantor_part.cpp:331 markdownentry.cpp:121
 #, kde-format
 msgid "Insert Image"
 msgstr "Infoga bild"
@@ -3686,12 +3686,12 @@ msgstr "bildpunkter"
 msgid "%"
 msgstr " %"
 
-#: imagesettingsdialog.cpp:151 markdownentry.cpp:1144
+#: imagesettingsdialog.cpp:151 markdownentry.cpp:1139
 #, kde-format
 msgid "Open image file"
 msgstr "Öppna bildfil"
 
-#: imagesettingsdialog.cpp:153 markdownentry.cpp:1146
+#: imagesettingsdialog.cpp:153 markdownentry.cpp:1141
 #, kde-format
 msgid "Images (%1)"
 msgstr "Bilder (%1)"
@@ -3940,22 +3940,22 @@ msgstr "Dokument att öppna."
 msgid "Couldn't open the file %1"
 msgstr "Kunde inte öppna filen %1"
 
-#: markdownentry.cpp:133
+#: markdownentry.cpp:128
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Starta redigeringsläge"
 
-#: markdownentry.cpp:141
+#: markdownentry.cpp:136
 #, kde-format
 msgid "Clear Attachments"
 msgstr "Ta bort bilagor"
 
-#: markdownentry.cpp:886
+#: markdownentry.cpp:881
 #, kde-format
 msgid "Cantor Math Error"
 msgstr "Cantor matematikfel"
 
-#: markdownentry.cpp:1167
+#: markdownentry.cpp:1162
 #, kde-format
 msgid "Failed to read the image \"%1\". Error \"%2\""
 msgstr "Misslyckades läsa bilden \"%1\". Fel \"%2\""
@@ -5334,7 +5334,7 @@ msgstr ""
 "Vill du verkligen bara ta bort rubriken \"%1\"? Innehållet i sektionen finns "
 "kvar i arbetsbladet. Åtgärden kan inte ångras."
 
-#: worksheettextitem.cpp:912 worksheettextitem.cpp:929
+#: worksheettextitem.cpp:908 worksheettextitem.cpp:925
 #, kde-format
 msgid "Select Color"
 msgstr "Välj färg"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:56+0000\n"
+"POT-Creation-Date: 2026-12-13 01:05+0000\n"
 "PO-Revision-Date: 2026-05-26 21:25+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -2453,7 +2453,7 @@ msgstr "이 수식을 처리하는 중 Sage 프로세스가 충돌함"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
 #: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
-#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
 msgid "Cantor"
@@ -3027,7 +3027,7 @@ msgstr "LaTeX 항목 삽입"
 msgid "Insert Page Break"
 msgstr "쪽 나누기 삽입"
 
-#: cantor_part.cpp:331 markdownentry.cpp:126
+#: cantor_part.cpp:331 markdownentry.cpp:121
 #, kde-format
 msgid "Insert Image"
 msgstr "그림 삽입"
@@ -3645,12 +3645,12 @@ msgstr "픽셀"
 msgid "%"
 msgstr "%"
 
-#: imagesettingsdialog.cpp:151 markdownentry.cpp:1144
+#: imagesettingsdialog.cpp:151 markdownentry.cpp:1139
 #, kde-format
 msgid "Open image file"
 msgstr "그림 파일 열기"
 
-#: imagesettingsdialog.cpp:153 markdownentry.cpp:1146
+#: imagesettingsdialog.cpp:153 markdownentry.cpp:1141
 #, kde-format
 msgid "Images (%1)"
 msgstr "그림 (%1)"
@@ -3895,22 +3895,22 @@ msgstr "열 문서입니다."
 msgid "Couldn't open the file %1"
 msgstr "%1 파일을 열 수 없음"
 
-#: markdownentry.cpp:133
+#: markdownentry.cpp:128
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "편집 모드 진입"
 
-#: markdownentry.cpp:141
+#: markdownentry.cpp:136
 #, kde-format
 msgid "Clear Attachments"
 msgstr "첨부 파일 지우기"
 
-#: markdownentry.cpp:886
+#: markdownentry.cpp:881
 #, kde-format
 msgid "Cantor Math Error"
 msgstr "Cantor 수학 오류"
 
-#: markdownentry.cpp:1167
+#: markdownentry.cpp:1162
 #, kde-format
 msgid "Failed to read the image \"%1\". Error \"%2\""
 msgstr "\"%1\" 그림을 읽을 수 없습니다. 오류 \"%2\""
@@ -5299,7 +5299,7 @@ msgid ""
 "section will remain in the worksheet. This action cannot be undone."
 msgstr ""
 
-#: worksheettextitem.cpp:912 worksheettextitem.cpp:929
+#: worksheettextitem.cpp:908 worksheettextitem.cpp:925
 #, kde-format
 msgid "Select Color"
 msgstr "색 선택"

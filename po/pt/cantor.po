@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mathematik\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:56+0000\n"
+"POT-Creation-Date: 2026-12-13 01:05+0000\n"
 "PO-Revision-Date: 2023-05-06 11:51+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -2514,7 +2514,7 @@ msgstr "O processo Sage estoirou ao avaliar esta expressão"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
 #: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
-#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1168
+#: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
 msgid "Cantor"
@@ -3099,7 +3099,7 @@ msgstr "Inserir um Item de LaTeX"
 msgid "Insert Page Break"
 msgstr "Inserir uma Quebra de Página"
 
-#: cantor_part.cpp:331 markdownentry.cpp:126
+#: cantor_part.cpp:331 markdownentry.cpp:121
 #, kde-format
 msgid "Insert Image"
 msgstr "Inserir uma Imagem"
@@ -3724,12 +3724,12 @@ msgstr "px"
 msgid "%"
 msgstr "%"
 
-#: imagesettingsdialog.cpp:151 markdownentry.cpp:1144
+#: imagesettingsdialog.cpp:151 markdownentry.cpp:1139
 #, kde-format
 msgid "Open image file"
 msgstr "Abrir o ficheiro da imagem"
 
-#: imagesettingsdialog.cpp:153 markdownentry.cpp:1146
+#: imagesettingsdialog.cpp:153 markdownentry.cpp:1141
 #, kde-format
 msgid "Images (%1)"
 msgstr "Imagens (%1)"
@@ -3982,22 +3982,22 @@ msgstr "Os documentos a abrir."
 msgid "Couldn't open the file %1"
 msgstr "Não foi possível aceder ao ficheiro %1"
 
-#: markdownentry.cpp:133
+#: markdownentry.cpp:128
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Entrar no Modo de Edição"
 
-#: markdownentry.cpp:141
+#: markdownentry.cpp:136
 #, kde-format
 msgid "Clear Attachments"
 msgstr "Limpar os Anexos"
 
-#: markdownentry.cpp:886
+#: markdownentry.cpp:881
 #, kde-format
 msgid "Cantor Math Error"
 msgstr "Erro Matemático do Cantor"
 
-#: markdownentry.cpp:1167
+#: markdownentry.cpp:1162
 #, kde-format
 msgid "Failed to read the image \"%1\". Error \"%2\""
 msgstr "Não foi possível ler a imagem \"%1\". Erro \"%2\""
@@ -5422,7 +5422,7 @@ msgid ""
 "section will remain in the worksheet. This action cannot be undone."
 msgstr ""
 
-#: worksheettextitem.cpp:912 worksheettextitem.cpp:929
+#: worksheettextitem.cpp:908 worksheettextitem.cpp:925
 #, fuzzy, kde-format
 #| msgid "Text Color"
 msgid "Select Color"
