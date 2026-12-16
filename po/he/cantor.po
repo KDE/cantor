@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 01:05+0000\n"
-"PO-Revision-Date: 2026-11-19 09:42+0200\n"
+"PO-Revision-Date: 2026-12-15 09:13+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -3954,13 +3954,12 @@ msgstr "איפוס רמת תקריב ל־100%"
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "אין תיעוד זמין למנגנון הזה."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "תיעוד"
+msgstr "הגדרת תיעוד…"
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
