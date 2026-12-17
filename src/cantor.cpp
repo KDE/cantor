@@ -112,13 +112,14 @@ void CantorShell::load(const QUrl& url)
 {
     // If the url already opened, then don't open the url in another tab, but
     // just activate the already existed tab
-    for (int i = 0; i < m_parts.size(); i++)
+    for (auto* part : m_parts)
     {
-        auto* part = m_parts[i];
         if (part && part->url() == url)
         {
-            if (m_tabWidget->currentIndex() != i)
-                activateWorksheet(i);
+            // the tabs can be moved, get the index of the tab for this worksheet
+            const int index = m_tabWidget->indexOf(part->widget());
+            if (m_tabWidget->currentIndex() != index)
+                activateWorksheet(index);
             else
                 KMessageBox::information(this, i18n("The file %1 is already opened.", QFileInfo(url.toLocalFile()).fileName()), i18n("Open file"));
             return;
