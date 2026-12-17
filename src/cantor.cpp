@@ -197,15 +197,25 @@ void CantorShell::setupActions()
 
 void CantorShell::saveProperties(KConfigGroup & config)
 {
-   const int tabCount = m_tabWidget->count();
-    config.writeEntry("tabCount", tabCount);
-    config.writeEntry("activeTab", m_tabWidget->currentIndex());
+    // save the worksheets in the order of the tabs, other tabs like the
+    // "No Backend Found" message are not worksheets and are skipped
+    int tabCount = 0;
+    int activeTab = 0;
+    for (int i = 0; i < m_tabWidget->count(); ++i) {
+        auto* part = findPart(m_tabWidget->widget(i));
+        if (!part)
+            continue;
 
-    for (int i = 0; i < tabCount; ++i) {
-        auto url = m_parts[i]->url();
-        auto name = QString::fromLatin1("tabURL%1").arg(i);
-        config.writeEntry(name, url);
+        if (i == m_tabWidget->currentIndex())
+            activeTab = tabCount;
+
+        auto name = QString::fromLatin1("tabURL%1").arg(tabCount);
+        config.writeEntry(name, part->url());
+        ++tabCount;
     }
+
+    config.writeEntry("tabCount", tabCount);
+    config.writeEntry("activeTab", activeTab);
 }
 
 void CantorShell::readProperties(const KConfigGroup & config)
