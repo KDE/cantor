@@ -286,7 +286,7 @@ void DocumentationPanelWidget::updateBackend(const QString& backend)
     {
         // backend didn't change, select the same index in the combobox that was previously used,
         // and trigger the update of the shown documentation if the name of the documentation file has changed.
-        if (prevIndex < m_documentationSelector->count())
+        if (prevIndex >= 0 && prevIndex < m_documentationSelector->count())
         {
             if (m_currentQchFileName != m_docPaths.at(prevIndex))
                 changed = true;
