@@ -8,11 +8,14 @@ Generates QtHelp files (.qhc/.qch) from upstream HTML documentation for Cantor's
 # List available backend configs
 python generate.py --list
 
-# Generate from existing HTML docs you downloaded manually
-python generate.py maxima-5.47 --html-dir /path/to/maxima-html/
+# Generate using local_path from config (e.g. installed Maxima docs)
+python generate.py maxima-5.50
 
-# Or download and generate in one step (if source_url is configured)
-python generate.py python-3.12 --download
+# Generate from HTML docs at a custom path (overrides config)
+python generate.py maxima-5.50 --html-dir /path/to/maxima-html/
+
+# Download and generate in one step (if source_url is configured)
+python generate.py python-3.15 --download
 ```
 
 ## Requirements
@@ -24,23 +27,25 @@ python generate.py python-3.12 --download
 ## Adding a New Backend Version
 
 1. Copy an existing config from `backends/` as a template
-2. Update: `name`, `version`, `namespace`, `source_url` (if downloadable), `toc`, `keywords`
-3. Run: `python generate.py your-backend-version --download` (or `--html-dir`)
+2. Update: `name`, `version`, `namespace`, source location, `toc`, `keywords`
+3. Run: `python generate.py your-backend-version`
 
 ## Config Structure (backends/*.yaml)
 
 ```yaml
 name: Python                              # Display name
-version: "3.12"                           # Version string
-namespace: org.kde.python.3.12            # QtHelp namespace (must be unique)
+version: "3.15"                           # Version string
+namespace: org.kde.python.3.15            # QtHelp namespace (must be unique)
 
-source_url: https://...tar.bz2            # Optional: URL to download docs
-extract_subdir: python-3.12-docs-html     # Subdirectory after extraction
+# Source location (use ONE of these):
+local_path: /usr/share/doc/python/html    # Path to locally installed docs
+source_url: https://...tar.bz2            # URL to download docs (use with --download)
+extract_subdir: python-3.15-docs-html     # Subdirectory after extraction (for archives)
 
 filter_name: Python                       # QtHelp filter name
 filter_attributes:                        # Filter attributes
   - Python Documentation
-  - "3.12"
+  - "3.15"
 
 keywords:                                 # How to scrape keywords for search
   files:                                  # Index file(s) to parse
@@ -51,15 +56,20 @@ keywords:                                 # How to scrape keywords for search
 files:                                    # Glob patterns for files to include
   - "*.html"
   - "_static/*"
-  - "main.css"
 
 toc:                                      # Table of contents structure
-  - title: "Python 3.12 Documentation"
+  - title: "Python 3.15 Documentation"
     ref: "index.html"
     children:
       - title: "Tutorial"
         ref: "tutorial/index.html"
 ```
+
+### Source Location Priority
+
+1. `--html-dir` CLI argument (highest priority)
+2. `local_path` in config file
+3. `--download` with `source_url` in config
 
 ## Output
 
@@ -73,4 +83,4 @@ Upload `help.qhc` and `help.qch` with a screenshot to the [KDE Store](https://st
 
 ## Styling
 
-The generator copies `main.css` into the docs and injects a `<link>` tag into all HTML files. Edit `main.css` to customize the unified appearance across all backends.
+Styling is applied at runtime by Cantor's documentation panel — the CSS is injected when pages are displayed, so all documentation (including pre-built Octave files) gets a consistent look without any preprocessing.

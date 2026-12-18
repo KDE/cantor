@@ -3,10 +3,14 @@ name: Maxima
 version: "5.50"
 namespace: org.kde.maxima.5.50
 
-# Download HTML documentation from SourceForge releases
-# https://sourceforge.net/projects/maxima/files/Maxima-documentation/
-source_url: https://sourceforge.net/projects/maxima/files/Maxima-documentation/5.50.0-manual/maxima-5.50.0-doc.tar.gz/download
-extract_subdir: maxima-5.50.0/doc/html
+# Maxima doesn't provide a separate documentation tarball.
+# Use local_path to point to your installed Maxima HTML docs.
+# Common locations:
+#   Linux: /usr/share/maxima/5.50.0/doc/html
+#   macOS (Homebrew): /usr/local/share/maxima/5.50.0/doc/html
+#   Windows: C:/maxima-5.50.0/share/maxima/5.50.0/doc/html
+# Adjust the path below to match your installation:
+local_path: /usr/share/maxima/5.50.0/doc/html
 
 filter_name: Maxima
 filter_attributes:

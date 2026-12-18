@@ -264,8 +264,12 @@ def main():
     output_dir = Path(args.output_dir) if args.output_dir else BUILD_DIR / args.config
     output_dir.mkdir(parents=True, exist_ok=True)
 
+    # Determine HTML source directory (priority: CLI arg > config local_path > download)
     if args.html_dir:
-        html_dir = Path(args.html_dir)
+        html_dir = Path(args.html_dir).expanduser()
+    elif config.get("local_path"):
+        html_dir = Path(config["local_path"]).expanduser()
+        print(f"Using local path from config: {html_dir}")
     else:
         html_dir = output_dir
         if args.download:
@@ -277,7 +281,10 @@ def main():
 
     if not html_dir.exists():
         print(f"Error: HTML directory {html_dir} not found")
-        print("Either use --download or --html-dir to specify source docs")
+        if config.get("local_path"):
+            print(f"Check the 'local_path' setting in the config file")
+        else:
+            print("Either use --download, --html-dir, or set 'local_path' in the config")
         sys.exit(1)
 
     # Scrape keywords
