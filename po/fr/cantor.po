@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 01:05+0000\n"
-"PO-Revision-Date: 2026-11-17 19:38+0100\n"
+"PO-Revision-Date: 2026-12-16 20:24+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -4072,13 +4072,12 @@ msgstr "Réinitialisez le niveau de zoom à 100 %"
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "Aucune documentation disponible pour ce moteur."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "Documentation"
+msgstr "Configurer la documentation..."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
 #, kde-format
