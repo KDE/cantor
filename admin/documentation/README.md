@@ -9,7 +9,11 @@ Generates QtHelp files (.qhc/.qch) from upstream HTML documentation for Cantor's
 python generate.py --list
 
 # Generate using local_path from config (e.g. installed Maxima docs)
+# Output goes to build/maxima-5.50/
 python generate.py maxima-5.50
+
+# Specify custom output directory
+python generate.py maxima-5.50 --output-dir ~/qthelp-output/
 
 # Generate from HTML docs at a custom path (overrides config)
 python generate.py maxima-5.50 --html-dir /path/to/maxima-html/
@@ -73,11 +77,14 @@ toc:                                      # Table of contents structure
 
 ## Output
 
-Generated files appear in `build/<config-name>/` (or the HTML source dir):
+Generated files are written to `build/<config-name>/` by default (use `--output-dir` to change):
+
 - `help.qhp` - QtHelp project file
 - `help.qhcp` - QtHelp collection project file  
 - `help.qch` - Compiled help (upload this)
 - `help.qhc` - Help collection (upload this)
+
+The source HTML directory (from `local_path`, `--html-dir`, or downloaded) is read-only — no files are written there.
 
 Upload `help.qhc` and `help.qch` with a screenshot to the [KDE Store](https://store.kde.org/browse?cat=650&ord=latest).
 

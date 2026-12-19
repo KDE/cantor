@@ -142,21 +142,25 @@ def generate_toc_xml(toc: list, indent: int = 3) -> str:
     return "\n".join(lines)
 
 
-def generate_qhp(config: dict, keywords: list[tuple[str, str]], output_path: Path):
-    """Generate the .qhp file."""
+def generate_qhp(config: dict, keywords: list[tuple[str, str]], output_path: Path, html_dir: Path):
+    """Generate the .qhp file with absolute paths to source files."""
     namespace = config["namespace"]
     filter_name = config.get("filter_name", config["name"])
     filter_attrs = config.get("filter_attributes", [filter_name, config.get("version", "")])
     toc = config.get("toc", [])
     file_patterns = config.get("files", ["*.html"])
 
+    # Use absolute path to html_dir so qhelpgenerator finds the files
+    html_dir_abs = html_dir.resolve()
+
     toc_xml = generate_toc_xml(toc)
     keywords_xml = "\n".join(
         f'            <keyword name="{name}" ref="{ref}"/>'
         for name, ref in keywords
     )
+    # Prepend absolute path to file patterns
     files_xml = "\n".join(
-        f'            <file>{pattern}</file>'
+        f'            <file>{html_dir_abs}/{pattern}</file>'
         for pattern in file_patterns
     )
     filter_attrs_xml = "\n".join(
@@ -213,14 +217,14 @@ def generate_qhcp(output_path: Path):
         f.write(qhcp_content)
 
 
-def run_qhelpgenerator(work_dir: Path):
-    """Run qhelpgenerator to produce final .qhc file."""
-    qhcp_path = work_dir / "help.qhcp"
-    qhc_path = work_dir / "help.qhc"
+def run_qhelpgenerator(output_dir: Path):
+    """Run qhelpgenerator to produce final .qhc/.qch files."""
+    qhp_path = output_dir / "help.qhp"
+    qhc_path = output_dir / "help.qhc"
 
     print("Running qhelpgenerator...")
     result = subprocess.run(
-        ["qhelpgenerator", str(qhcp_path), "-o", str(qhc_path)],
+        ["qhelpgenerator", str(qhp_path), "-o", str(qhc_path)],
         capture_output=True,
         text=True
     )
@@ -292,17 +296,17 @@ def main():
     keywords = scrape_keywords(html_dir, config)
     print(f"Found {len(keywords)} keywords")
 
-    # Generate QtHelp files
-    generate_qhp(config, keywords, html_dir / "help.qhp")
-    generate_qhcp(html_dir / "help.qhcp")
+    # Generate QtHelp project files in output_dir
+    generate_qhp(config, keywords, output_dir / "help.qhp", html_dir)
+    generate_qhcp(output_dir / "help.qhcp")
 
     # Run qhelpgenerator
-    run_qhelpgenerator(html_dir)
+    run_qhelpgenerator(output_dir)
 
-    print(f"\nDone! Output in: {html_dir}")
+    print(f"\nDone! Output in: {output_dir}")
     print("Files ready for upload to KDE Store:")
-    print(f"  - {html_dir / 'help.qhc'}")
-    print(f"  - {html_dir / 'help.qch'}")
+    print(f"  - {output_dir / 'help.qhc'}")
+    print(f"  - {output_dir / 'help.qch'}")
 
 
 if __name__ == "__main__":
