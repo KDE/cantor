@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:05+0000\n"
+"POT-Creation-Date: 2026-12-19 00:54+0000\n"
 "PO-Revision-Date: 2026-12-15 09:13+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -497,7 +497,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:814
+#: backends/scilab/settings.ui:21 cantor.cpp:825
 #, kde-format
 msgid "General"
 msgstr "כללי"
@@ -2458,7 +2458,7 @@ msgid "The Sage process crashed while evaluating this expression"
 msgstr "תהליך Sage קרס תוך כדי פיענוח הביטוי"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
-#: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
+#: cantor.cpp:258 cantor.cpp:260 cantor.cpp:475 cantor.cpp:482
 #: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
@@ -2541,37 +2541,37 @@ msgstr "הפעלת Scilab נכשלה, נא לבדוק שההתקנה של Scilab
 msgid "Plot Integration:"
 msgstr "שילוב שרטוט:"
 
-#: cantor.cpp:123
+#: cantor.cpp:124
 #, kde-format
 msgid "The file %1 is already opened."
 msgstr "הקובץ %1 כבר פתוח."
 
-#: cantor.cpp:123 cantor.cpp:355
+#: cantor.cpp:124 cantor.cpp:366
 #, kde-format
 msgid "Open file"
 msgstr "פתיחת קובץ"
 
-#: cantor.cpp:165
+#: cantor.cpp:166
 #, kde-format
 msgid "Download Examples"
 msgstr "הורדת דוגמאות"
 
-#: cantor.cpp:168
+#: cantor.cpp:169
 #, kde-format
 msgid "&Open Example"
 msgstr "&פתיחת דוגמה"
 
-#: cantor.cpp:173
+#: cantor.cpp:174
 #, kde-format
 msgid "Go to previous worksheet"
 msgstr "מעבר לגיליון הנתונים הקודם"
 
-#: cantor.cpp:185
+#: cantor.cpp:186
 #, kde-format
 msgid "Go to next worksheet"
 msgstr "מעבר לגיליון הנתונים הבא"
 
-#: cantor.cpp:354
+#: cantor.cpp:365
 #, kde-format
 msgid ""
 "All supported files (*.cws *ipynb);;Cantor Worksheet (*.cws);;Jupyter "
@@ -2580,7 +2580,7 @@ msgstr ""
 "כל הקבצים הנתמכים (‎*.cws‏ ‎*ipynb);;גיליון עבודה של Cantor‏ (‎*.cws);;מחברת "
 "Jupyter (‎*.ipynb)"
 
-#: cantor.cpp:422
+#: cantor.cpp:433
 #, kde-format
 msgid ""
 "<h1>No Backend Found</h1>\n"
@@ -2615,17 +2615,17 @@ msgstr[3] ""
 "  <ul>    <li>לשנות את ההגדרות בחלונית ההגדרות;</li>    <li>להתקין חבילות "
 "לאחת מהתוכניות הבאות:</li>     %2   </ul> </div> "
 
-#: cantor.cpp:442
+#: cantor.cpp:453
 #, kde-format
 msgid "Error"
 msgstr "שגיאה"
 
-#: cantor.cpp:464
+#: cantor.cpp:475
 #, kde-format
 msgid "Backend %1 is not installed"
 msgstr "המנגנון %1 לא מותקן."
 
-#: cantor.cpp:471
+#: cantor.cpp:482
 #, kde-format
 msgid ""
 "%1 backend installed, but inactive. Please check installation and Cantor "
@@ -2633,58 +2633,58 @@ msgid ""
 msgstr ""
 "מנגנון %1 מותקן אבל לא פעיל. נא לבדוק שההתקנה וההגדרות של Cantor תקינים"
 
-#: cantor.cpp:500
+#: cantor.cpp:511
 #, kde-format
 msgid "Session %1"
 msgstr "הפעלה %1"
 
-#: cantor.cpp:518
+#: cantor.cpp:529
 #, kde-format
 msgid "Failed to find the Cantor Part with error %1"
 msgstr "איתור חלק Cantor נכשל עם השגיאה %1"
 
-#: cantor.cpp:578 cantor_part.cpp:684
+#: cantor.cpp:589 cantor_part.cpp:684
 #, kde-format
 msgid "Calculating..."
 msgstr "מחושב..."
 
-#: cantor.cpp:581 cantor_part.cpp:695 cantor_part.cpp:763
+#: cantor.cpp:592 cantor_part.cpp:695 cantor_part.cpp:763
 #, kde-format
 msgid "Ready"
 msgstr "מוכן"
 
-#: cantor.cpp:628
+#: cantor.cpp:639
 #, kde-format
 msgid "Changed"
 msgstr "השתנה"
 
-#: cantor.cpp:714
+#: cantor.cpp:725
 #, kde-format
 msgid "Multiple unsaved Worksheets are opened. Do you want to close them?"
 msgstr "מגוון גיליונות עבודה שלא נשמרו פתוחים. לסגור אותם?"
 
-#: cantor.cpp:715
+#: cantor.cpp:726
 #, kde-format
 msgid "Close Cantor"
 msgstr "סגירת Cantor"
 
-#: cantor.cpp:734
+#: cantor.cpp:745
 #, kde-format
 msgid "The current project has been modified. Do you want to save it?"
 msgstr "המיזם הנוכחי השתנה. לשמור אותו?"
 
-#: cantor.cpp:735
+#: cantor.cpp:746
 #, kde-format
 msgid "Save Project"
 msgstr "שמירת מיזם"
 
-#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:797 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "ברירת מחדל"
 
-#: cantor.cpp:815
+#: cantor.cpp:826
 #, kde-format
 msgid "Table of Contents"
 msgstr "תוכן העניינים"

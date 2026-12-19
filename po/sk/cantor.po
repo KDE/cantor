@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:05+0000\n"
+"POT-Creation-Date: 2026-12-19 00:54+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -503,7 +503,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:814
+#: backends/scilab/settings.ui:21 cantor.cpp:825
 #, kde-format
 msgid "General"
 msgstr "Všeobecné"
@@ -2494,7 +2494,7 @@ msgid "The Sage process crashed while evaluating this expression"
 msgstr "Proces Sage počas vyhodnocovania tohto výrazu spadol"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
-#: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
+#: cantor.cpp:258 cantor.cpp:260 cantor.cpp:475 cantor.cpp:482
 #: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
@@ -2578,37 +2578,37 @@ msgstr "Nepodarilo sa spustiť Scilab, skontrolujte inštaláciu Scilab."
 msgid "Plot Integration:"
 msgstr "Integrácia grafov:"
 
-#: cantor.cpp:123
+#: cantor.cpp:124
 #, kde-format
 msgid "The file %1 is already opened."
 msgstr "Súbor %1 je už otvorený."
 
-#: cantor.cpp:123 cantor.cpp:355
+#: cantor.cpp:124 cantor.cpp:366
 #, kde-format
 msgid "Open file"
 msgstr "Otvoriť súbor"
 
-#: cantor.cpp:165
+#: cantor.cpp:166
 #, kde-format
 msgid "Download Examples"
 msgstr "Stiahnuť príklady"
 
-#: cantor.cpp:168
+#: cantor.cpp:169
 #, kde-format
 msgid "&Open Example"
 msgstr "Otvoriť príklad"
 
-#: cantor.cpp:173
+#: cantor.cpp:174
 #, kde-format
 msgid "Go to previous worksheet"
 msgstr "Prejsť na predošlý pracovný list"
 
-#: cantor.cpp:185
+#: cantor.cpp:186
 #, kde-format
 msgid "Go to next worksheet"
 msgstr "Prejsť na ďalší pracovný list"
 
-#: cantor.cpp:354
+#: cantor.cpp:365
 #, kde-format
 msgid ""
 "All supported files (*.cws *ipynb);;Cantor Worksheet (*.cws);;Jupyter "
@@ -2617,7 +2617,7 @@ msgstr ""
 "Všetky podporované súbory (*.cws *ipynb);;Pracovný list Cantor (*.cws);;"
 "Jupyter Notebook (*.ipynb)"
 
-#: cantor.cpp:422
+#: cantor.cpp:433
 #, kde-format
 msgid ""
 "<h1>No Backend Found</h1>\n"
@@ -2647,17 +2647,17 @@ msgstr[2] ""
 "  <ul>    <li>Zmena nastavení v konfiguračnom dialógu;</li>    "
 "<li>Inštalácia balíčkov pre nasledujúce programy:</li>     %2   </ul> </div> "
 
-#: cantor.cpp:442
+#: cantor.cpp:453
 #, kde-format
 msgid "Error"
 msgstr "Chyba"
 
-#: cantor.cpp:464
+#: cantor.cpp:475
 #, kde-format
 msgid "Backend %1 is not installed"
 msgstr "Backend %1 nie je nainštalovaný"
 
-#: cantor.cpp:471
+#: cantor.cpp:482
 #, kde-format
 msgid ""
 "%1 backend installed, but inactive. Please check installation and Cantor "
@@ -2666,58 +2666,58 @@ msgstr ""
 "Backend %1 je nainštalovaný, ale neaktívny. Prosím, skontrolujte inštaláciu "
 "a nastavenia Cantor."
 
-#: cantor.cpp:500
+#: cantor.cpp:511
 #, kde-format
 msgid "Session %1"
 msgstr "Sedenie %1"
 
-#: cantor.cpp:518
+#: cantor.cpp:529
 #, kde-format
 msgid "Failed to find the Cantor Part with error %1"
 msgstr "Nepodarilo sa nájsť časť Cantor s chybou %1"
 
-#: cantor.cpp:578 cantor_part.cpp:684
+#: cantor.cpp:589 cantor_part.cpp:684
 #, kde-format
 msgid "Calculating..."
 msgstr "Vypočítava sa..."
 
-#: cantor.cpp:581 cantor_part.cpp:695 cantor_part.cpp:763
+#: cantor.cpp:592 cantor_part.cpp:695 cantor_part.cpp:763
 #, kde-format
 msgid "Ready"
 msgstr "Pripravený"
 
-#: cantor.cpp:628
+#: cantor.cpp:639
 #, kde-format
 msgid "Changed"
 msgstr "Zmenené"
 
-#: cantor.cpp:714
+#: cantor.cpp:725
 #, kde-format
 msgid "Multiple unsaved Worksheets are opened. Do you want to close them?"
 msgstr "Je otvorených viac neuložených pracovných listov. Chcete ich zatvoriť?"
 
-#: cantor.cpp:715
+#: cantor.cpp:726
 #, kde-format
 msgid "Close Cantor"
 msgstr "Zatvoriť Cantor"
 
-#: cantor.cpp:734
+#: cantor.cpp:745
 #, kde-format
 msgid "The current project has been modified. Do you want to save it?"
 msgstr "Aktuálny projekt bol zmenený. Chcete ho uložiť?"
 
-#: cantor.cpp:735
+#: cantor.cpp:746
 #, kde-format
 msgid "Save Project"
 msgstr "Uloženie projektu"
 
-#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:797 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "Predvolené"
 
-#: cantor.cpp:815
+#: cantor.cpp:826
 #, kde-format
 msgid "Table of Contents"
 msgstr "Obsah"

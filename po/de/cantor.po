@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:05+0000\n"
+"POT-Creation-Date: 2026-12-19 00:54+0000\n"
 "PO-Revision-Date: 2026-04-13 21:20+0200\n"
 "Last-Translator: Alexander Becker <alex-at-kde-l10n-de@freenet.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -513,7 +513,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:814
+#: backends/scilab/settings.ui:21 cantor.cpp:825
 #, kde-format
 msgid "General"
 msgstr "Allgemein"
@@ -2477,7 +2477,7 @@ msgid "The Sage process crashed while evaluating this expression"
 msgstr "Der Sage-Prozess ist beim Auswerten dieses Ausdrucks abgestürzt"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
-#: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
+#: cantor.cpp:258 cantor.cpp:260 cantor.cpp:475 cantor.cpp:482
 #: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
@@ -2564,37 +2564,37 @@ msgstr ""
 msgid "Plot Integration:"
 msgstr "Integration der grafischen Darstellung:"
 
-#: cantor.cpp:123
+#: cantor.cpp:124
 #, kde-format
 msgid "The file %1 is already opened."
 msgstr "Die Datei %1 ist bereits geöffnet."
 
-#: cantor.cpp:123 cantor.cpp:355
+#: cantor.cpp:124 cantor.cpp:366
 #, kde-format
 msgid "Open file"
 msgstr "Datei öffnen"
 
-#: cantor.cpp:165
+#: cantor.cpp:166
 #, kde-format
 msgid "Download Examples"
 msgstr "Beispiele herunterladen"
 
-#: cantor.cpp:168
+#: cantor.cpp:169
 #, kde-format
 msgid "&Open Example"
 msgstr "&Beispieldatei öffnen"
 
-#: cantor.cpp:173
+#: cantor.cpp:174
 #, kde-format
 msgid "Go to previous worksheet"
 msgstr "Gehe zum vorherigen Arbeitsblatt"
 
-#: cantor.cpp:185
+#: cantor.cpp:186
 #, kde-format
 msgid "Go to next worksheet"
 msgstr "Gehe zum nächsten Arbeitsblatt"
 
-#: cantor.cpp:354
+#: cantor.cpp:365
 #, kde-format
 msgid ""
 "All supported files (*.cws *ipynb);;Cantor Worksheet (*.cws);;Jupyter "
@@ -2603,7 +2603,7 @@ msgstr ""
 "Alle unterstützten Dateien (*.cws *ipynb);;Cantor-Arbeitsblatt (* .cws);;"
 "Jupyter-Notebook (*.ipynb)"
 
-#: cantor.cpp:422
+#: cantor.cpp:433
 #, kde-format
 msgid ""
 "<h1>No Backend Found</h1>\n"
@@ -2630,17 +2630,17 @@ msgstr[1] ""
 "<li>Installieren Sie die Pakete für eines der folgenden Programme:</li>     "
 "%2   </ul> </div> "
 
-#: cantor.cpp:442
+#: cantor.cpp:453
 #, kde-format
 msgid "Error"
 msgstr "Fehler"
 
-#: cantor.cpp:464
+#: cantor.cpp:475
 #, kde-format
 msgid "Backend %1 is not installed"
 msgstr "Das Modul „%1“ ist nicht installiert."
 
-#: cantor.cpp:471
+#: cantor.cpp:482
 #, kde-format
 msgid ""
 "%1 backend installed, but inactive. Please check installation and Cantor "
@@ -2649,62 +2649,62 @@ msgstr ""
 "Modul %1 ist installiert, aber inaktiv. Bitte überprüfen Sie die "
 "Installations- und Cantor-Einstellungen"
 
-#: cantor.cpp:500
+#: cantor.cpp:511
 #, kde-format
 msgid "Session %1"
 msgstr "Sitzung %1"
 
-#: cantor.cpp:518
+#: cantor.cpp:529
 #, kde-format
 msgid "Failed to find the Cantor Part with error %1"
 msgstr ""
 "Der Pfad zur Komponente Cantor wurde nicht gefunden, die Fehlermeldung "
 "lautet %1"
 
-#: cantor.cpp:578 cantor_part.cpp:684
+#: cantor.cpp:589 cantor_part.cpp:684
 #, kde-format
 msgid "Calculating..."
 msgstr "Berechnung läuft …"
 
-#: cantor.cpp:581 cantor_part.cpp:695 cantor_part.cpp:763
+#: cantor.cpp:592 cantor_part.cpp:695 cantor_part.cpp:763
 #, kde-format
 msgid "Ready"
 msgstr "Fertig"
 
-#: cantor.cpp:628
+#: cantor.cpp:639
 #, kde-format
 msgid "Changed"
 msgstr "Geändert"
 
-#: cantor.cpp:714
+#: cantor.cpp:725
 #, kde-format
 msgid "Multiple unsaved Worksheets are opened. Do you want to close them?"
 msgstr ""
 "Mehrere ungespeicherte Arbeitsblätter sind geöffnet. Möchten Sie sie "
 "schließen?"
 
-#: cantor.cpp:715
+#: cantor.cpp:726
 #, kde-format
 msgid "Close Cantor"
 msgstr "Cantor schließen"
 
-#: cantor.cpp:734
+#: cantor.cpp:745
 #, kde-format
 msgid "The current project has been modified. Do you want to save it?"
 msgstr "Das aktuelle Projekt wurde geändert. Möchten Sie es speichern?"
 
-#: cantor.cpp:735
+#: cantor.cpp:746
 #, kde-format
 msgid "Save Project"
 msgstr "Projekt speichern"
 
-#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:797 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "Voreinstellung"
 
-#: cantor.cpp:815
+#: cantor.cpp:826
 #, kde-format
 msgid "Table of Contents"
 msgstr ""

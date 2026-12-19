@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:05+0000\n"
+"POT-Creation-Date: 2026-12-19 00:54+0000\n"
 "PO-Revision-Date: 2024-04-22 16:04\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -495,7 +495,7 @@ msgstr ""
 #: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
 #: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
 #: backends/R/settings.ui:21 backends/sage/settings.ui:36
-#: backends/scilab/settings.ui:21 cantor.cpp:814
+#: backends/scilab/settings.ui:21 cantor.cpp:825
 #, kde-format
 msgid "General"
 msgstr "常规"
@@ -2419,7 +2419,7 @@ msgid "The Sage process crashed while evaluating this expression"
 msgstr "计算此算式时 Sage 进程崩溃"
 
 #: backends/sage/sagesession.cpp:358 backends/sage/sagesession.cpp:369
-#: cantor.cpp:247 cantor.cpp:249 cantor.cpp:464 cantor.cpp:471
+#: cantor.cpp:258 cantor.cpp:260 cantor.cpp:475 cantor.cpp:482
 #: lib/session.cpp:334 main.cpp:64 main.cpp:121 markdownentry.cpp:1163
 #: textentry.cpp:861 worksheet.cpp:1646
 #, kde-format
@@ -2502,37 +2502,37 @@ msgstr "启动 Scilab 失败，请检查 Scilab 安装。"
 msgid "Plot Integration:"
 msgstr "绘图集成："
 
-#: cantor.cpp:123
+#: cantor.cpp:124
 #, kde-format
 msgid "The file %1 is already opened."
 msgstr "文件 %1 已经打开。"
 
-#: cantor.cpp:123 cantor.cpp:355
+#: cantor.cpp:124 cantor.cpp:366
 #, kde-format
 msgid "Open file"
 msgstr "打开文件"
 
-#: cantor.cpp:165
+#: cantor.cpp:166
 #, kde-format
 msgid "Download Examples"
 msgstr "下载示例"
 
-#: cantor.cpp:168
+#: cantor.cpp:169
 #, kde-format
 msgid "&Open Example"
 msgstr "打开示例(&O)"
 
-#: cantor.cpp:173
+#: cantor.cpp:174
 #, kde-format
 msgid "Go to previous worksheet"
 msgstr "转到上一个工作表"
 
-#: cantor.cpp:185
+#: cantor.cpp:186
 #, kde-format
 msgid "Go to next worksheet"
 msgstr "转到下一个工作表"
 
-#: cantor.cpp:354
+#: cantor.cpp:365
 #, kde-format
 msgid ""
 "All supported files (*.cws *ipynb);;Cantor Worksheet (*.cws);;Jupyter "
@@ -2541,7 +2541,7 @@ msgstr ""
 "所有支持的文件 (*.cws *ipynb);;Cantor 工作表 (*.cws);;Jupyter Notebook (*."
 "ipynb)"
 
-#: cantor.cpp:422
+#: cantor.cpp:433
 #, kde-format
 msgid ""
 "<h1>No Backend Found</h1>\n"
@@ -2561,75 +2561,75 @@ msgstr[0] ""
 "  <ul>    <li>在配置对话框中更改设置；</li>    <li>安装以下程序之一：</"
 "li>     %2   </ul> </div> "
 
-#: cantor.cpp:442
+#: cantor.cpp:453
 #, kde-format
 msgid "Error"
 msgstr "错误"
 
-#: cantor.cpp:464
+#: cantor.cpp:475
 #, kde-format
 msgid "Backend %1 is not installed"
 msgstr "后端 %1 未安装"
 
-#: cantor.cpp:471
+#: cantor.cpp:482
 #, kde-format
 msgid ""
 "%1 backend installed, but inactive. Please check installation and Cantor "
 "settings"
 msgstr "已安装 %1 后端，但未激活。请检查安装和 Cantor 设置"
 
-#: cantor.cpp:500
+#: cantor.cpp:511
 #, kde-format
 msgid "Session %1"
 msgstr "会话 %1"
 
-#: cantor.cpp:518
+#: cantor.cpp:529
 #, kde-format
 msgid "Failed to find the Cantor Part with error %1"
 msgstr "无法找到 Cantor 组件：%1"
 
-#: cantor.cpp:578 cantor_part.cpp:684
+#: cantor.cpp:589 cantor_part.cpp:684
 #, kde-format
 msgid "Calculating..."
 msgstr "正在计算..."
 
-#: cantor.cpp:581 cantor_part.cpp:695 cantor_part.cpp:763
+#: cantor.cpp:592 cantor_part.cpp:695 cantor_part.cpp:763
 #, kde-format
 msgid "Ready"
 msgstr "就绪"
 
-#: cantor.cpp:628
+#: cantor.cpp:639
 #, kde-format
 msgid "Changed"
 msgstr "已更改"
 
-#: cantor.cpp:714
+#: cantor.cpp:725
 #, kde-format
 msgid "Multiple unsaved Worksheets are opened. Do you want to close them?"
 msgstr "打开了多个未保存的工作表。是否要关闭它们？"
 
-#: cantor.cpp:715
+#: cantor.cpp:726
 #, kde-format
 msgid "Close Cantor"
 msgstr "关闭 Cantor"
 
-#: cantor.cpp:734
+#: cantor.cpp:745
 #, kde-format
 msgid "The current project has been modified. Do you want to save it?"
 msgstr "当前项目已被修改。您想要保存它吗？"
 
-#: cantor.cpp:735
+#: cantor.cpp:746
 #, kde-format
 msgid "Save Project"
 msgstr "保存项目"
 
-#: cantor.cpp:786 commandentry.cpp:166 commandentry.cpp:197
+#: cantor.cpp:797 commandentry.cpp:166 commandentry.cpp:197
 #: horizontalruleentry.cpp:336
 #, kde-format
 msgid "Default"
 msgstr "默认"
 
-#: cantor.cpp:815
+#: cantor.cpp:826
 #, kde-format
 msgid "Table of Contents"
 msgstr ""
