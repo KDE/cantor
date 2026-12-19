@@ -26,7 +26,9 @@ python generate.py python-3.15 --download
 
 - Python 3.9+
 - `pyyaml` and `beautifulsoup4`: `pip install pyyaml beautifulsoup4`
-- `qhelpgenerator` (from Qt): on most systems, install `qt6-tools` or `qttools6-dev`
+- Qt's QtHelp generator (`qhelpgenerator`, `qhelpgenerator-qt6`): on most systems, install `qt6-tools-helpgenerators` or `qt6-tools` or `qttools6-dev`.
+  The generator also checks `/usr/libexec/qt6/qhelpgenerator` if it is not on
+  `PATH`.
 
 ## Adding a New Backend Version
 

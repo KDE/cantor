@@ -13,6 +13,7 @@ Configs live in backends/*.yaml
 import argparse
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tarfile
@@ -221,10 +222,29 @@ def run_qhelpgenerator(output_dir: Path):
     """Run qhelpgenerator to produce final .qhc/.qch files."""
     qhp_path = output_dir / "help.qhp"
     qhc_path = output_dir / "help.qhc"
+    executable = next(
+        (
+            path
+            for name in (
+                "qhelpgenerator",
+                "qhelpgenerator-qt6",
+                "qhelpgenerator6",
+                "/usr/libexec/qt6/qhelpgenerator",
+            )
+            if (path := shutil.which(name))
+        ),
+        None,
+    )
+    if not executable:
+        raise SystemExit(
+            "Error: Could not find qhelpgenerator. Install Qt's QtHelp tools "
+            "(for example, qt6-tools or qttools6-dev) and ensure the executable "
+            "is on PATH."
+        )
 
     print("Running qhelpgenerator...")
     result = subprocess.run(
-        ["qhelpgenerator", str(qhp_path), "-o", str(qhc_path)],
+        [executable, str(qhp_path), "-o", str(qhc_path)],
         capture_output=True,
         text=True
     )
