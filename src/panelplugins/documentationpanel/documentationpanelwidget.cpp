@@ -1,24 +1,19 @@
 /*
     SPDX-License-Identifier: GPL-2.0-or-later
     SPDX-FileCopyrightText: 2020 Shubham <aryan100jangid@gmail.com>
-    SPDX-FileCopyrightText: 2020-2021 Alexander Semke <alexander.semke@web.de>
+    SPDX-FileCopyrightText: 2020-2026 Alexander Semke <alexander.semke@web.de>
 */
 
 #include "cantor_macros.h"
 #include "documentationpanelwidget.h"
 
-#include <KLocalizedString>
-#include <KMessageBox>
-#include <KConfigGroup>
-#include <KSharedConfig>
 
-#include <QAction>
+#include <QApplication>
 #include <QCompleter>
 #include <QComboBox>
-#include <QDebug>
-#include <QFrame>
 #include <QHBoxLayout>
 #include <QHelpContentWidget>
+#include <QHelpEngine>
 #include <QHelpIndexWidget>
 #include <QHelpLink>
 #include <QIcon>
@@ -29,10 +24,14 @@
 #include <QShortcut>
 #include <QStackedWidget>
 #include <QToolButton>
-#include <QVBoxLayout>
 #include <QWebEngineProfile>
 #include <QWebEngineUrlScheme>
 #include <QWebEngineView>
+
+#include <KLocalizedString>
+#include <KMessageBox>
+#include <KConfigGroup>
+#include <KSharedConfig>
 
 DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(parent)
 {
@@ -46,7 +45,7 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     /////////////////////////
     // Top toolbar layout //
     ///////////////////////
-    QPushButton* home = new QPushButton(this);
+    auto* home = new QPushButton(this);
     home->setIcon(QIcon::fromTheme(QLatin1String("go-home")));
     home->setToolTip(i18nc("@button go to contents page", "Go to the contents"));
     home->setEnabled(false);
@@ -59,22 +58,22 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     m_search->setClearButtonEnabled(true);
 
     // Add a seperator
-    QFrame* seperator = new QFrame(this);
+    auto* seperator = new QFrame(this);
     seperator->setFrameShape(QFrame::VLine);
     seperator->setFrameShadow(QFrame::Sunken);
 
-    QPushButton* findPage = new QPushButton(this);
+    auto* findPage = new QPushButton(this);
     findPage->setEnabled(false);
     findPage->setIcon(QIcon::fromTheme(QLatin1String("edit-find")));
     findPage->setToolTip(i18nc("@info:tooltip", "Find in text of current documentation page"));
     findPage->setShortcut(QKeySequence(/*Qt::CTRL + */Qt::Key_F3));
 
-    QPushButton* resetZoom = new QPushButton(this);
+    auto* resetZoom = new QPushButton(this);
     resetZoom->setEnabled(false);
     resetZoom->setIcon(QIcon::fromTheme(QLatin1String("zoom-fit-best")));
     resetZoom->setToolTip(i18nc("@info:tooltip", "Reset zoom level to 100%"));
 
-    QHBoxLayout* layout = new QHBoxLayout(this);
+    auto* layout = new QHBoxLayout(this);
     layout->addWidget(home);
     layout->addWidget(m_documentationSelector);
     layout->addWidget(m_search);
@@ -146,7 +145,7 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     ///////////////////////////////
 
     // Add the Find in Page widget at the bottom, add all the widgets into a layout so that we can hide it
-    QToolButton* hideButton = new QToolButton(this);
+    auto* hideButton = new QToolButton(this);
     hideButton->setIcon(QIcon::fromTheme(QLatin1String("dialog-close")));
     hideButton->setToolTip(i18nc("@info:tooltip", "Close"));
 
@@ -156,11 +155,11 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     m_findText = new QLineEdit(this);
     m_findText->setClearButtonEnabled(true);
 
-    QToolButton* next = new QToolButton(this);
+    auto* next = new QToolButton(this);
     next->setIcon(QIcon::fromTheme(QLatin1String("go-down-search")));
     next->setToolTip(i18nc("@info:tooltip", "Jump to next match"));
 
-    QToolButton* previous = new QToolButton(this);
+    auto* previous = new QToolButton(this);
     previous->setIcon(QIcon::fromTheme(QLatin1String("go-up-search")));
     previous->setToolTip(i18nc("@info:tooltip", "Jump to previous match"));
 
@@ -170,7 +169,7 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     m_matchCase->setCheckable(true);
 
     // Create a layout for find in text widgets
-    QHBoxLayout* lout = new QHBoxLayout(this);
+    auto* lout = new QHBoxLayout(this);
     lout->addWidget(hideButton);
     lout->addWidget(label);
     lout->addWidget(m_findText);
@@ -178,12 +177,12 @@ DocumentationPanelWidget::DocumentationPanelWidget(QWidget* parent) : QWidget(pa
     lout->addWidget(previous);
     lout->addWidget(m_matchCase);
 
-    QWidget* findPageWidgetContainer = new QWidget(this);
+    auto* findPageWidgetContainer = new QWidget(this);
     findPageWidgetContainer->setLayout(lout);
     findPageWidgetContainer->hide();
 
     // Add topmost toolbar, display area and find in page widget in a Vertical layout
-    QVBoxLayout* vlayout = new QVBoxLayout(this);
+    auto* vlayout = new QVBoxLayout(this);
     vlayout->addWidget(m_toolBarContainer);
     vlayout->addWidget(m_stackedWidget);
     vlayout->addWidget(findPageWidgetContainer);
@@ -467,11 +466,128 @@ void DocumentationPanelWidget::searchBackward()
 
 void DocumentationPanelWidget::downloadResource(QWebEngineDownloadRequest* resource)
 {
-    // default download directory is ~/Downloads on Linux
-    m_webEngineView->page()->download(resource->url());
+    disconnect(m_webEngineView->page()->profile(), &QWebEngineProfile::downloadRequested, this, &DocumentationPanelWidget::downloadResource);
     resource->accept();
 
     KMessageBox::information(this, i18n("The file has been downloaded successfully at Downloads."), i18n("Download Successful"));
+}
 
-    disconnect(m_webEngineView->page()->profile(), &QWebEngineProfile::downloadRequested, this, &DocumentationPanelWidget::downloadResource);
+void QtHelpSchemeHandler::requestStarted(QWebEngineUrlRequestJob* job)
+{
+    const auto url = job->requestUrl();
+    if (url.scheme() != QLatin1String("qthelp"))
+        return;
+
+    auto* data = new QByteArray(m_HelpEngine->fileData(url));
+    const QString path = url.path().toLower();
+
+    if (path.endsWith(QLatin1String("/"))) {
+        *data = QByteArrayLiteral("<html><body></body></html>");
+        auto* buffer = new QBuffer(data);
+        job->reply("text/html", buffer);
+        return;
+    }
+
+    // Inject unified CSS into HTML files
+    if (path.endsWith(QLatin1String(".html")) || path.endsWith(QLatin1String(".htm"))) {
+        injectStylesheet(*data);
+        auto* buffer = new QBuffer(data);
+        job->reply("text/html", buffer);
+        return;
+    }
+
+    // Determine MIME type for non-HTML resources
+    QByteArray mimeType = "application/octet-stream";
+    if (path.endsWith(QLatin1String(".css")))
+        mimeType = "text/css";
+    else if (path.endsWith(QLatin1String(".js")))
+        mimeType = "application/javascript";
+    else if (path.endsWith(QLatin1String(".png")))
+        mimeType = "image/png";
+    else if (path.endsWith(QLatin1String(".gif")))
+        mimeType = "image/gif";
+    else if (path.endsWith(QLatin1String(".jpg")) || path.endsWith(QLatin1String(".jpeg")))
+        mimeType = "image/jpeg";
+    else if (path.endsWith(QLatin1String(".svg")))
+        mimeType = "image/svg+xml";
+
+    auto* buffer = new QBuffer(data);
+    job->reply(mimeType, buffer);
+}
+
+/*!
+* Injects a unified CSS stylesheet into the provided HTML content to ensure consistent styling across all documentation pages.
+*/
+void QtHelpSchemeHandler::injectStylesheet(QByteArray& html) const
+{
+    // Unified CSS for consistent styling across all documentation,
+    // injected just before </head> to override backend-specific styles.
+    // We don't touch colors since it collides with syntax highlighting in code blocks,
+    // which is backend-specific and hard to unify.
+    QString applicationFont = QApplication::font().family();
+    applicationFont.replace(QLatin1Char('\\'), QLatin1String("\\\\"));
+    applicationFont.replace(QLatin1Char('"'), QLatin1String("\\\""));
+
+    const QString cantorStyle = QStringLiteral(
+        "<style id=\"cantor-unified-style\">\n"
+        "body {\n"
+        "    font-family: \"%1\", sans-serif;\n"
+        "    line-height: 1.35;\n"
+        "    margin: 1em;\n"
+        "    padding: 0;\n"
+        "}\n"
+        "p { margin: 0.5em 0; }\n"
+        "ul, ol { margin: 0.5em 0; padding-left: 1.5em; }\n"
+        "li { margin: 0.15em 0; }\n"
+        "a { text-decoration: none; }\n"
+        "a:hover { text-decoration: underline; }\n"
+        "pre, code {\n"
+        "    font-family: monospace;\n"
+        "    border-radius: 3px;\n"
+        "}\n"
+        "pre {\n"
+        "    padding: 1em;\n"
+        "    overflow-x: auto;\n"
+        "    border: 1px solid;\n"
+        "}\n"
+        "code { padding: 0.2em 0.4em; }\n"
+        "h1, h2, h3, h4 { margin: 1em 0 0.35em; }\n"
+        "h1 { border-bottom: 2px solid; padding-bottom: 0.3em; }\n"
+        "table { border-collapse: collapse; margin: 1em 0; }\n"
+        "th, td { border: 1px solid; padding: 0.5em; text-align: left; }\n"
+        "blockquote {\n"
+        "    border-left: 4px solid;\n"
+        "    margin: 1em 0;\n"
+        "    padding-left: 1em;\n"
+        "}\n"
+        "img { max-width: 100%; height: auto; }\n"
+        "</style>\n"
+    ).arg(applicationFont);
+    const QByteArray cantorStyleBytes = cantorStyle.toUtf8();
+
+    // Find </head> and inject before it
+    int headEnd = html.indexOf("</head>");
+    if (headEnd == -1)
+        headEnd = html.indexOf("</HEAD>");
+
+    if (headEnd != -1) {
+        html.insert(headEnd, cantorStyleBytes);
+        return;
+    }
+
+    // No </head> tag - inject after <body> opening tag
+    int bodyStart = html.indexOf("<body");
+    if (bodyStart == -1)
+        bodyStart = html.indexOf("<BODY");
+
+    if (bodyStart != -1) {
+        int bodyTagEnd = html.indexOf('>', bodyStart);
+        if (bodyTagEnd != -1) {
+            html.insert(bodyTagEnd + 1, cantorStyleBytes);
+            return;
+        }
+    }
+
+    // prepend to content
+    html.prepend(cantorStyleBytes);
 }

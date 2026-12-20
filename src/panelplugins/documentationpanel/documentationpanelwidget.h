@@ -1,20 +1,20 @@
 /*
     SPDX-License-Identifier: GPL-2.0-or-later
     SPDX-FileCopyrightText: 2020 Shubham <aryan100jangid@gmail.com>
-    SPDX-FileCopyrightText: 2020-2021 Alexander Semke <alexander.semke@web.de>
+    SPDX-FileCopyrightText: 2020-2026 Alexander Semke <alexander.semke@web.de>
 */
 
 #ifndef _DOCUMENTATIONPANELWIDGET_H
 #define _DOCUMENTATIONPANELWIDGET_H
 
 #include <QBuffer>
-#include <QHelpEngine>
 #include <QWebEngineUrlRequestJob>
 #include <QWebEngineUrlSchemeHandler>
 #include <QWidget>
 
 class QComboBox;
 class QHelpContentWidget;
+class QHelpEngine;
 class QHelpIndexWidget;
 class QLineEdit;
 class QStackedWidget;
@@ -84,19 +84,11 @@ class QtHelpSchemeHandler : public QWebEngineUrlSchemeHandler
     {
     }
 
-    virtual void requestStarted(QWebEngineUrlRequestJob* job) override
-    {
-        auto url = job->requestUrl();
-        auto data = new QByteArray;
-        *data = m_HelpEngine->fileData(url);
-        auto buffer = new QBuffer(data);
-        if (url.scheme() == QLatin1String("qthelp")) {
-            job->reply("text/html", buffer);
-        }
-    }
+    virtual void requestStarted(QWebEngineUrlRequestJob* job) override;
 
   private:
     QHelpEngine* m_HelpEngine;
+    void injectStylesheet(QByteArray& html) const;
 };
 
 #endif /* _DOCUMENTATIONPANELWIDGET_H */

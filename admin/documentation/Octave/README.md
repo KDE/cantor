@@ -1,2 +1,4 @@
-### Steps to extract the indices from `octave's official documentation` to add them to `qhp` under `keywords`
-Simply get the QtHelp files from the official Octave repository. Get the files from `octave-5.2.0/doc/interpreter/`. The files are having `.qch` and `.qhc` extension. You could also run the perl script named `mk-qthelp.pl` and pass in the arguments as `octave.html` and `help`. ie `mk-qthelp.pl octave.html help`. After running this script, the help files are generated.
+### Steps to get QtHelp files
+Octave project is providing QtHelp for Octave's manual. We just need to copy it and to upload to the store
+* take the qch and qhc from the local installation folder like /usr/share/octave/11.3.0/doc/
+* take screenshot from https://docs.octave.org/latest/ (or from https://docs.octave.org/v10.3.0/, etc. for older versions) and use it for the desciption of the uploaded file.
