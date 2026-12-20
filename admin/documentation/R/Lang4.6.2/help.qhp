@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QtHelpProject version="1.0">
+    <namespace>org.kde.R-lang.4.6.2</namespace>
+
+    <virtualFolder>doc</virtualFolder>
+
+    <customFilter name="R">
+        <filterAttribute>R</filterAttribute>
+        <filterAttribute>4.6.2</filterAttribute>
+    </customFilter>
+
+    <filterSection>
+        <toc>
+            <section title="The R Language Definition" ref="R-lang.html">
+                <section title="1 Introduction" ref="R-lang.html#Introduction"></section>
+                <section title="2 Objects" ref="R-lang.html#Objects">
+                    <section title="2.1 Basic types" ref="R-lang.html#Basic-types">
+                        <section title="2.1.1 Vectors" ref="R-lang.html#Vector-objects"></section>
+                        <section title="2.1.2 Lists" ref="R-lang.html#List-objects"></section>
+                        <section title="2.1.3 Language objects" ref="R-lang.html#Language-objects">
+                            <section title="2.1.3.1 Symbol objects" ref="R-lang.html#Symbol-objects"></section>
+                        </section>
+                        <section title="2.1.4 Expression objects" ref="R-lang.html#Expression-objects"></section>
+                        <section title="2.1.5 Function objects" ref="R-lang.html#Function-objects"></section>
+                        <section title="2.1.6 NULL" ref="R-lang.html#NULL-object"></section>
+                        <section title="2.1.7 Builtin objects and special forms" ref="R-lang.html#Builtin-objects-and-special-forms"></section>
+                        <section title="2.1.8 Promise objects" ref="R-lang.html#Promise-objects"></section>
+                        <section title="2.1.9 Dot-dot-dot" ref="R-lang.html#Dot_002ddot_002ddot"></section>
+                        <section title="2.1.10 Environments" ref="R-lang.html#Environment-objects"></section>
+                        <section title="2.1.11 Pairlist objects" ref="R-lang.html#Pairlist-objects"></section>
+                        <section title="2.1.12 The “Any” type" ref="R-lang.html#Any_002dtype"></section>
+                    </section>
+                    <section title="2.2 Attributes" ref="R-lang.html#Attributes">
+                        <section title="2.2.1 Names" ref="R-lang.html#Names"></section>
+                        <section title="2.2.2 Dimensions" ref="R-lang.html#Dimensions"></section>
+                        <section title="2.2.3 Dimnames" ref="R-lang.html#Dimnames"></section>
+                        <section title="2.2.4 Classes" ref="R-lang.html#Classes"></section>
+                        <section title="2.2.5 Time series attributes" ref="R-lang.html#Time-series-attributes"></section>
+                        <section title="2.2.6 Copying of attributes" ref="R-lang.html#Copying-of-attributes"></section>
+                    </section>
+                    <section title="2.3 Special compound objects" ref="R-lang.html#Special-compound-objects">
+                        <section title="2.3.1 Factors" ref="R-lang.html#Factors"></section>
+                        <section title="2.3.2 Data frame objects" ref="R-lang.html#Data-frame-objects"></section>
+                    </section>
+                </section>
+                <section title="3 Evaluation of expressions" ref="R-lang.html#Evaluation-of-expressions">
+                    <section title="3.1 Simple evaluation" ref="R-lang.html#Simple-evaluation">
+                        <section title="3.1.1 Constants" ref="R-lang.html#Constants"></section>
+                        <section title="3.1.2 Symbol lookup" ref="R-lang.html#Symbol-lookup"></section>
+                        <section title="3.1.3 Function calls" ref="R-lang.html#Function-calls"></section>
+                        <section title="3.1.4 Operators" ref="R-lang.html#Operators"></section>
+                    </section>
+                    <section title="3.2 Control structures" ref="R-lang.html#Control-structures">
+                        <section title="3.2.1 if" ref="R-lang.html#if"></section>
+                        <section title="3.2.2 Looping" ref="R-lang.html#Looping"></section>
+                        <section title="3.2.3 repeat" ref="R-lang.html#repeat"></section>
+                        <section title="3.2.4 while" ref="R-lang.html#while"></section>
+                        <section title="3.2.5 for" ref="R-lang.html#for"></section>
+                        <section title="3.2.6 switch" ref="R-lang.html#switch"></section>
+                    </section>
+                    <section title="3.3 Elementary arithmetic operations" ref="R-lang.html#Elementary-arithmetic-operations">
+                        <section title="3.3.1 Recycling rules" ref="R-lang.html#Recycling-rules"></section>
+                        <section title="3.3.2 Propagation of names" ref="R-lang.html#Propagation-of-names"></section>
+                        <section title="3.3.3 Dimensional attributes" ref="R-lang.html#Dimensional-attributes"></section>
+                        <section title="3.3.4 NA handling" ref="R-lang.html#NA-handling"></section>
+                    </section>
+                    <section title="3.4 Indexing" ref="R-lang.html#Indexing">
+                        <section title="3.4.1 Indexing by vectors" ref="R-lang.html#Indexing-by-vectors"></section>
+                        <section title="3.4.2 Indexing matrices and arrays" ref="R-lang.html#Indexing-matrices-and-arrays"></section>
+                        <section title="3.4.3 Indexing other structures" ref="R-lang.html#Indexing-other-structures"></section>
+                        <section title="3.4.4 Subset assignment" ref="R-lang.html#Subset-assignment"></section>
+                    </section>
+                    <section title="3.5 Scope of variables" ref="R-lang.html#Scope-of-variables">
+                        <section title="3.5.1 Global environment" ref="R-lang.html#Global-environment"></section>
+                        <section title="3.5.2 Lexical environment" ref="R-lang.html#Lexical-environment"></section>
+                        <section title="3.5.3 The call stack" ref="R-lang.html#Stacks"></section>
+                        <section title="3.5.4 Search path" ref="R-lang.html#Search-path"></section>
+                    </section>
+                </section>
+                <section title="4 Functions" ref="R-lang.html#Functions">
+                    <section title="4.1 Writing functions" ref="R-lang.html#Writing-functions">
+                        <section title="4.1.1 Syntax and examples" ref="R-lang.html#Syntax-and-examples"></section>
+                        <section title="4.1.2 Arguments" ref="R-lang.html#Arguments"></section>
+                    </section>
+                    <section title="4.2 Functions as objects" ref="R-lang.html#Functions-as-objects"></section>
+                    <section title="4.3 Evaluation" ref="R-lang.html#Evaluation">
+                        <section title="4.3.1 Evaluation environment" ref="R-lang.html#Evaluation-environment"></section>
+                        <section title="4.3.2 Argument matching" ref="R-lang.html#Argument-matching"></section>
+                        <section title="4.3.3 Argument evaluation" ref="R-lang.html#Argument-evaluation"></section>
+                        <section title="4.3.4 Scope" ref="R-lang.html#Scope"></section>
+                    </section>
+                </section>
+                <section title="5 Object-oriented programming" ref="R-lang.html#Object_002doriented-programming">
+                    <section title="5.1 Definition" ref="R-lang.html#Definition"></section>
+                    <section title="5.2 Inheritance" ref="R-lang.html#Inheritance"></section>
+                    <section title="5.3 Method dispatching" ref="R-lang.html#Method-dispatching"></section>
+                    <section title="5.4 UseMethod" ref="R-lang.html#UseMethod"></section>
+                    <section title="5.5 NextMethod" ref="R-lang.html#NextMethod"></section>
+                    <section title="5.6 Group methods" ref="R-lang.html#Group-methods"></section>
+                    <section title="5.7 Writing methods" ref="R-lang.html#Writing-methods"></section>
+                </section>
+                <section title="6 Computing on the language" ref="R-lang.html#Computing-on-the-language">
+                    <section title="6.1 Direct manipulation of language objects" ref="R-lang.html#Direct-manipulation-of-language-objects"></section>
+                    <section title="6.2 Substitutions" ref="R-lang.html#Substitutions"></section>
+                    <section title="6.3 More on evaluation" ref="R-lang.html#More-on-evaluation"></section>
+                    <section title="6.4 Evaluation of expression objects" ref="R-lang.html#Evaluation-of-expression-objects"></section>
+                    <section title="6.5 Manipulation of function calls" ref="R-lang.html#Manipulation-of-function-calls"></section>
+                    <section title="6.6 Manipulation of functions" ref="R-lang.html#Manipulation-of-functions"></section>
+                </section>
+                <section title="7 System and foreign language interfaces" ref="R-lang.html#System-and-foreign-language-interfaces">
+                    <section title="7.1 Operating system access" ref="R-lang.html#Operating-system-access"></section>
+                    <section title="7.2 Foreign language interfaces" ref="R-lang.html#Foreign-language-interfaces"></section>
+                    <section title="7.3 .Internal and .Primitive" ref="R-lang.html#g_t_002eInternal-and-_002ePrimitive"></section>
+                </section>
+                <section title="8 Exception handling" ref="R-lang.html#Exception-handling">
+                    <section title="8.1 stop" ref="R-lang.html#stop"></section>
+                    <section title="8.2 warning" ref="R-lang.html#warning"></section>
+                    <section title="8.3 on.exit" ref="R-lang.html#on_002eexit"></section>
+                    <section title="8.4 Error options" ref="R-lang.html#Error-options"></section>
+                </section>
+                <section title="9 Debugging" ref="R-lang.html#Debugging">
+                    <section title="9.1 browser" ref="R-lang.html#browser"></section>
+                    <section title="9.2 debug/undebug" ref="R-lang.html#debug_002fundebug"></section>
+                    <section title="9.3 trace/untrace" ref="R-lang.html#trace_002funtrace"></section>
+                    <section title="9.4 traceback" ref="R-lang.html#traceback"></section>
+                </section>
+                <section title="10 Parser" ref="R-lang.html#Parser">
+                    <section title="10.1 The parsing process" ref="R-lang.html#The-parsing-process">
+                        <section title="10.1.1 Modes of parsing" ref="R-lang.html#Modes-of-parsing"></section>
+                        <section title="10.1.2 Internal representation" ref="R-lang.html#Internal-representation"></section>
+                        <section title="10.1.3 Deparsing" ref="R-lang.html#Deparsing"></section>
+                    </section>
+                    <section title="10.2 Comments" ref="R-lang.html#Comments"></section>
+                    <section title="10.3 Tokens" ref="R-lang.html#Tokens">
+                        <section title="10.3.1 Constants" ref="R-lang.html#Literal-constants"></section>
+                        <section title="10.3.2 Identifiers" ref="R-lang.html#Identifiers"></section>
+                        <section title="10.3.3 Reserved words" ref="R-lang.html#Reserved-words"></section>
+                        <section title="10.3.4 Special operators" ref="R-lang.html#Special-operators"></section>
+                        <section title="10.3.5 Separators" ref="R-lang.html#Separators"></section>
+                        <section title="10.3.6 Operator tokens" ref="R-lang.html#Operator-tokens"></section>
+                        <section title="10.3.7 Grouping" ref="R-lang.html#Grouping"></section>
+                        <section title="10.3.8 Indexing tokens" ref="R-lang.html#Indexing-tokens"></section>
+                    </section>
+                    <section title="10.4 Expressions" ref="R-lang.html#Expressions">
+                        <section title="10.4.1 Function calls" ref="R-lang.html#Function-calls-_0028expressions_0029"></section>
+                        <section title="10.4.2 Infix and prefix operators" ref="R-lang.html#Infix-and-prefix-operators"></section>
+                        <section title="10.4.3 Index constructions" ref="R-lang.html#Index-constructions"></section>
+                        <section title="10.4.4 Compound expressions" ref="R-lang.html#Compound-expressions"></section>
+                        <section title="10.4.5 Flow control elements" ref="R-lang.html#Flow-control-elements"></section>
+                        <section title="10.4.6 Function definitions" ref="R-lang.html#Function-definitions"></section>
+                    </section>
+                    <section title="10.5 Directives" ref="R-lang.html#Directives"></section>
+                </section>
+                <section title="References" ref="R-lang.html#References"></section>
+                <section title="Function and variable index" ref="R-lang.html#Function-and-variable-index"></section>
+                <section title="Concept index" ref="R-lang.html#Concept-index"></section>
+            </section>
+        </toc>
+
+        <keywords>
+            <keyword name=".C" ref="R-lang.html#Foreign-language-interfaces"/>
+            <keyword name=".Call" ref="R-lang.html#Foreign-language-interfaces"/>
+            <keyword name=".External" ref="R-lang.html#Foreign-language-interfaces"/>
+            <keyword name=".Fortran" ref="R-lang.html#Foreign-language-interfaces"/>
+            <keyword name=".Internal" ref="R-lang.html#g_t_002eInternal-and-_002ePrimitive"/>
+            <keyword name=".Primitive" ref="R-lang.html#g_t_002eInternal-and-_002ePrimitive"/>
+            <keyword name="[" ref="R-lang.html#Indexing"/>
+            <keyword name="[" ref="R-lang.html#Index-constructions"/>
+            <keyword name="[[" ref="R-lang.html#Indexing"/>
+            <keyword name="[[" ref="R-lang.html#Index-constructions"/>
+            <keyword name="#" ref="R-lang.html#Comments"/>
+            <keyword name="$" ref="R-lang.html#Indexing"/>
+            <keyword name="$" ref="R-lang.html#Index-constructions"/>
+            <keyword name="as.call" ref="R-lang.html#Language-objects"/>
+            <keyword name="as.character" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="as.function" ref="R-lang.html#Function-objects"/>
+            <keyword name="as.list" ref="R-lang.html#Language-objects"/>
+            <keyword name="as.name" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="assign" ref="R-lang.html#Environment-objects"/>
+            <keyword name="assign" ref="R-lang.html#Identifiers"/>
+            <keyword name="attr" ref="R-lang.html#Attributes"/>
+            <keyword name="attr&lt;-" ref="R-lang.html#Attributes"/>
+            <keyword name="attributes" ref="R-lang.html#Attributes"/>
+            <keyword name="attributes&lt;-" ref="R-lang.html#Attributes"/>
+            <keyword name="baseenv" ref="R-lang.html#Environment-objects"/>
+            <keyword name="basename" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="body" ref="R-lang.html#Function-objects"/>
+            <keyword name="body" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="body&lt;-" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="break" ref="R-lang.html#Looping"/>
+            <keyword name="browser" ref="R-lang.html#browser"/>
+            <keyword name="debug" ref="R-lang.html#debug_002fundebug"/>
+            <keyword name="dirname" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="do.call" ref="R-lang.html#Manipulation-of-function-calls"/>
+            <keyword name="emptyenv" ref="R-lang.html#Environment-objects"/>
+            <keyword name="environment" ref="R-lang.html#Function-objects"/>
+            <keyword name="environment" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="environment&lt;-" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="eval" ref="R-lang.html#More-on-evaluation"/>
+            <keyword name="file.access" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.append" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.choose" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.copy" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.create" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.exists" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.info" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.path" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.remove" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.rename" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="file.show" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="for" ref="R-lang.html#for"/>
+            <keyword name="formals" ref="R-lang.html#Function-objects"/>
+            <keyword name="formals" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="formals&lt;-" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="get" ref="R-lang.html#Environment-objects"/>
+            <keyword name="get" ref="R-lang.html#Identifiers"/>
+            <keyword name="get0" ref="R-lang.html#Environment-objects"/>
+            <keyword name="is.na" ref="R-lang.html#NA-handling"/>
+            <keyword name="is.nan" ref="R-lang.html#NA-handling"/>
+            <keyword name="match.arg" ref="R-lang.html#Argument-matching"/>
+            <keyword name="match.call" ref="R-lang.html#Argument-matching"/>
+            <keyword name="match.call" ref="R-lang.html#Manipulation-of-function-calls"/>
+            <keyword name="match.fun" ref="R-lang.html#Argument-matching"/>
+            <keyword name="missing" ref="R-lang.html#NA-handling"/>
+            <keyword name="mode" ref="R-lang.html#Objects"/>
+            <keyword name="NA" ref="R-lang.html#NA-handling"/>
+            <keyword name="NA" ref="R-lang.html#Indexing-by-vectors"/>
+            <keyword name="names" ref="R-lang.html#Names"/>
+            <keyword name="names&lt;-" ref="R-lang.html#Names"/>
+            <keyword name="NaN" ref="R-lang.html#NA-handling"/>
+            <keyword name="new.env" ref="R-lang.html#Environment-objects"/>
+            <keyword name="next" ref="R-lang.html#Looping"/>
+            <keyword name="NextMethod" ref="R-lang.html#NextMethod"/>
+            <keyword name="NULL" ref="R-lang.html#NULL-object"/>
+            <keyword name="on.exit" ref="R-lang.html#on_002eexit"/>
+            <keyword name="pairlist" ref="R-lang.html#Pairlist-objects"/>
+            <keyword name="path.expand" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="proc.time" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="quote" ref="R-lang.html#Language-objects"/>
+            <keyword name="repeat" ref="R-lang.html#repeat"/>
+            <keyword name="stop" ref="R-lang.html#stop"/>
+            <keyword name="storage.mode" ref="R-lang.html#Objects"/>
+            <keyword name="substitute" ref="R-lang.html#Substitutions"/>
+            <keyword name="switch" ref="R-lang.html#switch"/>
+            <keyword name="Sys.getenv" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="Sys.getlocale" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="Sys.localeconv" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="Sys.putenv" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="Sys.putlocale" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="Sys.time" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="Sys.timezone" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="system" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="system.time" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="trace" ref="R-lang.html#trace_002funtrace"/>
+            <keyword name="traceback" ref="R-lang.html#traceback"/>
+            <keyword name="typeof" ref="R-lang.html#Objects"/>
+            <keyword name="undebug" ref="R-lang.html#debug_002fundebug"/>
+            <keyword name="unlink" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="untrace" ref="R-lang.html#trace_002funtrace"/>
+            <keyword name="UseMethod" ref="R-lang.html#UseMethod"/>
+            <keyword name="warning" ref="R-lang.html#warning"/>
+            <keyword name="warnings" ref="R-lang.html#warning"/>
+            <keyword name="while" ref="R-lang.html#while"/>
+            <keyword name=".Internal" ref="R-lang.html#Builtin-objects-and-special-forms"/>
+            <keyword name=".Primitive" ref="R-lang.html#Builtin-objects-and-special-forms"/>
+            <keyword name="#line" ref="R-lang.html#Directives"/>
+            <keyword name="argument" ref="R-lang.html#Function-objects"/>
+            <keyword name="argument" ref="R-lang.html#Syntax-and-examples"/>
+            <keyword name="argument, default values" ref="R-lang.html#Arguments"/>
+            <keyword name="assignment" ref="R-lang.html#Function-objects"/>
+            <keyword name="assignment" ref="R-lang.html#Function-calls"/>
+            <keyword name="assignment" ref="R-lang.html#Operators"/>
+            <keyword name="assignment" ref="R-lang.html#Subset-assignment"/>
+            <keyword name="assignment" ref="R-lang.html#Global-environment"/>
+            <keyword name="assignment" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="assignment" ref="R-lang.html#Scope"/>
+            <keyword name="assignment" ref="R-lang.html#UseMethod"/>
+            <keyword name="assignment" ref="R-lang.html#UseMethod"/>
+            <keyword name="assignment" ref="R-lang.html#More-on-evaluation"/>
+            <keyword name="assignment" ref="R-lang.html#Manipulation-of-function-calls"/>
+            <keyword name="assignment" ref="R-lang.html#Infix-and-prefix-operators"/>
+            <keyword name="assignment" ref="R-lang.html#Infix-and-prefix-operators"/>
+            <keyword name="atomic" ref="R-lang.html#Vector-objects"/>
+            <keyword name="attributes" ref="R-lang.html#Attributes"/>
+            <keyword name="binding" ref="R-lang.html#Scope"/>
+            <keyword name="binding" ref="R-lang.html#Scope"/>
+            <keyword name="call" ref="R-lang.html#Language-objects"/>
+            <keyword name="call stack" ref="R-lang.html#Stacks"/>
+            <keyword name="coercion" ref="R-lang.html#Objects"/>
+            <keyword name="coercion" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="coercion" ref="R-lang.html#Any_002dtype"/>
+            <keyword name="coercion" ref="R-lang.html#Classes"/>
+            <keyword name="coercion" ref="R-lang.html#NA-handling"/>
+            <keyword name="comments" ref="R-lang.html#Comments"/>
+            <keyword name="complex assignment" ref="R-lang.html#Subset-assignment"/>
+            <keyword name="environment" ref="R-lang.html#Function-objects"/>
+            <keyword name="environment" ref="R-lang.html#Function-objects"/>
+            <keyword name="environment" ref="R-lang.html#Promise-objects"/>
+            <keyword name="environment" ref="R-lang.html#Environment-objects"/>
+            <keyword name="environment" ref="R-lang.html#Control-structures"/>
+            <keyword name="environment" ref="R-lang.html#Global-environment"/>
+            <keyword name="environment" ref="R-lang.html#Lexical-environment"/>
+            <keyword name="environment" ref="R-lang.html#Stacks"/>
+            <keyword name="environment" ref="R-lang.html#Search-path"/>
+            <keyword name="environment" ref="R-lang.html#Evaluation-environment"/>
+            <keyword name="environment" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="environment" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="environment" ref="R-lang.html#Scope"/>
+            <keyword name="environment" ref="R-lang.html#UseMethod"/>
+            <keyword name="environment" ref="R-lang.html#UseMethod"/>
+            <keyword name="environment" ref="R-lang.html#More-on-evaluation"/>
+            <keyword name="environment" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="environment" ref="R-lang.html#Operating-system-access"/>
+            <keyword name="environment" ref="R-lang.html#Debugging"/>
+            <keyword name="environment" ref="R-lang.html#Debugging"/>
+            <keyword name="environment, evaluation" ref="R-lang.html#Lexical-environment"/>
+            <keyword name="environment, evaluation" ref="R-lang.html#Lexical-environment"/>
+            <keyword name="environment, evaluation" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="evaluation" ref="R-lang.html#Stacks"/>
+            <keyword name="evaluation" ref="R-lang.html#Evaluation-environment"/>
+            <keyword name="evaluation" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="evaluation" ref="R-lang.html#Scope"/>
+            <keyword name="evaluation" ref="R-lang.html#Inheritance"/>
+            <keyword name="evaluation" ref="R-lang.html#UseMethod"/>
+            <keyword name="evaluation" ref="R-lang.html#More-on-evaluation"/>
+            <keyword name="evaluation" ref="R-lang.html#Manipulation-of-function-calls"/>
+            <keyword name="evaluation, argument" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="evaluation, expression" ref="R-lang.html#Expression-objects"/>
+            <keyword name="evaluation, expression" ref="R-lang.html#Promise-objects"/>
+            <keyword name="evaluation, expression" ref="R-lang.html#Arguments"/>
+            <keyword name="evaluation, lazy" ref="R-lang.html#Objects"/>
+            <keyword name="evaluation, lazy" ref="R-lang.html#Substitutions"/>
+            <keyword name="evaluation, lazy" ref="R-lang.html#Substitutions"/>
+            <keyword name="evaluation, statement" ref="R-lang.html#Control-structures"/>
+            <keyword name="evaluation, symbol" ref="R-lang.html#Attributes"/>
+            <keyword name="evaluation, symbol" ref="R-lang.html#Symbol-lookup"/>
+            <keyword name="evaluation, symbol" ref="R-lang.html#Scope"/>
+            <keyword name="expression" ref="R-lang.html#Introduction"/>
+            <keyword name="expression" ref="R-lang.html#Language-objects"/>
+            <keyword name="expression" ref="R-lang.html#Separators"/>
+            <keyword name="expression object" ref="R-lang.html#Expression-objects"/>
+            <keyword name="expression object" ref="R-lang.html#Expression-objects"/>
+            <keyword name="frame" ref="R-lang.html#Lexical-environment"/>
+            <keyword name="function" ref="R-lang.html#Function-objects"/>
+            <keyword name="function" ref="R-lang.html#Function-objects"/>
+            <keyword name="function" ref="R-lang.html#Function-objects"/>
+            <keyword name="function" ref="R-lang.html#Builtin-objects-and-special-forms"/>
+            <keyword name="function" ref="R-lang.html#Builtin-objects-and-special-forms"/>
+            <keyword name="function" ref="R-lang.html#Promise-objects"/>
+            <keyword name="function" ref="R-lang.html#Dot_002ddot_002ddot"/>
+            <keyword name="function" ref="R-lang.html#Function-calls"/>
+            <keyword name="function" ref="R-lang.html#Lexical-environment"/>
+            <keyword name="function" ref="R-lang.html#Lexical-environment"/>
+            <keyword name="function" ref="R-lang.html#Stacks"/>
+            <keyword name="function" ref="R-lang.html#Writing-functions"/>
+            <keyword name="function" ref="R-lang.html#Syntax-and-examples"/>
+            <keyword name="function" ref="R-lang.html#Syntax-and-examples"/>
+            <keyword name="function" ref="R-lang.html#Arguments"/>
+            <keyword name="function" ref="R-lang.html#Evaluation-environment"/>
+            <keyword name="function" ref="R-lang.html#Argument-matching"/>
+            <keyword name="function" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="function" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="function" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="function" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="function" ref="R-lang.html#Scope"/>
+            <keyword name="function" ref="R-lang.html#Scope"/>
+            <keyword name="function" ref="R-lang.html#Object_002doriented-programming"/>
+            <keyword name="function" ref="R-lang.html#Definition"/>
+            <keyword name="function" ref="R-lang.html#Manipulation-of-function-calls"/>
+            <keyword name="function" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="function" ref="R-lang.html#Manipulation-of-functions"/>
+            <keyword name="function" ref="R-lang.html#Internal-representation"/>
+            <keyword name="function" ref="R-lang.html#Function-calls-_0028expressions_0029"/>
+            <keyword name="function" ref="R-lang.html#Function-definitions"/>
+            <keyword name="function argument" ref="R-lang.html#Promise-objects"/>
+            <keyword name="function argument" ref="R-lang.html#Dot_002ddot_002ddot"/>
+            <keyword name="function arguments" ref="R-lang.html#Function-calls"/>
+            <keyword name="function invocation" ref="R-lang.html#Function-calls"/>
+            <keyword name="function, accessor" ref="R-lang.html#Attributes"/>
+            <keyword name="function, anonymous" ref="R-lang.html#Syntax-and-examples"/>
+            <keyword name="function, assignment" ref="R-lang.html#Function-calls"/>
+            <keyword name="function, generic" ref="R-lang.html#Object_002doriented-programming"/>
+            <keyword name="function, generic" ref="R-lang.html#Definition"/>
+            <keyword name="function, generic" ref="R-lang.html#Definition"/>
+            <keyword name="function, generic" ref="R-lang.html#Definition"/>
+            <keyword name="function, generic" ref="R-lang.html#Inheritance"/>
+            <keyword name="function, generic" ref="R-lang.html#Method-dispatching"/>
+            <keyword name="function, generic" ref="R-lang.html#Writing-methods"/>
+            <keyword name="function, generic" ref="R-lang.html#Writing-methods"/>
+            <keyword name="function, internal" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="function, internal" ref="R-lang.html#Group-methods"/>
+            <keyword name="function, modeling" ref="R-lang.html#Factors"/>
+            <keyword name="identifier" ref="R-lang.html#Identifiers"/>
+            <keyword name="index" ref="R-lang.html#Vector-objects"/>
+            <keyword name="index" ref="R-lang.html#List-objects"/>
+            <keyword name="index" ref="R-lang.html#Indexing"/>
+            <keyword name="index" ref="R-lang.html#Indexing-by-vectors"/>
+            <keyword name="index" ref="R-lang.html#Indexing-matrices-and-arrays"/>
+            <keyword name="index" ref="R-lang.html#Indexing-matrices-and-arrays"/>
+            <keyword name="mode" ref="R-lang.html#Objects"/>
+            <keyword name="mode" ref="R-lang.html#Vector-objects"/>
+            <keyword name="mode" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="modeling function" ref="R-lang.html#Factors"/>
+            <keyword name="name" ref="R-lang.html#Language-objects"/>
+            <keyword name="name" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="name" ref="R-lang.html#Symbol-lookup"/>
+            <keyword name="name" ref="R-lang.html#Propagation-of-names"/>
+            <keyword name="name" ref="R-lang.html#Scope-of-variables"/>
+            <keyword name="name" ref="R-lang.html#Arguments"/>
+            <keyword name="name" ref="R-lang.html#Argument-matching"/>
+            <keyword name="name" ref="R-lang.html#Argument-evaluation"/>
+            <keyword name="name" ref="R-lang.html#Method-dispatching"/>
+            <keyword name="name" ref="R-lang.html#NextMethod"/>
+            <keyword name="name" ref="R-lang.html#Direct-manipulation-of-language-objects"/>
+            <keyword name="name" ref="R-lang.html#Debugging"/>
+            <keyword name="namespace" ref="R-lang.html#Search-path"/>
+            <keyword name="object" ref="R-lang.html#Objects"/>
+            <keyword name="object" ref="R-lang.html#Objects"/>
+            <keyword name="object" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="object" ref="R-lang.html#Attributes"/>
+            <keyword name="object" ref="R-lang.html#Method-dispatching"/>
+            <keyword name="object-oriented" ref="R-lang.html#Object_002doriented-programming"/>
+            <keyword name="object-oriented" ref="R-lang.html#Definition"/>
+            <keyword name="pairlist" ref="R-lang.html#Pairlist-objects"/>
+            <keyword name="parsing" ref="R-lang.html#Language-objects"/>
+            <keyword name="parsing" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="parsing" ref="R-lang.html#Evaluation-of-expressions"/>
+            <keyword name="parsing" ref="R-lang.html#Computing-on-the-language"/>
+            <keyword name="parsing" ref="R-lang.html#Direct-manipulation-of-language-objects"/>
+            <keyword name="parsing" ref="R-lang.html#Substitutions"/>
+            <keyword name="parsing" ref="R-lang.html#Parser"/>
+            <keyword name="parsing" ref="R-lang.html#Internal-representation"/>
+            <keyword name="partial matching" ref="R-lang.html#Indexing-by-vectors"/>
+            <keyword name="promise" ref="R-lang.html#Promise-objects"/>
+            <keyword name="scope" ref="R-lang.html#Scope-of-variables"/>
+            <keyword name="scope" ref="R-lang.html#Stacks"/>
+            <keyword name="scope" ref="R-lang.html#Scope"/>
+            <keyword name="scope" ref="R-lang.html#Scope"/>
+            <keyword name="scope" ref="R-lang.html#Scope"/>
+            <keyword name="scope" ref="R-lang.html#More-on-evaluation"/>
+            <keyword name="search path" ref="R-lang.html#Search-path"/>
+            <keyword name="statement" ref="R-lang.html#Language-objects"/>
+            <keyword name="symbol" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="symbol" ref="R-lang.html#Symbol-objects"/>
+            <keyword name="symbol" ref="R-lang.html#Symbol-lookup"/>
+            <keyword name="symbol" ref="R-lang.html#Scope"/>
+            <keyword name="symbol" ref="R-lang.html#Substitutions"/>
+            <keyword name="symbol" ref="R-lang.html#Manipulation-of-function-calls"/>
+            <keyword name="token" ref="R-lang.html#Expression-objects"/>
+            <keyword name="type" ref="R-lang.html#Objects"/>
+            <keyword name="type" ref="R-lang.html#Objects"/>
+            <keyword name="type" ref="R-lang.html#Basic-types"/>
+            <keyword name="type" ref="R-lang.html#Vector-objects"/>
+            <keyword name="type" ref="R-lang.html#Names"/>
+            <keyword name="type" ref="R-lang.html#NA-handling"/>
+            <keyword name="value" ref="R-lang.html#Symbol-lookup"/>
+            <keyword name="variable" ref="R-lang.html#Objects"/>
+            <keyword name="vector" ref="R-lang.html#Vector-objects"/>
+            <keyword name="vector" ref="R-lang.html#Dimensions"/>
+            <keyword name="vector" ref="R-lang.html#Operators"/>
+        </keywords>
+
+        <files>
+            <file>*.html</file>
+        </files>
+    </filterSection>
+</QtHelpProject>
