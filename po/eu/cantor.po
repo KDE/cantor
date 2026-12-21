@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:54+0000\n"
+"POT-Creation-Date: 2026-12-21 00:56+0000\n"
 "PO-Revision-Date: 2026-02-28 21:21+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -3383,7 +3383,7 @@ msgstr "..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: extendedsearchbar.ui:47
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:154
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:153
 #, kde-format
 msgid "Find:"
 msgstr "Aurkitu:"
@@ -3975,71 +3975,71 @@ msgstr "\"%1\" irudia irakurtzea huts egin du. Errorea \"%2\""
 msgid "--- Page Break ---"
 msgstr "--- Orri-jauzia ---"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:51
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:50
 #, kde-format
 msgctxt "@button go to contents page"
 msgid "Go to the contents"
 msgstr "Joan edukira"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:58
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:57
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search through keywords..."
 msgstr "Gako-hitzen artean bilatu..."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:69
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:68
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Find in text of current documentation page"
 msgstr "Uneko dokumentazio orriko testuan aurkitu"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:75
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:74
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset zoom level to 100%"
 msgstr "Zoom-maila % 100ean berrezarri"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:127
 #, kde-format
 msgid "No documentation available for this backend."
 msgstr ""
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:134
 #, fuzzy, kde-format
 #| msgid "Documentation"
 msgid "Configure Documentation..."
 msgstr "Dokumentazioa"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:150
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close"
 msgstr "Itxi"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:161
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:160
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to next match"
 msgstr "Jauzi hurrengo bat etortzera"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:165
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to previous match"
 msgstr "Jauzi aurreko bat etortzera"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:169
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:168
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "Maius./minus. bereizita bat etortzea"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:472
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "Fitxategia ondo zama-jaitsi da Zama-jaitsieratan."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:472
 #, kde-format
 msgid "Download Successful"
 msgstr "Zama-jaitsiera arrakastatsua"

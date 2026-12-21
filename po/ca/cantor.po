@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:54+0000\n"
+"POT-Creation-Date: 2026-12-21 00:56+0000\n"
 "PO-Revision-Date: 2026-12-17 23:29+0100\n"
 "Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -3428,7 +3428,7 @@ msgstr "..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: extendedsearchbar.ui:47
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:154
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:153
 #, kde-format
 msgid "Find:"
 msgstr "Cerca:"
@@ -4013,70 +4013,70 @@ msgstr "Ha fallat en llegir la imatge «%1». Error «%2»"
 msgid "--- Page Break ---"
 msgstr "--- Salt de pàgina ---"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:51
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:50
 #, kde-format
 msgctxt "@button go to contents page"
 msgid "Go to the contents"
 msgstr "Ves al contingut"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:58
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:57
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search through keywords..."
 msgstr "Cerca mitjançant les paraules clau..."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:69
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:68
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Find in text of current documentation page"
 msgstr "Cerca al text de la pàgina de documentació actual"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:75
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:74
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset zoom level to 100%"
 msgstr "Restableix el nivell de zoom al 100%"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:128
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:127
 #, kde-format
 msgid "No documentation available for this backend."
 msgstr "No hi ha documentació disponible per a aquest dorsal."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:135
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:134
 #, kde-format
 msgid "Configure Documentation..."
 msgstr "Configura la documentació..."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:151
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:150
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close"
 msgstr "Tanca"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:161
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:160
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to next match"
 msgstr "Salta a la coincidència següent"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:165
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to previous match"
 msgstr "Salta a la coincidència anterior"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:169
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:168
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Match case sensitively"
 msgstr "Coincidència distingint majúscules i minúscules"
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:472
 #, kde-format
 msgid "The file has been downloaded successfully at Downloads."
 msgstr "El fitxer s'ha baixat correctament a Baixades."
 
-#: panelplugins/documentationpanel/documentationpanelwidget.cpp:474
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:472
 #, kde-format
 msgid "Download Successful"
 msgstr "La baixada s'ha fet correctament"
