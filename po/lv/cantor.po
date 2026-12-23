@@ -5,13 +5,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2010, 2011, 2012.
 # Maris Nartiss <maris.kde@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 00:56+0000\n"
-"PO-Revision-Date: 2026-11-22 12:39+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -165,13 +166,13 @@ msgstr "Integrēt"
 #: assistants/integrate/integratedlg.ui:49
 #, kde-format
 msgid "Lower limit:"
-msgstr "Apakšējais limits:"
+msgstr "Apakšējā robeža:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: assistants/integrate/integratedlg.ui:63
 #, kde-format
 msgid "Upper limit:"
-msgstr "Augšējais limits:"
+msgstr "Augšējā robeža:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, isDefinite)
 #: assistants/integrate/integratedlg.ui:77
@@ -335,7 +336,7 @@ msgstr ""
 #: backendchooser.ui:37
 #, kde-format
 msgid "Make this the default backend"
-msgstr "Padarīt šo par noklusēto aizmugursistēmu"
+msgstr "Padarīt šo par noklusējuma aizmugursistēmu"
 
 #: backends/julia/juliabackend.cpp:55
 #, kde-format
@@ -435,7 +436,7 @@ msgstr "„Plot-Assistant“ grafiskā pakotne"
 #: backends/julia/juliaextensions.cpp:239
 #, kde-format
 msgid "# Sorry, but Gadfly don't support 3d plots"
-msgstr "# Diemžēl „Gradfly“ neatbalsta 3D grafikus"
+msgstr "# Diemžēl „Gadfly“ neatbalsta 3D grafikus"
 
 #: backends/julia/juliaextensions.cpp:256
 #, kde-format
@@ -494,10 +495,12 @@ msgid ""
 "perform it in Julia REPL that is able to show the current progress of the "
 "package installation."
 msgstr ""
-"Šobrīd, strādājot ar „Julia“ ir pieejams tikai GR (https://gr-framework."
-"org/) vizualizācijas programmu satvars. Ja vēl nav izdarīts, tad vispirms ir "
-"jāinstalē šī pakotne. To varat izdarīt, „Cantor“ programmas „Julia REPL“ "
-"komandrindā palaižot „Pkg.install(\"GR\")“ komandu"
+"Šobrīd „Julia“ atbalsta tikai GR (https://gr-framework.org/) — "
+"vizualizācijas programmu ietvaru. Ja tas vēl nav izdarīts, vispirms "
+"instalējiet šo pakotni. Lai to izdarītu, palaidiet Pkg.install(\"GR\") "
+"programmā „Cantor“ vai „Julia REPL“. Ņemiet vērā, ka šī darbība var aizņemt "
+"laiku, un labāk to veikt „Julia REPL“, kas spēj parādīt pakotnes "
+"instalēšanas gaitu."
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabGeneral)
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
@@ -508,7 +511,7 @@ msgstr ""
 #: backends/scilab/settings.ui:21 cantor.cpp:825
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_inlinePlotFormat)
 #: backends/julia/settings.ui:28 backends/maxima/settings.ui:187
@@ -575,8 +578,8 @@ msgid ""
 "Monitor the creation and destruction of variables and show the existing "
 "variables in the variable panel."
 msgstr ""
-"Pārrauga mainīgo izveidi un noņemšanu, ka arī mainīgo panelī rāda pastāvošās "
-"vērtības."
+"Pārrauga mainīgo izveidi un iznīcināšanu un mainīgo panelī rāda esošos "
+"mainīgos."
 
 #. i18n: ectx: property (text), widget (QLabel, lPlotIntegration)
 #: backends/julia/settings.ui:73 backends/maxima/settings.ui:234
@@ -735,8 +738,9 @@ msgid ""
 "This autorun commands, which will run on start new worksheet. They can be "
 "useful for loading needed modules, changing environment, etc."
 msgstr ""
-"Šīs automātiskās palaišanas komandas, ko palaist, atverot jaunu darblapu. "
-"Tās var noderēt, lai ielādētu nepieciešamos moduļus, mainītu vidi u.tml."
+"Automātiskās palaišanas komandas, kas tiks palaistas, atverot jaunu "
+"darblapu. Tās var noderēt, lai ielādētu nepieciešamos moduļus, mainītu vidi "
+"u. tml."
 
 #: backends/lua/luabackend.cpp:54
 #, kde-format
@@ -821,41 +825,41 @@ msgid ""
 "i> returns <i>done</i> unless no examples are found or there is no argument, "
 "in which case <i>example</i> returns the list of all recognized topics."
 msgstr ""
-"<html><head>Cantor</head><body><h1>„Maxima“ palīdzības sistēma</"
-"h1><h2><i>apropos</i> funkcija</h2>Meklē „Maxima“ nosaukumus, kuros jebkurā "
-"vietā parādās meklētais vārds — <i>vārdam</i> jābūt rakstzīmju virknei vai "
-"simbolam. Līdz ar to <i>apropos(exp)</i> atgriež sarakstu ar visiem karogiem "
-"un funkcijām, kuru nosaukumi satur „exp“, piemēram <i>expand</i>, <i>exp</"
-"i>, un <i>exponentialize</i>. Tas ļauj jums iegaumēt tikai daļu no „Maxima“ "
-"komandas vai vērtības un izmantot „apropos()“ komandu, lai atrastu pilno "
-"nosaukumu. Līdzīgi varat rakstīt <i>apropos(tr_)</i>, lai atrastu sarakstu "
-"ar daudzajiem slēdžiem saistībā ar tulkotāju, kas parasti sākas ar <i>tr_</"
-"i>.<br><br><i>apropos(\"\")</i> atgriež sarakstu ar visiem „Maxima“ "
+"<h1>„Maxima“ palīdzības sistēma</h1><h2><i>apropos</i> funkcija</h2>Meklē "
+"„Maxima“ nosaukumus, kuros jebkurā vietā parādās meklētais vārds — "
+"<i>vārdam</i> jābūt rakstzīmju virknei vai simbolam. Līdz ar to "
+"<i>apropos(exp)</i> atgriež sarakstu ar visiem karogiem un funkcijām, kuru "
+"nosaukumi satur „exp“, piemēram <i>expand</i>, <i>exp</i>, un "
+"<i>exponentialize</i>. Tas ļauj jums iegaumēt tikai daļu no „Maxima“ "
+"komandas vai mainīgā nosaukuma un izmantot „apropos()“ komandu, lai atrastu "
+"pilno nosaukumu. Līdzīgi varat rakstīt <i>apropos(tr_)</i>, lai atrastu "
+"sarakstu ar daudzajiem slēdžiem saistībā ar tulkotāju, kas parasti sākas ar "
+"<i>tr_</i>.<br><br><i>apropos(\"\")</i> atgriež sarakstu ar visiem „Maxima“ "
 "nosaukumiem.<br><br><i>apropos</i> atgriež tukšu sarakstu [], ja nav atrasts "
 "neviens nosaukums.<br><br><h2><i>describe</i> funkcija</"
 "h2><i>describe(teksts)</i> ir vienāds ar „describe(teksts, exact)“."
 "<br><br><i>describe(teksts, exact)</i> atrod vienumu ar vienādu nosaukumu ar "
-"testa virkni (bez reģistrjutības), ja tāds ir.<br><br><i>describe(teksts, "
+"teksta virkni (bez reģistrjutības), ja tāds ir.<br><br><i>describe(teksts, "
 "inexact)</i> atrod visus dokumentētos vienumus, kas nosaukumos satur "
-"meklējamo tekstu. Ja pastāv vairāk par vienu šādu vienumu „Maxima“, "
-"lietotājam lūdz atlasīt parādāmo vienumu vai vienumus.<br><br><i> foo</i> "
-"(ar atstarpi starp <i>?</i> un <i>foo</i>) ir vienāds ar <i>describe(\"foo"
-"\", exact)</i>, bet <i>?? foo</i> ir vienāds ar <i>describe(\"foo\", "
-"inexact)</i>.<br><br><i>describe(, inexact)</i> sniedz visu tēmu sarakstu, "
-"kas ir dokumentētas tiešsaistes rokasgrāmatā.<br><br><i>describe</i> nosauc "
-"tā parametrus. <i>describe</i> atgriež <i>true</i> ('patiess'), ja "
-"dokumentācija ir atrasta, pretējā gadījumā atgriež <i>false</i> "
-"('nepatiess').<br><h2><i>example</i> funkcija</h2><i>example(tēma)</i> "
-"parāda <i>tēmas</i> jeb simbola vai teksta virknes piemērus. Lai iegūtu "
-"piemērus operācijām <i>if</i>, <i>do</i>, vai <i>lambda</i>, parametram ir "
-"jābūt tekstam, piemēram, <i>example(\"do\")</i>. <i>example</i> nav "
-"reģistrjutīgs. Lielākā daļa tēmu ir funkciju nosaukumi.<br><br><i>example()</"
-"i> atgriež sarakstu ar visām atpazīstamajām tēmām.<br><br>Datnes, kas satur "
-"piemērus, nosaukums ir dots ar globālās opcijas vērtību <i>manual_demo</i>, "
-"kam noklusējums ir <i>\"manual.demo\"</i>.<br><br><i>example</i> nosauc tā "
-"parametrus. <i>example</i> atgriež <i>done</i>, izņemot, ja nav atrasti "
-"piemēri. Ja nav norādīts parametrs <i>example</i> atgriež sarakstu ar visām "
-"atpazīstamajām tēmām.</body>"
+"meklējamo tekstu. Ja pastāv vairāk par vienu šādu vienumu, „Maxima“ lūdz "
+"lietotājam atlasīt parādāmo vienumu vai vienumus.<br><br><i>? foo</i> (ar "
+"atstarpi starp <i>?</i> un <i>foo</i>) ir vienāds ar <i>describe(\"foo\", "
+"exact)</i>, bet <i>?? foo</i> ir vienāds ar <i>describe(\"foo\", inexact)</"
+"i>.<br><br><i>describe(, inexact)</i> sniedz visu tēmu sarakstu, kas ir "
+"dokumentētas tiešsaistes rokasgrāmatā.<br><br><i>describe</i> nenovērtē savu "
+"argumentu. <i>describe</i> atgriež <i>true</i> ('patiess'), ja dokumentācija "
+"ir atrasta, pretējā gadījumā atgriež <i>false</i> ('nepatiess')."
+"<br><h2><i>example</i> funkcija</h2><i>example(tēma)</i> parāda <i>tēmas</i> "
+"jeb simbola vai teksta virknes piemērus. Lai iegūtu piemērus operācijām "
+"<i>if</i>, <i>do</i>, vai <i>lambda</i>, parametram ir jābūt tekstam, "
+"piemēram, <i>example(\"do\")</i>. <i>example</i> nav reģistrjutīgs. Lielākā "
+"daļa tēmu ir funkciju nosaukumi.<br><br><i>example()</i> atgriež sarakstu ar "
+"visām atpazīstamajām tēmām.<br><br>Datnes, kas satur piemērus, nosaukums ir "
+"dots ar globālās opcijas vērtību <i>manual_demo</i>, kam noklusējums ir <i>"
+"\"manual.demo\"</i>.<br><br><i>example</i> nenovērtē savu argumentu. "
+"<i>example</i> atgriež <i>done</i>, izņemot, ja nav atrasti piemēri. Ja nav "
+"norādīts parametrs <i>example</i> atgriež sarakstu ar visām atpazīstamajām "
+"tēmām."
 
 #: backends/maxima/maximabackend.cpp:111
 #, kde-format
@@ -926,7 +930,7 @@ msgid ""
 "Maxima didn't respond with the proper prompt, please check Maxima "
 "installation."
 msgstr ""
-"„Maxima“ neatbildēja ar atbilstoši uzvedni. Pārbaudiet „Maxima“ instalāciju."
+"„Maxima“ neatbildēja ar atbilstošu uzvedni. Pārbaudiet „Maxima“ instalāciju."
 
 #: backends/maxima/maximasession.cpp:241
 #, kde-format
@@ -936,14 +940,14 @@ msgstr "Neizdevās palaist „Maxima“"
 #: backends/maxima/maximasession.cpp:308
 #, kde-format
 msgid "Maxima crashed. restarting..."
-msgstr "Maxima avarēja. Pārstartē..."
+msgstr "„Maxima“ avarēja. Pārstartē…"
 
 #: backends/maxima/maximasession.cpp:322
 #, kde-format
 msgid "Maxima crashed twice within a short time. Stopping to try starting"
 msgstr ""
-"„Maxima“ īsā laika periodā divreiz avarēja. Sistēmai pārtrauks mēģinājumus "
-"to palaist"
+"„Maxima“ īsā laika periodā divreiz avarēja. Mēģinājumi to palaist tiek "
+"pārtraukti"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, label_19)
@@ -1010,14 +1014,14 @@ msgid ""
 "packages to scientific programming."
 msgstr ""
 "<b>Python</b> ir ārkārtīgi jaudīga dinamiska programmēšanas valoda, ko "
-"izmanto daudzās jomās. Pastā daudzas zinātniskās programmēšanas „Python“ "
+"izmanto daudzās jomās. Pastāv vairākas zinātniskās programmēšanas „Python“ "
 "pakotnes."
 
 #. i18n: ectx: label, entry (plotExtenstionGraphicPackage), group (PythonBackend)
 #: backends/python/pythonbackend.kcfg:44
 #, kde-format
 msgid "Graphical package to be used for the Plot Assistant"
-msgstr "Grafiskā pakotne, ko izmantos Grafiku palīgs"
+msgstr "Grafiskā pakotne, ko izmantos grafiku palīgs"
 
 #: backends/python/pythonextensions.cpp:283
 #, kde-format
@@ -1056,8 +1060,8 @@ msgid ""
 "For using integrated graphics with Matplotlib package, you need to install "
 "\"matplotlib\" python package first."
 msgstr ""
-"Lai izmantoto „Matplotlib“ pakotnē integrētās grafikas, instalējiet „Python“ "
-"pakotni „matplotlib“."
+"Lai izmantotu integrēto grafiku ar „Matplotlib“ pakotni, vispirms "
+"instalējiet „Python“ pakotni „matplotlib“."
 
 #: backends/python/pythonsession.cpp:312
 #, kde-format
@@ -1066,7 +1070,7 @@ msgid ""
 "python package and special Plot.ly-compatible \"orca\" executable. See "
 "\"Static Image Export\" article in Plot.ly documentation for details."
 msgstr ""
-"Lai izmantot „Plot.ly“ integrētās grafikas, instalējiet „Python“ pakotni "
+"Lai izmantotu integrēto grafiku ar „Plot.ly“, instalējiet „Python“ pakotni "
 "„plotly“ un speciālu ar „Plot.ly“ saderīgu „orca“ izpilddatni. Vairāk "
 "informācijas varat atrast Plot.ly dokumentācijas rakstā „Static Image "
 "Export“."
@@ -1099,7 +1103,7 @@ msgstr "bokeh"
 #: backends/qalculate/plotassistant/qalculateplotdialog.ui:14
 #, kde-format
 msgid "Cantor - Plot Dialog"
-msgstr "Cantor — grafika lodziņš"
+msgstr "„Cantor“ — grafika dialoglodziņš"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: backends/qalculate/plotassistant/qalculateplotdialog.ui:24
@@ -1201,7 +1205,7 @@ msgstr "Soļi"
 #: backends/qalculate/settings.ui:475
 #, kde-format
 msgid "Candlesticks"
-msgstr "Svečturis"
+msgstr "Sveču diagramma"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
@@ -1345,7 +1349,7 @@ msgstr "Paslēpt leģendu"
 #: backends/qalculate/settings.ui:504
 #, kde-format
 msgid "Top-left"
-msgstr "Augša pa kreisi"
+msgstr "Augšā pa kreisi"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, legendBox)
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotLegend)
@@ -1397,7 +1401,7 @@ msgstr "Rādīt režģi"
 #: backends/qalculate/plotassistant/qalculateplotdialog.ui:452
 #, kde-format
 msgid "Display full border"
-msgstr "Rādīt pilnu robežu"
+msgstr "Rādīt pilnu apmali"
 
 #. i18n: ectx: property (text), widget (QCheckBox, colorCheckBox)
 #: backends/qalculate/plotassistant/qalculateplotdialog.ui:463
@@ -1409,7 +1413,7 @@ msgstr "Lietot krāsas"
 #: backends/qalculate/plotassistant/qalculateplotdialog.ui:470
 #, kde-format
 msgid "Display inline"
-msgstr "Rādīt iekļautajā"
+msgstr "Rādīt iekļauti"
 
 #. i18n: ectx: property (text), widget (QCheckBox, xLogCheckBox)
 #: backends/qalculate/plotassistant/qalculateplotdialog.ui:481
@@ -1501,16 +1505,16 @@ msgstr ""
 "sarežģītas operācijas, kam parasti ir nepieciešamas komplicētas matemātikas "
 "pakotnes. Tāpat šis rīks ir noderīgs ikdienas lietošanai (piemēram, valūtu "
 "konvertācijas un procentu aprēķināšanai). Starp tā iespējām ir plaša "
-"pielāgojamības funkciju bibliotēka, pārveidošana starp mērvienībām un "
+"pielāgojamu funkciju bibliotēka, pārveidošana starp mērvienībām un "
 "konvertācija, fizikas konstantes, simboliski aprēķini (tostarp integrāļu un "
-"vienādojumu operācijas) patvaļīgi nosakāma precizitāte, nenoteiktības "
+"vienādojumu operācijas), patvaļīgi nosakāma precizitāte, nenoteiktības "
 "izplatīšanās, intervālu aritmētika, grafiku zīmēšana."
 
 #. i18n: ectx: label, entry (Path), group (QalculateBackend)
 #: backends/qalculate/qalculatebackend.kcfg:9
 #, kde-format
 msgid "Path to the Qalculate! executable"
-msgstr "Ceļš uz „Qalculate! “ izpilddatni"
+msgstr "Ceļš uz „Qalculate!“ izpilddatni"
 
 #. i18n: ectx: label, entry (postConversion), group (QalculateBackend)
 #: backends/qalculate/qalculatebackend.kcfg:21
@@ -1526,7 +1530,7 @@ msgstr ""
 #: backends/qalculate/qalculatebackend.kcfg:25
 #, kde-format
 msgid "Default angle unit for trigonometric functions."
-msgstr "Noklusētā leņķa vienība trigonometriskajām funkcijām."
+msgstr "Noklusējuma leņķa vienība trigonometriskajām funkcijām."
 
 #. i18n: ectx: label, entry (base), group (QalculateBackend)
 #: backends/qalculate/qalculatebackend.kcfg:35
@@ -1557,8 +1561,8 @@ msgid ""
 "Show that the digit series of a number continues forever with three dots, "
 "instead of rounding (ex. 2/3 displays as 0.666666... instead of 0.666667)."
 msgstr ""
-"Ciparu virknes bezgalīgu turpināšanos skaitlī parādīt ar trim punktiem nevis "
-"noapaļošanu (piemēram, 2/3 attēlot kā 0,666666... nevis 0,666667)."
+"Ciparu virknes bezgalīgu turpināšanos skaitlī parādīt ar trim punktiem, "
+"nevis noapaļojot (piemēram, 2/3 attēlot kā 0,666666..., nevis 0,666667)."
 
 #. i18n: ectx: label, entry (useAllPrefixes), group (QalculateBackend)
 #: backends/qalculate/qalculatebackend.kcfg:62
@@ -1567,8 +1571,9 @@ msgid ""
 "Use all decimal SI prefixes. If false, prefixes which is not a multiple of "
 "thousand (centi, deci, deca, hecto) will not be used automatically."
 msgstr ""
-"Lietot visus decimālos SI prefiksus. Ja aplams, prefiksus, kuri nav tūkstoša "
-"daudzkārtņi (centi, deci, deca, hecto), programma neizmantos automātiski."
+"Lietot visus decimālos SI prefiksus. Ja nepatiess, prefiksus, kuri nav "
+"tūkstoša daudzkārtņi (centi, deci, deca, hecto), programma neizmantos "
+"automātiski."
 
 #. i18n: ectx: label, entry (negativeExponents), group (QalculateBackend)
 #: backends/qalculate/qalculatebackend.kcfg:66
@@ -1612,7 +1617,7 @@ msgstr "Vai grafikā zīmēt režģi."
 #: backends/qalculate/qalculatebackend.kcfg:92
 #, kde-format
 msgid "Whether full borders should be drawn around the plot."
-msgstr "Vai ap grafiku zīmēt pilnas robežas."
+msgstr "Vai ap grafiku zīmēt pilnu apmali."
 
 #. i18n: ectx: label, entry (plotLineWidth), group (QalculateBackend)
 #: backends/qalculate/qalculatebackend.kcfg:96
@@ -1667,7 +1672,7 @@ msgstr "%1 jābūt veselam skaitlim."
 #: backends/qalculate/qalculateexpression.cpp:251
 #, kde-format
 msgid "%1 must be a boolean."
-msgstr "%1 jābūt Būla funkcijas vērtībai."
+msgstr "%1 jābūt Būla vērtībai."
 
 #: backends/qalculate/qalculateexpression.cpp:252
 #, kde-format
@@ -1737,7 +1742,7 @@ msgstr "vesels skaitlis"
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:148
 #, kde-format
 msgid "boolean"
-msgstr "loģiskais mainīgais"
+msgstr "Būla vērtība"
 
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:149
 #, kde-format
@@ -1747,7 +1752,7 @@ msgstr "skaitlis"
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:150
 #, kde-format
 msgid "default: %1"
-msgstr "noklusējumi: %1"
+msgstr "noklusējums: %1"
 
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:210
 #, kde-format
@@ -1823,13 +1828,13 @@ msgstr "Logaritma bāze y asij."
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:224
 #, kde-format
 msgid "If a grid shall be shown in the plot."
-msgstr "Vai grafikā rādīt tīklojumu."
+msgstr "Vai grafikā rādīt režģi."
 
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:225
 #, kde-format
 msgid ""
 "If the plot shall be surrounded by borders on all sides (not just axis)."
-msgstr "Vai grafiks no visām pusēm jāapņem ar robežām (ne tikai asis)."
+msgstr "Vai grafikam no visām pusēm jābūt apmalei (ne tikai asīm)."
 
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:226
 #, kde-format
@@ -1849,7 +1854,7 @@ msgstr ""
 #, kde-format
 msgid "Plot smoothing. One of none, unique, csplines, bezier, sbezier"
 msgstr ""
-"Grafika gludināšana. Kāda no no — „none“, „unique“, „csplines“, „bezier“, "
+"Grafika gludināšana. Kāda no — „none“, „unique“, „csplines“, „bezier“, "
 "„sbezier“"
 
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:229
@@ -1874,7 +1879,7 @@ msgstr "Lietot skalu otrajai y asij."
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:232
 #, kde-format
 msgid "If the plot is to be drawn inline, instead of in a new window."
-msgstr "Vai grafiku zīmēt iekļautā, bet ne jaunā logā."
+msgstr "Vai grafiku zīmēt iekļauti, nevis jaunā logā."
 
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:233
 #, kde-format
@@ -1933,13 +1938,13 @@ msgstr "datne: ielādējamā datne"
 #: backends/qalculate/settings.ui:52
 #, kde-format
 msgid "Indicate infinite series:"
-msgstr "Norādīt bezgalīgas sērijas:"
+msgstr "Norādīt bezgalīgas rindas:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: backends/qalculate/settings.ui:62
 #, kde-format
 msgid "Use negative exponents:"
-msgstr "Lietot negatīvas eksponentes:"
+msgstr "Lietot negatīvus kāpinātājus:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: backends/qalculate/settings.ui:75
@@ -1963,7 +1968,7 @@ msgstr "Skaitļa bāze:"
 #: backends/qalculate/settings.ui:112
 #, kde-format
 msgid "Fraction format:"
-msgstr "Daļas formāts:"
+msgstr "Daļskaitļu formāts:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_minExp)
 #: backends/qalculate/settings.ui:128
@@ -2054,7 +2059,7 @@ msgstr "Vienkāršot"
 #: backends/qalculate/settings.ui:279
 #, kde-format
 msgid "Factorize"
-msgstr "Sadalīt pirmreizinātājos"
+msgstr "Sadalīt reizinātājos"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: backends/qalculate/settings.ui:300
@@ -2078,7 +2083,7 @@ msgstr "Grafikus attēlot iekļauti:"
 #: backends/qalculate/settings.ui:354
 #, kde-format
 msgid "Show full borders:"
-msgstr "Rādīt pilnas robežas:"
+msgstr "Rādīt pilnu apmali:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #: backends/qalculate/settings.ui:371
@@ -2150,7 +2155,7 @@ msgstr "Jauna ieraksta pievienošana"
 #: backends/qthelpconfig.cpp:63
 #, kde-format
 msgid "Name cannot be empty."
-msgstr "Nosaukums nevar būt tukšs"
+msgstr "Nosaukums nevar būt tukšs."
 
 #: backends/qthelpconfig.cpp:83
 #, kde-format
@@ -2194,7 +2199,7 @@ msgstr "Dzēst"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Please uninstall this via GHNS."
-msgstr "Atinstalējiet caur GHNS."
+msgstr "Atinstalējiet to, izmantojot GHNS."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: backends/qthelpconfig.ui:20
@@ -2256,7 +2261,7 @@ msgstr "Ierakstiet nosaukumu"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a name..."
-msgstr "Atlasiet nosaukumu..."
+msgstr "Atlasiet nosaukumu…"
 
 #. i18n: ectx: property (text), widget (QLabel, lPath)
 #: backends/qthelpconfigeditdialog.ui:51
@@ -2270,14 +2275,14 @@ msgstr "Ceļš:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select a Qt Help file..."
-msgstr "Atlasiet „Qt“ palīdzības datni..."
+msgstr "Atlasiet „Qt“ palīdzības datni…"
 
 #. i18n: ectx: property (placeholderText), widget (KUrlRequester, qchRequester)
 #: backends/qthelpconfigeditdialog.ui:70
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a Qt Help file..."
-msgstr "Atlasiet „Qt“ palīdzības datni..."
+msgstr "Atlasiet „Qt“ palīdzības datni…"
 
 #: backends/R/rbackend.cpp:94
 #, kde-format
@@ -2307,20 +2312,20 @@ msgid ""
 "help(package=\"MASS\")       # package index</pre></div>"
 msgstr ""
 "<div style=\"line-height: 1.4;\"><h3 style=\"color: #2277dd; margin: 12px 0 "
-"6px 0;\"><b>R palīdzības sistēma</b></h3><p style=\"margin: 4px 0;\"> R "
+"6px 0;\"><b>R palīdzības sistēma</b></h3><p style=\"margin: 4px 0;\">R "
 "<code>help()</code> funkcija un <code>?</code> palīdzības operators sniedz "
-"piekļuvi pie R funkciju, datu kopu un citu objektu dokumentācijas lapām.</"
-"p><h4 style=\"color: #2277dd; margin: 12px 0 6px 0;\"><b>Piemēri</b></"
-"h4><pre style=\"background-color: #d0d0d0; color: #000000; padding: 8px; "
-"border-radius: 4px;\">help(lm)      # palīdzība lineārā modeļa funkcijai\n"
+"piekļuvi R funkciju, datu kopu un citu objektu dokumentācijas lapām.</p><h4 "
+"style=\"color: #2277dd; margin: 12px 0 6px 0;\"><b>Piemēri</b></h4><pre "
+"style=\"background-color: #d0d0d0; color: #000000; padding: 8px; border-"
+"radius: 4px;\">help(lm)      # palīdzība lineārā modeļa funkcijai\n"
 "?lm           # tas pats\n"
 "?\"?\"          # palīdzība par ? operatoru\n"
 "example(lm)   # palaist „lm“ piemērus</pre><h4 style=\"color: #2277dd; "
-"margin: 12px 0 6px 0;\"><b>Package Help</b></h4><p style=\"margin: 4px 0;"
-"\">Lai piekļūtu palīdzībai funkcijai, kas ir šobrīd vēl neielādētā pakotnē, "
-"precizējiet pakotnes nosaukumu:</p><pre style=\"background-color: #d0d0d0; "
-"color: #000000; padding: 8px; border-radius: 4px;\">help(rlm, package=\"MASS"
-"\")\n"
+"margin: 12px 0 6px 0;\"><b>Pakotņu palīdzība</b></h4><p style=\"margin: 4px "
+"0;\">Lai piekļūtu palīdzībai funkcijai, kas ir šobrīd vēl neielādētā "
+"pakotnē, norādiet pakotnes nosaukumu:</p><pre style=\"background-color: "
+"#d0d0d0; color: #000000; padding: 8px; border-radius: 4px;\">help(rlm, "
+"package=\"MASS\")\n"
 "help(package=\"MASS\")       # pakotnes indekss</pre></div>"
 
 #: backends/R/rbackend.cpp:120
@@ -2335,12 +2340,11 @@ msgid ""
 "provides an Open Source route to participation in that activity."
 msgstr ""
 "<b>R</b> ir valoda un vide statistiskajiem aprēķiniem un grafikiem, kas ir "
-"līdzīga S valodai un videi. <br/>Tā sniedz lielu dažādību statistisko "
-"(lineārā un nelineārā modelēšana, klasiskie statistiskie testi, laika un "
-"sēriju analīze, klasifikācija, kopošana u.c.) un grafisko tehniku daudzumu "
-"un ir paplašināma. S valodu bieži izmanto pētījumiem statistiskajā "
-"metodoloģijā, bet R piedāvā atvērtā pirmkoda ceļu, lai piedalītos šajās "
-"aktivitātēs."
+"līdzīga S valodai un videi. <br/>Tā sniedz ļoti dažādas statistikas (lineārā "
+"un nelineārā modelēšana, klasiskie statistiskie testi, laikrindu analīze, "
+"klasifikācija, kopošana u.c.) un grafikas metodes un ir ļoti paplašināma. S "
+"valodu bieži izmanto pētījumiem statistiskajā metodoloģijā, bet R piedāvā "
+"atvērtā pirmkoda ceļu, lai piedalītos šajās aktivitātēs."
 
 #: backends/R/rexpression.cpp:104
 #, kde-format
@@ -2388,8 +2392,8 @@ msgid ""
 "R initialization failed. Please check that R is installed and R_HOME is set "
 "correctly."
 msgstr ""
-"R inicializācija neizdevās. Pārbaudiet, vai R ir ieinstalēts un vai ir "
-"pareizi norādīts R_HOME ceļš."
+"R inicializācija neizdevās. Pārbaudiet, vai R ir instalēts un vai ir pareizi "
+"norādīts R_HOME ceļš."
 
 #: backends/R/rsession.cpp:137
 #, kde-format
@@ -2409,7 +2413,7 @@ msgstr "Zaudēts savienojums ar R serveri"
 #: backends/R/rsettingswidget.cpp:30
 #, kde-format
 msgid "Double click to open file selection dialog"
-msgstr "Dubultklikšķis atver datnes atlasīšanas lodziņu"
+msgstr "Dubultklikšķis atver datnes atlasīšanas dialoglodziņu"
 
 #: backends/R/rsettingswidget.cpp:69
 #, kde-format
@@ -2479,8 +2483,8 @@ msgid ""
 "Sage version %1.%2 is unsupported. Please update your installation to the "
 "versions 9.2 or higher."
 msgstr ""
-"„Sage“ versija %1.%2 nav atbalstīta. Atjauniniet to līdz 9.2 versijai vai "
-"augstākai."
+"„Sage“ versija %1.%2 nav atbalstīta. Atjauniniet to uz 9.2 vai jaunāku "
+"versiju."
 
 #: backends/sage/sagesession.cpp:273 backends/sage/sagesession.cpp:293
 #, kde-format
@@ -2516,12 +2520,12 @@ msgstr "„Sage“ process avarēja"
 #: backends/sage/sagesession.cpp:365
 #, kde-format
 msgid "The Sage process exited while evaluating this expression"
-msgstr "„Sage“ process izgāja, aprēķinot šo izteiksmi"
+msgstr "„Sage“ process beidza darbu, aprēķinot šo izteiksmi"
 
 #: backends/sage/sagesession.cpp:369
 #, kde-format
 msgid "The Sage process exited"
-msgstr "„Sage“ process izgāja"
+msgstr "„Sage“ process beidza darbu"
 
 #: backends/sage/sagesession.cpp:379
 #, kde-format
@@ -2560,8 +2564,8 @@ msgid ""
 "is distributed under CeCILL license (GPL compatible)."
 msgstr ""
 "<b>Scilab</b> ir daudzplatformu brīvā programmatūra skaitliskiem aprēķiniem "
-"un augsta līmeņa uz skaitļošanu orientēta programmēšanas valoda. „Scilab“ ir "
-"izplatīts ar „CeCILL“ licenci (saderīgs ar GPL)."
+"un augsta līmeņa uz skaitļošanu orientēta programmēšanas valoda. „Scilab“ "
+"tiek izplatīta ar „CeCILL“ licenci (saderīga ar GPL)."
 
 #. i18n: ectx: label, entry (Path), group (ScilabBackend)
 #: backends/scilab/scilabbackend.kcfg:10
@@ -2681,12 +2685,12 @@ msgstr "Sesija %1"
 #: cantor.cpp:529
 #, kde-format
 msgid "Failed to find the Cantor Part with error %1"
-msgstr "Neizdevās atrast Cantor daļu, kļūda — %1"
+msgstr "Neizdevās atrast „Cantor“ daļu, kļūda — %1"
 
 #: cantor.cpp:589 cantor_part.cpp:684
 #, kde-format
 msgid "Calculating..."
-msgstr "Aprēķina..."
+msgstr "Aprēķina…"
 
 #: cantor.cpp:592 cantor_part.cpp:695 cantor_part.cpp:763
 #, kde-format
@@ -2757,7 +2761,7 @@ msgstr "Izmantot sintakses izcelšanu pēc noklusējuma"
 #: cantor.kcfg:26
 #, kde-format
 msgid "Enable Completions by default"
-msgstr "Ieslēgt pabeigšanas pēc noklusējuma"
+msgstr "Ieslēgt pabeigšanu pēc noklusējuma"
 
 #. i18n: ectx: label, entry (ExpressionNumberingDefault), group (Cantor)
 #: cantor.kcfg:30
@@ -2769,26 +2773,26 @@ msgstr "Ieslēgt izteiksmju numurēšanu pēc noklusējuma"
 #: cantor.kcfg:34
 #, kde-format
 msgid "Show chapters in the Worksheet Structure Navigator by default"
-msgstr "Pēc noklusējumā rādīt darblapas struktūras navigatora nodaļas"
+msgstr "Pēc noklusējuma rādīt darblapas struktūras navigatorā nodaļas"
 
 #. i18n: ectx: label, entry (ShowTocSectionsDefault), group (Cantor)
 #: cantor.kcfg:38
 #, kde-format
 msgid "Show sections in the Worksheet Structure Navigator by default"
-msgstr "Pēc noklusējumā rādīt darblapas struktūras navigatora iedaļas"
+msgstr "Pēc noklusējuma rādīt darblapas struktūras navigatorā iedaļas"
 
 #. i18n: ectx: label, entry (ShowTocCommandEntriesDefault), group (Cantor)
 #: cantor.kcfg:42
 #, kde-format
 msgid "Show command entries in the Worksheet Structure Navigator by default"
 msgstr ""
-"Pēc noklusējumā rādīt darblapas struktūras navigatora komandu ierakstus"
+"Pēc noklusējuma rādīt darblapas struktūras navigatorā komandu ierakstus"
 
 #. i18n: ectx: label, entry (ShowTocPlotsDefault), group (Cantor)
 #: cantor.kcfg:46
 #, kde-format
 msgid "Show plots in the Worksheet Structure Navigator by default"
-msgstr "Pēc noklusējumā darblapas struktūras navigatorā rādīt grafikus"
+msgstr "Pēc noklusējuma darblapas struktūras navigatorā rādīt grafikus"
 
 #. i18n: ectx: label, entry (AnimationDefault), group (Cantor)
 #: cantor.kcfg:50
@@ -2803,8 +2807,8 @@ msgid ""
 "Enable rendering math expressions inside $$..$$ in Text and Markdown entries "
 "by default (needs pdflatex installed)"
 msgstr ""
-"Ieslēgt Teksta un „markdown“ ierakstu matemātisko izteiksmju atveidošanu ar $"
-"$..$$ pēc noklusējuma (jābūt ieinstalētam „pdflatex“)"
+"Pēc noklusējuma ieslēgt matemātisko izteiksmju atveidošanu ar $$..$$ teksta "
+"un „Markdown“ ierakstos (jābūt instalētam „pdflatex“)"
 
 #. i18n: ectx: label, entry (WarnAboutEntryDelete), group (Cantor)
 #: cantor.kcfg:58
@@ -2832,8 +2836,8 @@ msgid ""
 "Save rich text formatting of TextEntry, when save Worksheet in Jupyter "
 "notebook format"
 msgstr ""
-"Saglabāt ievades teksta formatējumu, kad izmantojat „Jupyter“ pierakstu "
-"blociņa darba lapas formātu."
+"Saglabāt teksta ierakstu bagātinātā teksta formatējumu, saglabājot darblapu "
+"„Jupyter“ piezīmju grāmatas formātā"
 
 #. i18n: ectx: label, entry (UseOldCantorEntriesIndent), group (Cantor)
 #: cantor.kcfg:74
@@ -2876,7 +2880,7 @@ msgstr "Nodaļas hierarhijas fonta izmērs"
 #: cantor.kcfg:98
 #, kde-format
 msgid "Hierarchy font italic for chapter"
-msgstr "Nodaļas hierarhijas kursīva fonts"
+msgstr "Nodaļas hierarhijas fonta slīpraksts"
 
 #. i18n: ectx: label, entry (ChapterFontBold), group (Cantor)
 #: cantor.kcfg:102
@@ -2900,7 +2904,7 @@ msgstr "Apakšnodaļas hierarhijas fonta izmērs"
 #: cantor.kcfg:114
 #, kde-format
 msgid "Hierarchy font italic for subchapter"
-msgstr "Apakšnodaļas hierarhijas kursīva fonts"
+msgstr "Apakšnodaļas hierarhijas fonta slīpraksts"
 
 #. i18n: ectx: label, entry (SubchapterFontBold), group (Cantor)
 #: cantor.kcfg:118
@@ -2919,7 +2923,7 @@ msgstr "Iedaļas hierarhijas fonts"
 #: cantor.kcfg:130
 #, kde-format
 msgid "Hierarchy font italic for section"
-msgstr "Iedaļas hierarhijas kursīva fonts"
+msgstr "Iedaļas hierarhijas fonta slīpraksts"
 
 #. i18n: ectx: label, entry (SectionFontBold), group (Cantor)
 #: cantor.kcfg:134
@@ -2938,7 +2942,7 @@ msgstr "Apakšiedaļas hierarhijas fonts"
 #: cantor.kcfg:146
 #, kde-format
 msgid "Hierarchy font italic for subsection"
-msgstr "Apakšiedaļas hierarhijas kursīva fonts"
+msgstr "Apakšiedaļas hierarhijas fonta slīpraksts"
 
 #. i18n: ectx: label, entry (SubsectionFontBold), group (Cantor)
 #: cantor.kcfg:150
@@ -2957,7 +2961,7 @@ msgstr "Rindkopas hierarhijas fonts"
 #: cantor.kcfg:162
 #, kde-format
 msgid "Hierarchy font italic for paragraph"
-msgstr "Rindkopas hierarhijas krusīva fonts"
+msgstr "Rindkopas hierarhijas fonta slīpraksts"
 
 #. i18n: ectx: label, entry (ParagraphFontBold), group (Cantor)
 #: cantor.kcfg:166
@@ -2970,13 +2974,13 @@ msgstr "Rindkopas hierarhijas treknraksta fonts"
 #: cantor.kcfg:170 cantor.kcfg:174
 #, kde-format
 msgid "Hierarchy font for subparagraph"
-msgstr "Rindkopas hierarhijas apakšrindkopas fonts"
+msgstr "Apakšrindkopas hierarhijas fonts"
 
 #. i18n: ectx: label, entry (SubparagraphFontItalic), group (Cantor)
 #: cantor.kcfg:178
 #, kde-format
 msgid "Hierarchy font italic for subparagraph"
-msgstr "Apakšrindkopas hierarhijas fonts"
+msgstr "Apakšrindkopas hierarhijas fonta slīpraksts"
 
 #. i18n: ectx: label, entry (SubparagraphFontBold), group (Cantor)
 #: cantor.kcfg:182
@@ -2998,7 +3002,7 @@ msgstr "Eksportēt uz PDF"
 #: worksheet.cpp:1673 worksheet.cpp:1684
 #, kde-format
 msgid "Export to LaTeX"
-msgstr "Eksportēt uz „LaTex“"
+msgstr "Eksportēt uz „LaTeX“"
 
 #: cantor_part.cpp:230 cantor_part.cpp:691 worksheet.cpp:2488
 #, kde-format
@@ -3119,7 +3123,7 @@ msgstr "Apvienot šūnas"
 #: cantor_part.cpp:363 worksheet.cpp:2386
 #, kde-format
 msgid "Split Cell"
-msgstr "Sadalīt šūnas"
+msgstr "Sadalīt šūnu"
 
 #. i18n("Publish Worksheet"), collection);
 #. publishWorksheet->setIcon(QIcon::fromTheme(QLatin1String("get-hot-new-stuff")));
@@ -3144,7 +3148,7 @@ msgstr "CantorPart"
 #: cantor_part.cpp:457
 #, kde-format
 msgid "(C) 2009-2015 Alexander Rieder"
-msgstr "(C) 2009—2015 Alexander Rieder"
+msgstr "(C) 2009–2015 Alexander Rieder"
 
 #: cantor_part.cpp:461 main.cpp:79
 #, kde-format
@@ -3203,7 +3207,7 @@ msgstr "Vai pārstartēt „%1“?"
 #: cantor_part.cpp:681 worksheet.cpp:2491
 #, kde-format
 msgid "Interrupt"
-msgstr "Pārtraukums"
+msgstr "Pārtraukt"
 
 #: cantor_part.cpp:707
 #, kde-format
@@ -3218,7 +3222,7 @@ msgstr "Inicializācija pabeigta"
 #: cantor_part.cpp:758
 #, kde-format
 msgid "Initializing..."
-msgstr "Inicializē..."
+msgstr "Inicializē…"
 
 #: cantor_part.cpp:813
 #, kde-format
@@ -3245,7 +3249,7 @@ msgstr "Augšupielādēt"
 #: cantor_part.cpp:938
 #, kde-format
 msgid "The Worksheet is not saved. You should save it before uploading."
-msgstr "Darblapa nav saglabāta. Saglabājiet to pirms augšupielādes.-"
+msgstr "Darblapa nav saglabāta. Saglabājiet to pirms augšupielādes."
 
 #: cantor_part.cpp:939
 #, kde-format
@@ -3255,7 +3259,7 @@ msgstr "Brīdinājums — „Cantor“"
 #: cantor_part.cpp:1011
 #, kde-format
 msgid "This backend does not support scripts."
-msgstr "Aizmugursistēma neatbalsta skriptus."
+msgstr "Šī aizmugursistēma neatbalsta skriptus."
 
 #. i18n: ectx: Menu (edit)
 #: cantor_part.rc:15 cantor_shell.rc:19
@@ -3328,7 +3332,7 @@ msgstr "Treknraksts"
 #: commandentry.cpp:228
 #, kde-format
 msgid "Italic"
-msgstr "Kursīvs"
+msgstr "Slīpraksts"
 
 #: commandentry.cpp:237
 #, kde-format
@@ -3391,7 +3395,7 @@ msgstr "Meklēšanas josla"
 #: extendedsearchbar.ui:166 standardsearchbar.ui:22 standardsearchbar.ui:85
 #, kde-format
 msgid "..."
-msgstr "..."
+msgstr "…"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: extendedsearchbar.ui:47
@@ -3416,25 +3420,25 @@ msgstr "&Iepriekšējais"
 #: extendedsearchbar.ui:102
 #, kde-format
 msgid "Replace:"
-msgstr "Aizvietot:"
+msgstr "Aizstāt:"
 
 #. i18n: ectx: property (text), widget (QPushButton, replace)
 #: extendedsearchbar.ui:116
 #, kde-format
 msgid "&Replace"
-msgstr "&Aizvietot"
+msgstr "&Aizstāt"
 
 #. i18n: ectx: property (text), widget (QPushButton, replaceAll)
 #: extendedsearchbar.ui:123
 #, kde-format
 msgid "Replace &All"
-msgstr "Aizvietot &visus"
+msgstr "Aizstāt &visus"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: extendedsearchbar.ui:139
 #, kde-format
 msgid "Search in:"
-msgstr "Meklēt:"
+msgstr "Meklēt šeit:"
 
 #. i18n: ectx: property (text), widget (QToolButton, matchCase)
 #. i18n: ectx: property (text), widget (QCheckBox, matchCase)
@@ -3585,7 +3589,7 @@ msgstr "Līnijas krāsa"
 #: horizontalruleentry.cpp:359
 #, kde-format
 msgid "Line Style"
-msgstr "Līnijas stilas"
+msgstr "Līnijas stils"
 
 #: imageentry.cpp:60 imageentry.cpp:456
 #, kde-format
@@ -3595,7 +3599,7 @@ msgstr "Konfigurēt attēlu"
 #: imageentry.cpp:341
 #, kde-format
 msgid "Double click here to configure image settings"
-msgstr "Dubultklikšķis, lai konfigurētu attēlu"
+msgstr "Dubultklikšķiniet šeit, lai konfigurētu attēla iestatījumus"
 
 #: imageentry.cpp:359
 #, kde-format
@@ -3720,7 +3724,7 @@ msgid ""
 "No path for the %1 executable specified. Please provide the correct path in "
 "the application settings and try again."
 msgstr ""
-"Nav norādīts „%1“ izpilddatnes ceļš. Norādiet korektu ceļu programmas "
+"Nav norādīts „%1“ izpilddatnes ceļš. Norādiet pareizo ceļu programmas "
 "iestatījumos un mēģiniet vēlreiz."
 
 #: lib/backend.cpp:177
@@ -3729,7 +3733,7 @@ msgid ""
 "The specified file '%1' for the %2 executable doesn't exist. Please provide "
 "the correct path in the application settings and try again."
 msgstr ""
-"Norādītā datne „%1“ izpilddatnei „%2“ nepastāv. Norādiet korektu ceļu "
+"Norādītā datne „%1“ izpilddatnei „%2“ nepastāv. Norādiet pareizo ceļu "
 "programmas iestatījumos un mēģiniet vēlreiz."
 
 #: lib/backend.cpp:186
@@ -3738,7 +3742,7 @@ msgid ""
 "The specified file '%1' doesn't point to an executable. Please provide the "
 "correct path in the application settings and try again."
 msgstr ""
-"Norādītā datne „%1“ nenorāda uz izpilddatni. Norādiet korektu ceļu "
+"Norādītā datne „%1“ nenorāda uz izpilddatni. Norādiet pareizo ceļu "
 "programmas iestatījumos un mēģiniet vēlreiz."
 
 #: lib/backend.cpp:205
@@ -3811,7 +3815,7 @@ msgstr "Līdz:"
 #: lib/directives/plotdirectives.cpp:19
 #, kde-format
 msgid "Main title"
-msgstr "Pamata nosaukums"
+msgstr "Galvenais virsraksts"
 
 #: lib/directives/plotdirectives.cpp:30
 #, kde-format
@@ -3832,7 +3836,7 @@ msgstr "Grafika nosaukums:"
 #: lib/mimeresult.cpp:33
 #, kde-format
 msgid "This is unsupported Jupyter content of types ('%1')"
-msgstr "Šis ir neatbalstītas „Jupyter“ tipu saturs („%1“)"
+msgstr "Šis ir neatbalstīta tipa „Jupyter“ saturs („%1“)"
 
 #: lib/session.cpp:264
 #, kde-format
@@ -3856,8 +3860,8 @@ msgid ""
 "will be disabled. %2"
 msgstr ""
 "Jūs izvēlējāties atbalstu „%1“ grafiskajai pakotnei, tomēr šo atbalstu nevar "
-"ieslēgt, jo trūkst visa tam nepieciešamā, tāpēc šīs pakotnes integrācijas "
-"šobrīd būs izslēgta. %2"
+"ieslēgt, jo nav izpildītas nepieciešamās prasības, tāpēc šīs pakotnes "
+"integrācija tiks izslēgta. %2"
 
 #: main.cpp:70
 #, kde-format
@@ -3867,7 +3871,7 @@ msgstr "KDE priekšsistēma matemātiskajām programmām"
 #: main.cpp:72
 #, kde-format
 msgid "(C) 2016 Filipe Saraiva<br/>(C) 2009-2015 Alexander Rieder"
-msgstr "(C) 2016 Filipe Saraiva<br/>(C) 2009—2015 Alexander Rieder"
+msgstr "(C) 2016 Filipe Saraiva<br/>(C) 2009–2015 Alexander Rieder"
 
 #: main.cpp:76
 #, kde-format
@@ -3898,7 +3902,7 @@ msgstr "Alexander Semke"
 #: main.cpp:79
 #, kde-format
 msgid "Original author<br/>Maintainer (2009 - 2015)"
-msgstr "Sākotnējās versijas autors<br/>Uzturētājs (2009—2015)"
+msgstr "Sākotnējās versijas autors<br/>Uzturētājs (2009–2015)"
 
 #: main.cpp:80
 #, kde-format
@@ -3985,7 +3989,7 @@ msgstr "Iet uz saturu"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search through keywords..."
-msgstr "Meklēt atslēgvārdos..."
+msgstr "Meklēt atslēgvārdos…"
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:68
 #, kde-format
@@ -4002,13 +4006,12 @@ msgstr "Atiestatīt tuvinājumu līdz 100 %"
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:127
 #, kde-format
 msgid "No documentation available for this backend."
-msgstr ""
+msgstr "Šai aizmugursistēmai dokumentācija nav pieejama."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:134
-#, fuzzy, kde-format
-#| msgid "Documentation"
+#, kde-format
 msgid "Configure Documentation..."
-msgstr "Dokumentācija"
+msgstr "Konfigurēt dokumentāciju..."
 
 #: panelplugins/documentationpanel/documentationpanelwidget.cpp:150
 #, kde-format
@@ -4189,8 +4192,8 @@ msgid ""
 "Do you really want to delete the heading \"%1\"? Its contents will be kept. "
 "This action cannot be undone."
 msgstr ""
-"Vai tiešām vēlaties dzēst virsrakstu „%1“? Tā saturs tik paturēts? Šo "
-"darbību atcelt vairs nevarēs."
+"Vai tiešām vēlaties dzēst virsrakstu „%1“? Tā saturs tiks paturēts. Šo "
+"darbību atsaukt nevarēs."
 
 #: panelplugins/tocpanel/tocpanelplugin.cpp:351
 #: worksheethierarchymanager.cpp:1392
@@ -4429,12 +4432,12 @@ msgstr "Nav atrasts"
 #: searchbar.cpp:224
 #, kde-format
 msgid "Reached end of document, continuing from top..."
-msgstr "Sasniegtas dokumenta beigas, turpina no sākuma..."
+msgstr "Sasniegtas dokumenta beigas, turpina no sākuma…"
 
 #: searchbar.cpp:339
 #, kde-format
 msgid "Reached beginning of document, continuing from bottom..."
-msgstr "Sasniegts dokumenta sākums, turpina no beigām..."
+msgstr "Sasniegts dokumenta sākums, turpina no beigām…"
 
 #: searchbar.cpp:433
 #, kde-format
@@ -4525,8 +4528,8 @@ msgid ""
 "Maximal number of visible rows in the result of a command entry. Use 0 to "
 "work without limitations."
 msgstr ""
-"Maksimālais redzamo rindu skaits ievades komandu ierakstos. Lietojiet 0, lai "
-"noņemtu ierobežojumus."
+"Maksimālais redzamo rindu skaits komandu ierakstu rezultātos. Lietojiet 0, "
+"lai noņemtu ierobežojumus."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_TypesetDefault)
 #: settings.ui:99
@@ -4553,20 +4556,20 @@ msgstr "Rindu skaits rezultātos (0 nozīmē neierobežoti):"
 #: settings.ui:155
 #, kde-format
 msgid "Enable animation effects in the worksheet"
-msgstr "Ieslēgt darba lapas animācijas efektus"
+msgstr "Ieslēgt darblapas animācijas efektus"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_EmbeddedMathDefault)
 #: settings.ui:178
 #, kde-format
 msgid ""
 "Enable LaTeX typesetting for mathematical expressions in Markdown entries"
-msgstr "Ieslēgt LaTeX salikumu matemātiskām izteiksmēm „Markdown“ ierakstiem"
+msgstr "Ieslēgt „LaTeX“ salikumu matemātiskām izteiksmēm „Markdown“ ierakstos"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EmbeddedMathDefault)
 #: settings.ui:181
 #, kde-format
 msgid "Mathematical expressions via LaTeX"
-msgstr "Matemātiskas izteiksmes caur „LaTeX“"
+msgstr "Matemātiskas izteiksmes ar „LaTeX“"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_AutoEval)
 #: settings.ui:188
@@ -4610,8 +4613,8 @@ msgid ""
 "If enabled, text entries are aligned at the worksheet border and not at the "
 "prompt border"
 msgstr ""
-"Ja ieslēgts, teksta ierakstus programma izlīdzinās gar darblapas malu, bet "
-"ne gar uzvednes malu"
+"Ja ieslēgts, teksta ierakstus programma izlīdzinās gar darblapas malu, nevis "
+"gar uzvednes malu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseOldCantorEntriesIndent)
 #: settings.ui:266
@@ -4762,8 +4765,7 @@ msgid ""
 "In read-only mode Cantor couldn't guarantee, that the export will be valid "
 "for %1"
 msgstr ""
-"Tikai lasīšanas režīmā „Cantor“ nevar garantēt, ka eksports būs derīgs "
-"priekš „%1“"
+"Tikai lasīšanas režīmā „Cantor“ nevar garantēt, ka eksports „%1“ būs derīgs"
 
 #: worksheet.cpp:1673
 #, kde-format
@@ -4839,7 +4841,7 @@ msgid ""
 msgstr ""
 "Pastāv problēmas ar „%1“ aizmugursistēmu.\n"
 "Pārbaudiet sistēmas konfigurāciju vai instalējiet vajadzīgās pakotnes.\n"
-"Apskatīt varēsiet tikai šo darblapu."
+"Šo darblapu varēsiet tikai apskatīt."
 
 #: worksheet.cpp:1957
 #, kde-format
@@ -4847,8 +4849,8 @@ msgid ""
 "Jupyter notebooks with versions lower than 4.5 (detected version %1.%2) are "
 "not supported."
 msgstr ""
-"„Jupyter“ piezīmju grāmatas ar versiju, kas ir zemākas par 4.5 (konstatētā "
-"versija %1.%2) nav atbalstītas."
+"„Jupyter“ piezīmju grāmatas ar versiju, kas ir zemāka par 4.5 (konstatētā "
+"versija %1.%2), netiek atbalstītas."
 
 #: worksheet.cpp:1972
 #, kde-format
@@ -4856,8 +4858,8 @@ msgid ""
 "Jupyter notebooks with versions higher than 4.5 (detected version %1.%2) are "
 "not supported."
 msgstr ""
-"„Jupyter“ piezīmju grāmatas ar versijām, kas ir augstākas par 4.5 "
-"(konstatētā versija %1.%2) nav atbalstītas."
+"„Jupyter“ piezīmju grāmatas ar versiju, kas ir augstāka par 4.5 (konstatētā "
+"versija %1.%2), netiek atbalstītas."
 
 #: worksheet.cpp:1996
 #, kde-format
@@ -4866,7 +4868,7 @@ msgid ""
 "Python3 will be used."
 msgstr ""
 "Šī piezīmju grāmata ir izveidota ar „Python2“, kas vairs nav atbalstīts. Tā "
-"vietā programma izmantos „Python3“"
+"vietā programma izmantos „Python3“."
 
 #: worksheet.cpp:2070
 #, kde-format
@@ -4881,7 +4883,7 @@ msgstr "ne objekta JSON vērtība"
 #: worksheet.cpp:2075
 #, kde-format
 msgid "found incorrect data (%1) that is not Jupyter cell"
-msgstr "atrasti nekorekti dati (%1), kas nav „Jupyter“ šūna"
+msgstr "atrasti nepareizi dati (%1), kas nav „Jupyter“ šūna"
 
 #: worksheet.cpp:2152
 #, kde-format
@@ -5003,7 +5005,7 @@ msgstr "Pievienot komandu ierakstu izpildei"
 #, kde-format
 msgctxt "@action"
 msgid "Text &Color..."
-msgstr "Teksta &krāsa..."
+msgstr "Teksta &krāsa…"
 
 #: worksheet.cpp:2752
 #, kde-format
@@ -5015,7 +5017,7 @@ msgstr "Krāsa"
 #, kde-format
 msgctxt "@action"
 msgid "Text &Highlight..."
-msgstr "Teksta &izcelšana..."
+msgstr "Teksta &izcelšana…"
 
 #: worksheet.cpp:2765
 #, kde-format
@@ -5111,7 +5113,7 @@ msgstr "Šo soli nevar atsaukt. Vai tiešām vēlaties dzēst atlasītos ierakst
 #: worksheet.cpp:3796
 #, kde-format
 msgid "This step cannot be undone. Do you really want to delete all results?"
-msgstr "Šo soli nevarēs atcelt. Vai tiešām vēlaties dzēst visus rezultātus?"
+msgstr "Šo soli nevarēs atsaukt. Vai tiešām vēlaties dzēst visus rezultātus?"
 
 #: worksheet.cpp:3797
 #, kde-format
@@ -5161,7 +5163,7 @@ msgstr "Gaiši zaļš"
 #: worksheetentry.cpp:68
 #, kde-format
 msgid "Dark Blue"
-msgstr "Tumši zaļš"
+msgstr "Tumši zils"
 
 #: worksheetentry.cpp:68
 #, kde-format
@@ -5326,7 +5328,7 @@ msgid ""
 "section? This action cannot be undone."
 msgstr ""
 "Vai tiešām vēlaties dzēst virsrakstu „%1“ un visus ierakstus šajā iedaļā? Šo "
-"darbību atcelt vairs nevarēs."
+"darbību atsaukt nevarēs."
 
 #: worksheethierarchymanager.cpp:1381
 #, kde-format
