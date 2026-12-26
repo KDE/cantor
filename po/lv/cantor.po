@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: cantor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 00:56+0000\n"
-"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -60,7 +60,7 @@ msgstr "Animācijas (*.gif)"
 #: assistants/advancedplot/advancedplotassistant.cpp:31
 #, kde-format
 msgid "Advanced Plotting"
-msgstr "Paplašinātā grafiku veidošana"
+msgstr "Papildu grafiku veidošana"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: assistants/advancedplot/advancedplotdialog.ui:24
@@ -462,13 +462,13 @@ msgid ""
 "Julia session can't login due internal julia problem with missing internal "
 "file - \"%1\""
 msgstr ""
-"Nevar ierakstīties „Julia“ sesijā, jo programma saskārās ar iekšēju „Julia“ "
+"Nevar pierakstīties „Julia“ sesijā, jo programma saskārās ar iekšēju „Julia“ "
 "kļūdu — trūkst iekšējas datnes „%1“"
 
 #: backends/julia/juliasession.cpp:124
 #, kde-format
 msgid "Julia session can't login due unknown internal problem"
-msgstr "Nevar ierakstīties „Julia“ sesijā nezināmas iekšējas kļūdas dēļ"
+msgstr "Nevar pierakstīties „Julia“ sesijā nezināmas iekšējas kļūdas dēļ"
 
 #: backends/julia/juliasession.cpp:247
 #, kde-format
@@ -496,9 +496,9 @@ msgid ""
 "package installation."
 msgstr ""
 "Šobrīd „Julia“ atbalsta tikai GR (https://gr-framework.org/) — "
-"vizualizācijas programmu ietvaru. Ja tas vēl nav izdarīts, vispirms "
+"vizualizācijas lietotņu ietvaru. Ja tas vēl nav izdarīts, vispirms "
 "instalējiet šo pakotni. Lai to izdarītu, palaidiet Pkg.install(\"GR\") "
-"programmā „Cantor“ vai „Julia REPL“. Ņemiet vērā, ka šī darbība var aizņemt "
+"lietotnē „Cantor“ vai „Julia REPL“. Ņemiet vērā, ka šī darbība var aizņemt "
 "laiku, un labāk to veikt „Julia REPL“, kas spēj parādīt pakotnes "
 "instalēšanas gaitu."
 
@@ -1133,7 +1133,7 @@ msgstr "Pievienot"
 #: backends/qalculate/plotassistant/qalculateplotdialog.ui:82
 #, kde-format
 msgid "Remove"
-msgstr "Izņemt"
+msgstr "Noņemt"
 
 #. i18n: ectx: property (text), widget (QPushButton, clearButton)
 #: backends/qalculate/plotassistant/qalculateplotdialog.ui:92
@@ -3724,7 +3724,7 @@ msgid ""
 "No path for the %1 executable specified. Please provide the correct path in "
 "the application settings and try again."
 msgstr ""
-"Nav norādīts „%1“ izpilddatnes ceļš. Norādiet pareizo ceļu programmas "
+"Nav norādīts „%1“ izpilddatnes ceļš. Norādiet pareizo ceļu lietotnes "
 "iestatījumos un mēģiniet vēlreiz."
 
 #: lib/backend.cpp:177
@@ -3734,7 +3734,7 @@ msgid ""
 "the correct path in the application settings and try again."
 msgstr ""
 "Norādītā datne „%1“ izpilddatnei „%2“ nepastāv. Norādiet pareizo ceļu "
-"programmas iestatījumos un mēģiniet vēlreiz."
+"lietotnes iestatījumos un mēģiniet vēlreiz."
 
 #: lib/backend.cpp:186
 #, kde-format
@@ -3742,8 +3742,8 @@ msgid ""
 "The specified file '%1' doesn't point to an executable. Please provide the "
 "correct path in the application settings and try again."
 msgstr ""
-"Norādītā datne „%1“ nenorāda uz izpilddatni. Norādiet pareizo ceļu "
-"programmas iestatījumos un mēģiniet vēlreiz."
+"Norādītā datne „%1“ nenorāda uz izpilddatni. Norādiet pareizo ceļu lietotnes "
+"iestatījumos un mēģiniet vēlreiz."
 
 #: lib/backend.cpp:205
 #, kde-format
@@ -3866,7 +3866,7 @@ msgstr ""
 #: main.cpp:70
 #, kde-format
 msgid "KDE Frontend to mathematical applications"
-msgstr "KDE priekšsistēma matemātiskajām programmām"
+msgstr "KDE priekšsistēma matemātiskajām lietotnēm"
 
 #: main.cpp:72
 #, kde-format
@@ -4443,9 +4443,9 @@ msgstr "Sasniegts dokumenta sākums, turpina no beigām…"
 #, kde-format
 msgid "Replaced %1 instance"
 msgid_plural "Replaced %1 instances"
-msgstr[0] "Aizvietots %1 vietā"
-msgstr[1] "Aizvietots %1 vietās"
-msgstr[2] "Aizvietots %1 vietās"
+msgstr[0] "Aizstāts %1 vietā"
+msgstr[1] "Aizstāts %1 vietās"
+msgstr[2] "Aizstāts %1 vietās"
 
 #: searchbar.cpp:530 searchbar.cpp:559
 #, kde-format
@@ -5440,7 +5440,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Grafiku palīga pakotne:"
 
 #, fuzzy
-#~| msgid "Remove Entry"
 #~ msgid "Remove Entries"
 #~ msgstr "Izņemt ierakstu"
 
@@ -5448,24 +5447,10 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Izņemt ierakstu"
 
 #, fuzzy
-#~| msgid "Integrate Plots in Worksheet"
 #~ msgid "Internal Plot Format:"
 #~ msgstr "Integrēt grafikus darblapā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Qalculate! is not your regular software replication of the cheapest "
-#~| "available calculator. Qalculate! aims to make full use of the superior "
-#~| "interface, power and flexibility of modern computers. The center of "
-#~| "attention in Qalculate! is the expression entry. Instead of entering "
-#~| "each number in a mathematical expression separately, you can directly "
-#~| "write the whole expression and later modify it. The interpretation of "
-#~| "expressions is flexible and fault tolerant, and if you nevertheless do "
-#~| "something wrong, Qalculate! will tell you so. Not fully solvable "
-#~| "expressions are however not errors. Qalculate! will simplify as far as "
-#~| "it can and answer with an expression. In addition to numbers and "
-#~| "arithmetic operators, an expression may contain any combination of "
-#~| "variables, units, and functions."
 #~ msgid ""
 #~ "<b>Qalculate!</b> is not your regular software replication of the "
 #~ "cheapest available calculator. Qalculate! aims to make full use of the "
@@ -5493,7 +5478,6 @@ msgstr "Atlasīt krāsu"
 #~ "mainīgos, vienības un funkcijas."
 
 #, fuzzy
-#~| msgid "X variable"
 #~ msgid "<too big variable>"
 #~ msgstr "Mainīgais x"
 
@@ -5514,7 +5498,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Ieslēgt darblapu animācijas"
 
 #, fuzzy
-#~| msgid "Plot"
 #~ msgid "Plot.ly"
 #~ msgstr "Grafiks"
 
@@ -5522,7 +5505,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "<h1>Cantor</h1>KDE veids, kā nodarboties ar matemātiku"
 
 #, fuzzy
-#~| msgid "Document to open"
 #~ msgid "Documentation:"
 #~ msgstr "Atveramais dokuments"
 
@@ -5530,7 +5512,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Parādīt %1 palīdzību"
 
 #, fuzzy
-#~| msgid "Path to Maxima:"
 #~ msgid "Path to Julia:"
 #~ msgstr "Ceļš uz Maxima:"
 
@@ -5544,7 +5525,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Labais klikšķis šeit, lai ievietotu attēlu"
 
 #, fuzzy
-#~| msgid "Configure Image"
 #~ msgid "Choose Image"
 #~ msgstr "Konfigurēt attēlu"
 
@@ -5555,7 +5535,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "LaTeX ieraksts"
 
 #, fuzzy
-#~| msgid "Insert Text Entry"
 #~ msgid "Insert Hierarchy Entry"
 #~ msgstr "Ievietot teksta ierakstu"
 
@@ -5567,7 +5546,6 @@ msgstr "Atlasīt krāsu"
 #~ "augstākai vai vienādai par versiju 5.4)"
 
 #, fuzzy
-#~| msgid "Insert Image"
 #~ msgid "Insert Image Attachment"
 #~ msgstr "Ievietot attēlu"
 
@@ -5578,7 +5556,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Ceļš uz Maxima:"
 
 #, fuzzy
-#~| msgid "Failed to start Sage"
 #~ msgid "Path to Cantor Python Server:"
 #~ msgstr "Neizdevās palaist Sage"
 
@@ -5592,7 +5569,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Ļaut Cantor sekot mainīgo izveidošanai/iznīcināšanai"
 
 #, fuzzy
-#~| msgid "Integrate Plots in Worksheet"
 #~ msgid "Integrate Plots in Worksheet (start a new session when changed)"
 #~ msgstr "Integrēt grafikus darblapā"
 
@@ -5651,12 +5627,10 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Ielādēšana neizdevās."
 
 #, fuzzy
-#~| msgid "(C) 2009-2012 Alexander Rieder"
 #~ msgid "(C) 2009-2013 Alexander Rieder"
 #~ msgstr "(C) 2009-2012 Alexander Rieder"
 
 #, fuzzy
-#~| msgid "Path to scilab-adv-cli command:"
 #~ msgid "Path to python command"
 #~ msgstr "Ceļš uz scilab-adv-cli komandu:"
 
@@ -5664,7 +5638,6 @@ msgstr "Atlasīt krāsu"
 #~ msgstr "Cantor serveris priekš R"
 
 #, fuzzy
-#~| msgid "Path to scilab-adv-cli command:"
 #~ msgid "Path to python2 command:"
 #~ msgstr "Ceļš uz scilab-adv-cli komandu:"
 
