@@ -3751,7 +3751,7 @@ msgstr ""
 #: markdownentry.cpp:128
 #, kde-format
 msgid "Enter Edit Mode"
-msgstr "تەھرىرلەش ھالىتىگە كىرىدۇ"
+msgstr "تەھرىرلەش ھالىتىگە كىر"
 
 #: markdownentry.cpp:136
 #, kde-format
