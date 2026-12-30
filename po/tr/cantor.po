@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 03:08+0000\n"
-"PO-Revision-Date: 2026-12-07 17:34+0300\n"
+"PO-Revision-Date: 2026-12-29 20:44+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -117,7 +117,7 @@ msgstr "&Hesapla"
 #: assistants/differentiate/differentiateassistant.cpp:26
 #, kde-format
 msgid "Differentiate"
-msgstr "Farklılaştır"
+msgstr "Türev Al"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: assistants/differentiate/differentiatedlg.ui:29
@@ -161,7 +161,7 @@ msgstr "Paket:"
 #: assistants/integrate/integrateassistant.cpp:27
 #, kde-format
 msgid "Integrate"
-msgstr "Bütünleştir"
+msgstr "İntegral Al"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: assistants/integrate/integratedlg.ui:49
@@ -210,7 +210,7 @@ msgstr "Satırlar:"
 #: assistants/linearalgebra/eigenvalues/eigenvaluesassistant.cpp:26
 #, kde-format
 msgid "Compute Eigenvalues"
-msgstr "Eigen değerlerini hesapla"
+msgstr "Özdeğerleri hesapla"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: assistants/linearalgebra/eigenvalues/eigenvaluesdlg.ui:17
@@ -223,7 +223,7 @@ msgstr "Matris:"
 #: assistants/linearalgebra/eigenvectors/eigenvectorsassistant.cpp:26
 #, kde-format
 msgid "Compute Eigenvectors"
-msgstr "Eigen vektörlerini hesapla"
+msgstr "Özvektörleri hesapla"
 
 #: assistants/linearalgebra/invertmatrix/invertmatrixassistant.cpp:26
 #, kde-format
@@ -291,13 +291,13 @@ msgstr "Betik Çalıştır"
 #: assistants/solve/solveassistant.cpp:28
 #, kde-format
 msgid "Solve equations"
-msgstr "Eşitlikleri çöz"
+msgstr "Denklemleri çöz"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: assistants/solve/solvedlg.ui:19
 #, kde-format
 msgid "Equations:"
-msgstr "Eşitlikler:"
+msgstr "Denklemler:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: assistants/solve/solvedlg.ui:33
@@ -401,7 +401,7 @@ msgstr "Oturum başlangıcında otomatik çalıştırılacak betiklerin listesi"
 #: backends/sage/sagebackend.kcfg:18 backends/scilab/scilabbackend.kcfg:22
 #, kde-format
 msgid "Integrate Plots into the Worksheet"
-msgstr "Çizimlerin integralini çalışma sayfasına koy"
+msgstr "Çizimleri çalışma sayfasıyla tümleştir"
 
 #. i18n: ectx: label, entry (plotWidth), group (SageBackend)
 #. i18n: ectx: label, entry (plotWidth), group (JuliaBackend)
@@ -1825,7 +1825,7 @@ msgstr "Çizimde ızgara gösterilip gösterilmeyeceği."
 msgid ""
 "If the plot shall be surrounded by borders on all sides (not just axis)."
 msgstr ""
-"Çizimin tüm slaytlarda kenarlıklarla çevrelenip çevrelenmeyeceği (yalnızca "
+"Çizimin her yandan kenarlıklarla çevrelenip çevrelenmeyeceği (yalnızca "
 "eksenler değil)."
 
 #: backends/qalculate/qalculatesyntaxhelpobject.cpp:226
@@ -2540,8 +2540,8 @@ msgid ""
 "Sage LaTeX output not always correct, so latex typesetting can be disabled "
 "for better experience"
 msgstr ""
-"Sage LaTeX çıktısı her zaman doğru değildi, bundan dolayı LaTeX dizgisi daha "
-"iyi bir deneyim için devre dışı bırakılabilir"
+"Sage LaTeX çıktısı her zaman doğru değildir, bundan dolayı LaTeX dizgisi "
+"daha iyi bir deneyim için devre dışı bırakılabilir"
 
 #: backends/scilab/scilabbackend.cpp:68
 #, kde-format
@@ -2996,7 +2996,7 @@ msgstr "PDF Olarak Dışa Aktar"
 #: worksheet.cpp:1673 worksheet.cpp:1684
 #, kde-format
 msgid "Export to LaTeX"
-msgstr "LaTex Olarak Dışa Aktar"
+msgstr "LaTeX Olarak Dışa Aktar"
 
 #: cantor_part.cpp:230 cantor_part.cpp:691 worksheet.cpp:2488
 #, kde-format
@@ -4970,12 +4970,12 @@ msgstr "Girdileri Sil"
 #: worksheet.cpp:2535
 #, kde-format
 msgid "Collapse Command Entry Results"
-msgstr "Komut Satırı Girdilerini Daralt"
+msgstr "Komut Girdisi Sonuçlarını Daralt"
 
 #: worksheet.cpp:2536
 #, kde-format
 msgid "Expand Command Entry Results"
-msgstr "Komut Satırı Girdilerini Genişlet"
+msgstr "Komut Girdisi Sonuçlarını Genişlet"
 
 #: worksheet.cpp:2538
 #, kde-format
