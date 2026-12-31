@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 03:08+0000\n"
-"PO-Revision-Date: 2026-12-29 20:44+0300\n"
+"PO-Revision-Date: 2026-12-30 15:36+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1566,7 +1566,7 @@ msgid ""
 "thousand (centi, deci, deca, hecto) will not be used automatically."
 msgstr ""
 "Tüm ondalık SI ön eklerini kullan. Eğer false olarak ayarlanırsa bin çarpanı "
-"olan önekler (centi, desi, deka, hekto) otomatik olarak kullanılmaz."
+"olan ön ekler (centi, desi, deka, hekto) otomatik olarak kullanılmaz."
 
 #. i18n: ectx: label, entry (negativeExponents), group (QalculateBackend)
 #: backends/qalculate/qalculatebackend.kcfg:66
@@ -1949,7 +1949,7 @@ msgstr "Sayısal görünüm:"
 #: backends/qalculate/settings.ui:85
 #, kde-format
 msgid "Use all SI prefixes:"
-msgstr "Tüm SI önekleri kullan:"
+msgstr "Tüm SI ön ekleri kullan:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: backends/qalculate/settings.ui:95
