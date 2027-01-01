@@ -1,0 +1,1579 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+
+  <!ENTITY latex "L<superscript
+>A</superscript
+>T<subscript
+>E</subscript
+>X">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+<book id="cantor" lang="&language;">
+
+<bookinfo>
+<title
+>&cantor; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Alexander</firstname
+> <surname
+>Rieder</surname
+> </personname
+> <email
+>alexanderrieder@gmail.com</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2009</year>
+<holder
+>Alexander Rieder</holder>
+</copyright>
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2023‒11‒29</date>
+<releaseinfo
+>Uygulamalar 23.08</releaseinfo>
+
+<abstract>
+<para
+>&cantor;, diğer özgür matematik yazılımı paketlerine güzel bir çalışma sayfası görünümü sağlamayı amaçlayan bir uygulamadır. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>kde eğitim</keyword>
+<keyword
+>matematik</keyword>
+<keyword
+>matematik</keyword>
+<keyword
+>istatistik</keyword>
+<keyword
+>Cantor</keyword>
+<keyword
+>Julia</keyword>
+<keyword
+>Lua</keyword>
+<keyword
+>Maxima</keyword>
+<keyword
+>Octave</keyword>
+<keyword
+>Python</keyword>
+<keyword
+>Qalculate</keyword>
+<keyword
+>R</keyword>
+<keyword
+>Sage</keyword>
+<keyword
+>Scilab</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&cantor;, en beğendiğiniz matematik uygulamalarını &kde; ile tümleşik, zarif bir çalışma sayfası arayüzünden kullanmanızı sağlayan bir uygulamadır. Yaygın görevlere yardımcı olan iletişim kutuları sunar ve çalışma sayfalarınızı başkalarıyla paylaşmanızı sağlar. </para>
+</chapter>
+
+<chapter id="using-kapp">
+<title
+>&cantor; Kullanımı</title>
+
+<para
+>Ekran görüntüsü: <screenshot>
+<screeninfo
+>&cantor; ekran görüntüsü</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="screenshot.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>Ekran Görüntüsü</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+</para>
+
+
+<sect1 id="kapp-features">
+<title
+>&cantor; Özellikleri</title>
+<itemizedlist>
+  <listitem
+><para
+>İfadeleri değerlendirmek için sezgisel çalışma sayfası görünümü.</para
+></listitem>
+  <listitem
+><para
+>Grafik çizimi sonuçları çalışma sayfasının içinde gösterilir.</para
+></listitem>
+  <listitem
+><para
+>Farklı arka uçların eklenmesini sağlayan, eklenti tabanlı kolay yapı.</para
+></listitem>
+  <listitem
+><para
+>Örnek çalışma sayfalarının indirilmesini (veya yüklenmesini) sağlayan GetHotNewStuff tümleştirmesi.</para
+></listitem>
+  <listitem
+><para
+>&latex; kullanarak matematiksel formül dizgisi.</para
+></listitem>
+  <listitem
+><para
+>Arka uca duyarlı söz dizimi vurgulaması.</para
+></listitem>
+  <listitem
+><para
+>Bir işlevin integralini almak veya matris girmek gibi yaygın görevlere yardımcı olan, eklenti tabanlı yardımcı iletişim kutuları.</para
+></listitem>
+</itemizedlist>
+</sect1>
+
+<sect1 id="backends">
+<title
+>&cantor; Arka Uçları</title>
+<para
+>&cantor;, onunla kullanmak isteyebileceğiniz arka uçlar için size birkaç seçenek sunar. Yapılacak seçim, neyi başarmak istediğinize bağlıdır. </para>
+<para
+>Şu anda aşağıdaki arka uçlar kullanılabilir: <variablelist>
+    <varlistentry>
+      <term
+>Sage:</term>
+      <listitem>
+	<para
+>Sage, GPL ile lisanslanmış özgür ve açık kaynaklı bir matematik yazılımı sistemidir. Var olan birçok açık kaynaklı paketin gücünü Python tabanlı ortak bir arayüzde birleştirir. Daha çok bilgi için <ulink url="https://sagemath.org"
+>https://sagemath.org</ulink
+> adresine bakın. </para>
+	</listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Maxima:</term>
+      <listitem>
+	<para
+>Maxima; türev alma, integral alma, Taylor serileri, Laplace dönüşümleri, adi diferansiyel denklemler, doğrusal denklem sistemleri, polinomlar, kümeler, listeler, vektörler, matrisler ve tensörler dâhil, sembolik ve sayısal ifadeleri işlemek için bir sistemdir. Maxima; tam kesirler, istenen kesinlikte tam sayılar ve değişken kesinlikli kayan noktalı sayılar kullanarak yüksek kesinlikli sayısal sonuçlar verir. Maxima, iki ve üç boyutta işlev ve veri çizebilir. Daha çok bilgi için <ulink url="http://maxima.sourceforge.net"
+>http://maxima.sourceforge.net</ulink
+> adresine bakın. </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>R:</term>
+      <listitem>
+	<para
+>R, istatistiksel hesaplama ve grafikler için, S diline ve ortamına benzeyen bir dil ve ortamdır. Çok çeşitli istatistiksel (doğrusal ve doğrusal olmayan modelleme, klasik istatistiksel testler, zaman serisi çözümlemesi, sınıflandırma, kümeleme, veri bilimi…) ve grafiksel teknikler sağlar ve son derece genişletilebilirdir. S dili, istatistiksel yöntem araştırmalarında sıklıkla yeğlenen araçtır; R ise buna açık kaynaklı bir yol sunar. Daha çok bilgi için <ulink url="https://www.r-project.org"
+>https://www.r-project.org</ulink
+> adresine bakın. </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Julia</term>
+      <listitem>
+	<para
+>Julia, teknik hesaplama için yüksek düzeyli, yüksek başarımlı, genel amaçlı, devingen bir programlama dilidir; söz dizimi, diğer teknik hesaplama ortamlarının kullanıcılarına tanıdık gelir. Gelişkin bir derleyici, dağıtık koşut yürütme, sayısal doğruluk ve kapsamlı bir matematiksel işlev kitaplığı sağlar. Daha çok bilgi için <ulink url="https://julialang.org/"
+>Julia web sitesine</ulink
+> bakın. </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>&kalgebra;:</term>
+      <listitem>
+	<para
+>&kalgebra;, &kde; Education projesiyle gelen, MathML tabanlı bir grafik hesap makinesidir. Daha çok bilgi için <ulink url="https://edu.kde.org/kalgebra/"
+>https://edu.kde.org/kalgebra/</ulink
+> adresine bakın. </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Qalculate!:</term>
+      <listitem>
+  <para
+>Qalculate!, bulunabilecek en ucuz hesap makinesinin sıradan bir yazılım kopyası değildir. Qalculate!, çağdaş bilgisayarların üstün arayüzünden, gücünden ve esnekliğinden tümüyle yararlanmayı amaçlar. Qalculate! uygulamasının odak noktası ifade girdisidir. Matematiksel bir ifadedeki her sayıyı ayrı ayrı girmek yerine tüm ifadeyi doğrudan yazabilir ve sonradan değiştirebilirsiniz. İfadelerin yorumlanması esnektir ve hataları hoş görür; yine de yanlış bir şey yaparsanız Qalculate! bunu size söyler. Ancak tam olarak çözülemeyen ifadeler hata değildir. Qalculate!, yapabildiği kadar sadeleştirir ve bir ifadeyle yanıt verir. Bir ifade, sayıların ve aritmetik işleçlerin yanı sıra değişkenlerin, birimlerin ve işlevlerin herhangi bir birleşimini içerebilir. Daha çok bilgi için <ulink url="https://qalculate.github.io/"
+>https://qalculate.github.io/</ulink
+> adresine bakın. </para>
+  </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Python2 ve Python3:</term>
+      <listitem>
+  <para
+>Python, çok çeşitli uygulama alanlarında kullanılan son derece güçlü, dinamik bir programlama dilidir. Bilimsel programlama için birkaç Python paketi vardır. </para>
+  <para
+>Python, Python Software Foundation lisansıyla (GPL uyumlu) dağıtılır. Daha çok bilgi için <ulink url="https://www.python.org/"
+>resmî web sitesine</ulink
+> bakın. </para>
+  <note>
+    <para
+>Bu arka uç, &cantor; ana menüsüne ek bir <guimenu
+>Paket</guimenu
+> ögesi ekler. Bu menünün tek ögesi <menuchoice
+><guimenu
+>Paket</guimenu
+><guimenuitem
+>Paketi İçe Aktar</guimenuitem
+></menuchoice
+> ögesidir. Bu öge, Python paketlerini çalışma sayfasına aktarmak için kullanılabilir. </para>
+  </note>
+    </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Scilab:</term>
+      <listitem>
+  <para
+>Scilab, özgür, platformlar arası bir sayısal hesaplama paketi ve sayısal hesaplamaya yönelik üst düzey bir programlama dilidir. </para>
+  <para
+>Scilab, CeCILL lisansıyla (GPL uyumlu) dağıtılır. Daha çok bilgi için <ulink url="https://www.scilab.org/"
+>https://www.scilab.org/</ulink
+> adresine bakın. </para>
+  <warning>
+    <para
+>Bu arka ucu kullanabilmek için sisteminizde Scilab 5.5 veya üzeri bir sürümün kurulu olması gerekir. </para>
+  </warning>
+  </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Octave:</term>
+      <listitem>
+  <para
+>&GNU; Octave, öncelikle sayısal hesaplamalar için tasarlanmış yüksek düzeyli bir dildir. Doğrusal ve doğrusal olmayan problemleri sayısal olarak çözmek ve <ulink url="https://www.mathworks.com/products/matlab.html"
+>MATLAB</ulink
+> ile büyük ölçüde uyumlu bir dil kullanarak başka sayısal deneyler yapmak için kullanışlı bir komut satırı arayüzü sağlar. Daha çok bilgi için <ulink url="https://octave.org/"
+>https://octave.org/</ulink
+> adresine bakın. </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Lua:</term>
+      <listitem>
+  <para
+>Lua, basit bir yordamsal söz dizimi olan hızlı ve hafif bir betik dilidir. Lua için matematik ve bilime yönelik birkaç kitaplık vardır. </para>
+  <para
+>Daha çok bilgi için <ulink url="https://www.lua.org/"
+>https://www.lua.org/</ulink
+> adresine bakın. </para>
+  <para
+>Bu arka uç <ulink url="https://luajit.org/"
+>LuaJIT 2</ulink
+> destekler. </para>
+      </listitem>
+    </varlistentry>
+  </variablelist>
+</para>
+</sect1>
+
+<sect1 id="workspace">
+<title
+>&cantor; Çalışma Alanı</title>
+<para>
+<screenshot>
+  <screeninfo
+>&cantor; Çalışma Alanı ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="screenshot.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; Çalışma Alanı ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+</para>
+<para
+>&cantor; çalışma sayfası arayüzü üç bölümden oluşur: <orderedlist>
+    <listitem
+><para
+>Açık çalışma sayfaları arasında geçiş yapabileceğiniz sekme çubuğu.</para
+></listitem>
+    <listitem
+><para
+><userinput
+>?? <replaceable
+>komut</replaceable
+></userinput
+>, <userinput
+>describe(<replaceable
+>komut</replaceable
+>)</userinput
+> veya <userinput
+>example(<replaceable
+>komut</replaceable
+>)</userinput
+> girerseniz (<application
+>Maxima</application
+> arka ucu) belirli bir komutun yardımının görüntülendiği yardım paneli.</para
+></listitem>
+    <listitem
+><para
+>Geçerli çalışma sayfasında kullanılabilen tüm değişkenlerin listesini görebileceğiniz Değişken Yöneticisi paneli. Yardım ve Değişken Yöneticisi panelleri, &cantor; penceresinin bir kenar çubuğunda sekmeler olarak gösterilir. Değişken yöneticisi yalnızca Maxima (<menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&cantor; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> <guilabel
+>Maxima</guilabel
+> sayfasında etkinleştirilmişse), &kalgebra;, Octave, Python2, Python3, Qalculate ve Scilab arka uçlarıyla kullanılabilir.</para
+></listitem>
+    <listitem
+><para
+>Çalışma sayfasının kendisi.</para
+></listitem>
+  </orderedlist>
+</para>
+<sect2 id="worksheet">
+<title
+>Çalışma Sayfası</title>
+<para
+>Çalışma sayfası, &cantor; ile çalışmanın temel alanıdır. Burada ifadeler girebilir, arka ucun hesaplama yapmasını sağlayabilir ve sonuçlara bakabilirsiniz. Çalışma sayfalarının kabul ettiği komutlar seçilen arka uca bağlıdır, bu nedenle uygun arka uç söz dizimini öğrenmelisiniz (<guibutton
+>Yardımı Göster</guibutton
+> düğmesi sizi doğrudan oraya götürür). Komutu biliyor ancak ek bilgiye gereksinim duyuyorsanız “? <replaceable
+>komut</replaceable
+>” yazabilirsiniz; çalışma sayfasının sağında bağlamsal yardım görünür. Bazı örnek çalışma sayfaları görmek isterseniz <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Örnek Çalışma Sayfaları İndir</guimenuitem
+></menuchoice
+> menü ögesine gidip diğer kullanıcıların yayımladığı çalışma sayfalarını indirebilirsiniz. </para>
+<para
+>Çalışma sayfasının her komut girdisini denetlemek için, fare imleci girdi alanının üzerindeyken çalışma sayfasının sağ bölümünde gösterilen denetim düğmelerini kullanabilirsiniz. Her girdi için üç temel eylem vardır: girdinin hesaplama sonucunu güncelleyen <guilabel
+>Girdiyi Değerlendir</guilabel
+>, girdiyi geçerli çalışma sayfasında başka bir yere taşıyan <guilabel
+>Girdiyi Sürükle</guilabel
+> ve girdiyi geçerli çalışma sayfasından kaldıran <guilabel
+>Girdiyi Kaldır</guilabel
+>. </para>
+<para
+>Çalışma sayfası girdilerinin yazı tipi ayarları ve hizalaması, çalışma sayfasının üstündeki araç çubuğu kullanılarak değiştirilebilir. </para>
+<sect3 id="worksheet-settings">
+  <title
+>Ayarlar</title>
+  <para
+><guimenu
+>Ayarlar</guimenu
+> menüsü, geçerli çalışma sayfanızın görünüşüyle ilgili bazı ayarları değiştirmenizi sağlar. </para>
+  <variablelist>
+    <varlistentry>
+      <term
+>LaTeX Kullanan Dizgi</term>
+      <listitem>
+	<para
+>Bu ayar, sonuçların size sunulma biçimini değiştirir. Etkinleştirilirse göze hoş gelen formüller üretmek için sonucu &latex; sisteminden geçirir. Örneğin <quote
+>3*x^2*sqrt(2)*x+2/3</quote
+> şöyle olur: <inlinemediaobject>
+	      <imageobject>
+		<imagedata fileref="latex_formula.png" format="PNG"/>
+	      </imageobject>
+	      <textobject
+><phrase
+>3*x^2*sqrt(2)*x+2/3</phrase
+></textobject>
+	  </inlinemediaobject>
+	</para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Söz Dizimi Vurgulama</term>
+      <listitem>
+	<para
+>Söz dizimi vurgulama, anahtar sözcükleri veya eşleşen ayraçları farklı renklerle vurgulayarak kodun okunabilirliğini artırır. </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term
+>Tamamlanma</term>
+      <listitem>
+	<para
+>Bu etkinleştirildiğinde, Sekme düğmesine bastığınızda &cantor;, yazmakta olduğunuz komut için olası tamamlamaları gösterir. Yalnızca bir seçenek kaldıysa komutun kalanını sizin yerinize ekler. </para>
+      </listitem>
+    </varlistentry>
+  <varlistentry>
+    <term
+>Satır Numaraları</term>
+    <listitem>
+      <para
+>Bu ayar, farklı ifadelerin önünde bir numara olup olmayacağını denetler. Bu, eski sonuçları geri çağırmanızı sağlar; örneğin Maxima’da bu, <quote
+>%O1</quote
+> komutuyla yapılır. </para>
+    </listitem>
+  </varlistentry>
+  <varlistentry>
+    <term
+>Çalışma Sayfasını Canlandır</term>
+    <listitem>
+      <para
+>Bu ayar, bir çalışma sayfasındaki değişiklikleri vurgulamak için farklı canlandırmaların kullanılıp kullanılmayacağını denetler. </para>
+    </listitem>
+  </varlistentry>
+  <varlistentry>
+    <term
+>Gömülü Matematik</term>
+    <listitem>
+      <para
+>Bu ayar, Metin ve &Markdown; girdilerindeki <literal
+>$$..$$</literal
+> içindeki matematik ifadelerini sunmanın varsayılan olarak etkin olup olmayacağını denetler (<application
+>pdflatex</application
+> kurulu olmalıdır). </para>
+    </listitem>
+  </varlistentry>
+  </variablelist>
+</sect3>
+</sect2>
+</sect1>
+<sect1 id="assistant-dlgs">
+<title
+>Yardımcı İletişim Kutuları</title>
+<para
+>&cantor; içinde bazı temel işlemleri kolaylaştırmak için birkaç yardımcı iletişim kutusu vardır. </para>
+<para
+>Bu iletişim kutularına ana menü ögeleri kullanılarak erişilebilir. Her arka ucun kendi yardımcı iletişim kutuları vardır. </para>
+<sect2 id="create-matrix-dlg">
+<title
+>Matris Oluşturma İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; matris oluşturma iletişim kutusunun ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="create-dlg.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; matris oluşturma iletişim kutusunun ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusu matris girmek için kullanılabilir. Matris boyutlarını ve ögelerini tanımlayabilirsiniz. </para>
+<para
+>Girdi sırasında &Tab; düğmesini kullanarak hücreler arasında hızlıca gezinilebilir. </para>
+</sect2>
+<sect2 id="compute-invert-dlg">
+<title
+>Matris İşlemi İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; matris girdisi iletişim kutusunun ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="matrix-dlg.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; matris girdisi iletişim kutusunun ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusu, özvektörlerini ve özdeğerlerini hesaplamak veya tersini almak için matrisin adını girmeyi sağlar. Varsayılan değer (<userinput
+>%</userinput
+>), önceki hesaplama veya girdi sonucuna başvurmak için kullanılır. </para>
+</sect2>
+<sect2 id="calculate-derivative-dlg">
+<title
+>Türev Alma İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; türev alma iletişim kutusunun ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="differentiate-dlg.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; türev alma iletişim kutusunun ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusu, türevi alınacak işlevin ifadesini, değişkenin adını ve türevin derecesini girmeyi sağlar. </para>
+</sect2>
+<sect2 id="calculate-integral-dlg">
+<title
+>İntegral Alma İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; integral alma iletişim kutusunun ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="integrate-dlg.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; integral alma iletişim kutusunun ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusu, integrali alınacak işlevin ifadesini, değişkenin adını ve integral sınırlarını (belirli integral için) girmeyi sağlar. </para>
+</sect2>
+<sect2 id="calculate-solve-dlg">
+<title
+>Denklem Çözme İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; denklem çözme iletişim kutusunun ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="solve-equations-dlg.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; denklem çözme iletişim kutusunun ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusu, çözülecek denklemleri (her denklem ayrı bir satırda) ve belirlenecek değişkenleri (virgülle ayrılmış) girmeyi sağlar. </para>
+</sect2>
+<sect2 id="package-import-dlg">
+<title
+>Paket İçe Aktarma İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; paket içe aktarma iletişim kutusunun ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="import-dlg.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; paket içe aktarma iletişim kutusunun ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusu, içe aktarılacak paketin adını girmeyi sağlar (&eg; Python için <userinput
+>numpy</userinput
+>). </para>
+</sect2>
+<sect2 id="plot-dlg">
+<title
+>Çizim İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; çizim iletişim kutusunun ekran görüntüsü (İşlevler sekmesi)</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="plot-dlg1.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; çizim iletişim kutusunun ekran görüntüsü (İşlevler sekmesi)</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusunun seçenekleri, sekmeler kullanılarak iki kümeye ayrılmıştır. <guilabel
+>İşlevler</guilabel
+> sekmesi, çizilecek işlevleri girmeyi sağlar. </para>
+<para
+>Yeni bir işlev girmek için <guibutton
+>Ekle</guibutton
+> düğmesine tıklayın. <guilabel
+>Başlık</guilabel
+> hücresine çift tıklayıp başlığı girin, ardından <guilabel
+>İfade</guilabel
+> hücresine çift tıklayıp işlev ifadesini girin. </para>
+<screenshot>
+  <screeninfo
+>&cantor; çizim iletişim kutusunun ekran görüntüsü (Seçenekler sekmesi)</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="plot-dlg2.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; çizim iletişim kutusunun ekran görüntüsü (Seçenekler sekmesi)</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+><guilabel
+>Seçenekler</guilabel
+> sekmesi, çizim ve lejant seçeneklerini tanımlamak için kullanılır. Şeklinize hoş bir görünüş vermek için neredeyse her çizim seçeneğine ince ayar yapabilirsiniz. </para>
+</sect2>
+<sect2 id="plot2d-dlg">
+<title
+>2B Çizim İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; 2B çizim iletişim kutusunun ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="plot2d-dlg.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; 2B çizim iletişim kutusunun ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusu; işlevin ifadesini, değişkenini ve bu değişkenin sınırlarını girmeyi sağlar. </para>
+</sect2>
+<sect2 id="plot3d-dlg">
+<title
+>3B Çizim İletişim Kutusu</title>
+<screenshot>
+  <screeninfo
+>&cantor; 3B çizim iletişim kutusunun ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="plot3d-dlg.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&cantor; 3B çizim iletişim kutusunun ekran görüntüsü</phrase>
+    </textobject>
+  </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusu; işlevin ifadesini, değişkenlerini ve her değişkenin sınırlarını girmeyi sağlar. </para>
+</sect2>
+</sect1>
+</chapter>
+
+<chapter id="commands">
+<title
+>Komut Başvurusu</title>
+
+<sect1 id="kapp-mainwindow">
+<title
+>Ana &cantor; Penceresi</title>
+
+<para
+>&cantor;, ortak &kde; menü ögelerini içerir; daha çok bilgi için &kde; Temelleri belgesinin <ulink url="help:/fundamentals/menus.html"
+>Menü</ulink
+> bölümünü okuyun. </para>
+
+<para
+>Aşağıda &cantor; içindeki ek veya özel menü ögelerinin listesi bulunur. Bazı menülerin yalnızca ilgili gerçeklemesi olan arka uçlar için gösterildiğini unutmayın. </para>
+
+<sect2 id="file-menu">
+<title
+>Dosya Menüsü</title>
+<para>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Yeni</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Varsayılan arka uçla yeni bir çalışma sayfası oluşturur.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guisubmenu
+>Yeni</guisubmenu
+> <guimenuitem
+><replaceable
+>Arka Uç</replaceable
+></guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Seçilen arka uçla yeni bir çalışma sayfası oluşturur.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>O</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Aç…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Dosya iletişim kutusuyla desteklenen bir çalışma sayfası açar.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guisubmenu
+>Son Kullanılanı Aç</guisubmenu
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Son kullanılan dosyalar listesinden bir çalışma sayfası seçer.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Örnek Çalışma Sayfaları İndir</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Diğer &cantor; kullanıcılarının <ulink url="https://userbase.kde.org/Special:MyLanguage/Glossary#Get_Hot_New_Stuff"
+>GetHotNewStuff</ulink
+> ile yüklediği örnekleri indirmek için bir iletişim kutusu açar.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Örnek Aç</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Yüklenecek örneği seçmek için bir iletişim kutusu açar.</action
+> Örnekler önceden <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Örnek Çalışma Sayfaları İndir</guimenuitem
+></menuchoice
+> ile indirilmiş olmalıdır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Düz Metin Kaydet</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli çalışma sayfasını düz metin belgesi olarak kaydetmeyi sağlar.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>LaTeX Olarak Dışa Aktar</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli çalışma sayfasını &latex; belgesi olarak kaydetmeyi sağlar.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Çalışma Sayfasını Yayımla</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli çalışma sayfanızı yayımlayıp <ulink url="https://userbase.kde.org/Special:MyLanguage/Glossary#Get_Hot_New_Stuff"
+>GetHotNewStuff</ulink
+> aracılığıyla diğer &cantor; kullanıcılarına sunmak için bir iletişim kutusu açar.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Betik Çalıştır</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli arka uç için toplu iş betiklerini yüklemeyi ve çalıştırmayı sağlar.</action
+></para
+></listitem>
+</varlistentry>
+</variablelist>
+</para>
+
+</sect2>
+
+<sect2 id="view-menu">
+<title
+>Görünüm Menüsü</title>
+<para>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>Paneller</guisubmenu
+></menuchoice
+></term>
+<listitem
+><para
+>Kenar çubuğundaki bazı sekmelerin görünürlüğünü açıp kapatmanızı sağlar. Seçenekler şunlardır: <variablelist>
+  <varlistentry>
+  <term
+><guimenuitem
+>Dosya Tarayıcısı</guimenuitem
+></term>
+  <listitem
+><para
+>Kenar çubuğundaki <guilabel
+>Dosya Tarayıcısı</guilabel
+> sekmesinin görünürlüğünü <action
+>açar veya kapatır</action
+>.</para
+></listitem>
+  </varlistentry>
+
+  <varlistentry>
+  <term
+><guimenuitem
+>Yardım</guimenuitem
+></term>
+  <listitem
+><para
+>Kenar çubuğundaki <guilabel
+>Yardım</guilabel
+> sekmesinin görünürlüğünü <action
+>açar veya kapatır</action
+>.</para
+></listitem>
+  </varlistentry>
+
+  <varlistentry>
+  <term
+><guimenuitem
+>Değişken Yöneticisi</guimenuitem
+></term>
+  <listitem
+><para
+>Kenar çubuğundaki <guilabel
+>Değişken Yöneticisi</guilabel
+> sekmesinin görünürlüğünü <action
+>açar veya kapatır</action
+>.</para
+></listitem>
+  </varlistentry>
+</variablelist
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>+</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Yakınlaştır</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli çalışma sayfasını %​10 <action
+>yakınlaştırır</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>-</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Uzaklaştır</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli çalışma sayfasını %​10 <action
+>uzaklaştırır</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Betik Düzenleyicisini Göster</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli arka uç için toplu iş betiği düzenleyicisi penceresini açar.</action
+></para
+></listitem>
+</varlistentry>
+</variablelist>
+</para>
+</sect2>
+
+<sect2 id="worsheet-menu">
+<title
+>Çalışma Sayfası Menüsü</title>
+<para>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>E</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Çalışma Sayfasını Değerlendir</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Tüm çalışma sayfasının değerlendirilmesini <action
+>tetikler</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Shift;&Enter;</keycombo
+> </shortcut
+> <guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Girdiyi Değerlendir</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli girdinin değerlendirilmesini <action
+>tetikler</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;&Enter;</keycombo
+> </shortcut
+> <guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Komut Girdisi Ekle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli imleç konumunun altına yeni bir komut girdisi ekler.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Metin Girdisi Ekle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli imleç konumunun altına yeni bir metin girdisi ekler.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Markdown Girdisi Ekle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli imleç konumunun altına bir &Markdown; girdisi ekler.</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>LaTeX Girdisi Ekle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli imleç konumunun altına bir &latex; girdisi ekler.</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Görsel Ekle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli imleç konumunun altına bir görsel ekler.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Sayfa Sonu Ekle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Geçerli imleç konumunun altına sayfa sonu ekler.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Tüm Sonuçları Daralt</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Komut girdisinin tüm sonuçlarını daraltır.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Tüm Sonuçları Genişlet</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Komut girdisinin tüm sonuçlarını genişletir.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Tüm Sonuçları Kaldır</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Komut girdisinin tüm sonuçlarını kaldırır.</action
+></para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Shift;&Del;</keycombo
+> </shortcut
+> <guimenu
+>Çalışma Sayfası</guimenu
+> <guimenuitem
+>Geçerli Girdiyi Kaldır</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli girdiyi çalışma sayfasından <action
+>kaldırır</action
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+</para>
+</sect2>
+
+<sect2 id="linear-algebra-menu">
+<title
+>Doğrusal Cebir Menüsü</title>
+<para>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Doğrusal Cebir</guimenu
+> <guimenuitem
+>Matris Oluştur</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><link linkend="create-matrix-dlg"
+>Matris oluşturma yardımcı iletişim kutusunu</link
+> <action
+>açar</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Doğrusal Cebir</guimenu
+> <guimenuitem
+>Özdeğerleri hesapla</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Bir matrisin özdeğerlerini ve bunlara karşılık gelen sırayla özdeğerlerin çokluklarının boyutlarını hesaplamak için <link linkend="compute-invert-dlg"
+>matris adı girme yardımcı iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Doğrusal Cebir</guimenu
+> <guimenuitem
+>Özvektörleri hesapla</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Bir matrisin özdeğerlerini ve bunlara karşılık gelen sırayla özdeğerlerin çokluklarının boyutlarını ve özvektörleri hesaplamak için <link linkend="compute-invert-dlg"
+>matris adı girme yardımcı iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Doğrusal Cebir</guimenu
+> <guimenuitem
+>Matrisi Tersine Çevir</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Matrisin tersini bulmak için <link linkend="compute-invert-dlg"
+>matris adı girme yardımcı iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+</variablelist>
+</para>
+</sect2>
+
+<sect2 id="calculate-menu">
+<title
+>Hesapla Menüsü</title>
+<para>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Hesapla</guimenu
+> <guimenuitem
+>Türev Al</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><link linkend="calculate-derivative-dlg"
+>Türev alma parametreleri iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Hesapla</guimenu
+> <guimenuitem
+>İntegral Al</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><link linkend="calculate-integral-dlg"
+>İntegral alma parametreleri iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Hesapla</guimenu
+> <guimenuitem
+>Denklemleri çöz</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Doğrusal ve doğrusal olmayan denklemleri çözmek için <link linkend="calculate-solve-dlg"
+>parametre girme iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+</variablelist>
+</para>
+</sect2>
+
+<sect2 id="package-menu">
+<title
+>Paket Menüsü</title>
+<para>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Paket</guimenu
+> <guimenuitem
+>Paketi İçe Aktar</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><link linkend="package-import-dlg"
+>Paket içe aktarma iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+</variablelist>
+</para>
+</sect2>
+
+<sect2 id="plot-menu">
+<title
+>Çizim Menüsü</title>
+<para>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çizim</guimenu
+> <guimenuitem
+>Çizim</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><link linkend="plot-dlg"
+>Çizim parametreleri iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çizim</guimenu
+> <guimenuitem
+>2B Çizim</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><link linkend="plot2d-dlg"
+>Çizim parametreleri iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Çizim</guimenu
+> <guimenuitem
+>3B Çizim</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><link linkend="plot3d-dlg"
+>Çizim parametreleri iletişim kutusunu</link
+> <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+</variablelist>
+</para>
+</sect2>
+
+<sect2 id="settings-help-menu">
+<title
+>Ayarlar ve Yardım Menüsü</title>
+<para
+>&cantor;, ortak &kde; <guimenu
+>Ayarlar</guimenu
+> ve <guimenu
+>Yardım</guimenu
+> menüsü ögelerini içerir; daha çok bilgi için &kde; Temelleri belgesinin <ulink url="help:/fundamentals/menus.html#menus-settings"
+>Ayarlar Menüsü</ulink
+> ve <ulink url="help:/fundamentals/menus.html#menus-help"
+>Yardım Menüsü</ulink
+> ile ilgili bölümlerini okuyun. </para>
+
+</sect2>
+
+</sect1>
+</chapter>
+
+<chapter id="faq">
+<title
+>Sorular ve Yanıtlar</title>
+
+<qandaset id="faqlist">
+<qandaentry>
+  <question
+><para
+><guimenuitem
+>LaTeX Kullanan Dizgi</guimenuitem
+> menü ögesi kullanılamıyor</para
+></question>
+  <answer
+><para
+>Her arka uç her seçeneği desteklemez. Geçerli sürüm Maxima, Qalculate! ve Sage arka uçları için &latex; çıktısını destekler.</para
+></answer>
+</qandaentry>
+<qandaentry>
+  <question
+><para
+>Sage/Maxima veya desteklenen başka bir bilgisayar cebir sistemini kurdum, ancak ilgili arka uç görünmüyor.</para
+></question>
+  <answer>
+    <para
+>Olası bir açıklama, &cantor; uygulamasının konumu doğru algılamamış olmasıdır. <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&cantor; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> iletişim kutusuna gidin ve arka ucun sayfasında <guilabel
+>Yol</guilabel
+> değerini uygun uygulamaya değiştirin. </para>
+  </answer>
+</qandaentry>
+<qandaentry>
+  <question
+><para
+>Ne tuhaf bir ad, matematikle ne ilgisi var?</para
+></question>
+  <answer
+><para
+>&cantor;, adını kümeler kuramının yaratıcısı olan Alman matematikçi <ulink url="https://en.wikipedia.org/wiki/Georg_Cantor"
+>Georg Cantor</ulink
+>’dan alır.</para
+></answer>
+</qandaentry>
+</qandaset>
+</chapter>
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&cantor; </para>
+<para
+>Program telif hakkı 2009–2011 Alexander Rieder <email
+>alexanderrieder@gmail.com</email
+> </para>
+
+<para
+>Belgelendirme telif hakkı &copy; 2009–2011 Alexander Rieder <email
+>alexanderrieder@gmail.com</email
+> </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->
